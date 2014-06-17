@@ -75,8 +75,6 @@ Copy the content of the URL to a file called makecert.bat to somewhere suitable 
 
 Run "makecert.bat <Your Certificate Name>" at an Administrator command prompt, e.g. "makecert.bat developer"
 
-Done
-
 For good measure, what this script actually does is simple. First it creates the bits needed to sign code, wraps them into a pfx file and then adds this file to the User's personal certificate store. To test that everything went okay either run certmgr.msc or add the certificates snap in to mmc.exe. Either example should show the newly created signing key under "Certificates (Current User) -> Personal -> Certificates".
 
 ### Official Builds
