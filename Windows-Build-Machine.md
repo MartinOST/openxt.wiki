@@ -7,7 +7,7 @@ This page describes how to create a build machine to build the windows component
 Simple, either set up a native install or VM. In addition, currently all build machines run windows 7 32 bit so deviate from this at your own risk. The setup and build scripts should work on 32 and 64 bit Windows7 and on Windows 2008 R2 according to the previous author, but personally writing this right now I only guarantee Win 7 32 bit.
 
 ## Before You Start
-All of the scripts to create a build machine (bare metal or VM) are stored in https://github.com/OpenXT/openxt/tree/master/windows/mkbuildmachine. Consider doing the following before starting the process of making a build machine:<br>
+All of the scripts to create a build machine (bare metal or VM) are stored in https://github.com/OpenXT/openxt/tree/master/windows/mkbuildmachine. Consider the following before starting the process of making a build machine:<br>
 
 ### Any Machine
 
@@ -15,7 +15,7 @@ All of the scripts to create a build machine (bare metal or VM) are stored in ht
 * To be on the safe side, '''disable''' Power Management features like Sleep after a certain period. (A '''must''' for build-slaves)
 * The C: drive should be at least '''60G''' just to handle all the tools that need to be installed.
 * '''Turn off''' Automatic Windows Updates as they can cause automatic reboots of the system. Suggest selecting the option "Download but let me choose when to install".
-* The system should be Activated to allow the various software packages to install and update correctly. This should have been done when you installed Windows but if you haven't this is just a reminder...
+* The system should be Activated with a valid windows licence to allow the various software packages to install and update correctly. This should have been done when you installed Windows but if you haven't this is just a reminder...
 * As the setup script will cause multiple reboots it is a good idea to setup autologon for the account used to run the setup scripts. From an administrator command prompt type "control userpasswords2" select the account and uncheck "Users must enter name and password" or use SysInternals' Autologon.exe.
 * A number of the installations with happen over the network via a CIFS/SMB. Ensure that the particular server is accessible ahead of time by attempting to open or map a UNC to one of the following: <br>
 * Run powershell as an Administrator and enter the command "Set-ExecutionPolicy Unrestricted"
