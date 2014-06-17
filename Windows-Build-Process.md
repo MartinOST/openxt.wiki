@@ -15,6 +15,6 @@ Within this directory is everything that is required to drive the windows build:
 * winbuild-all.ps1 - Actually does and manages the build
 * winbuild-prepare.ps1 - prepares the system for a build
 * configs directory - stores config files to dictate how the build operates
-* BuildSupport directory - Additional scripts to be used as sub-steps of/support for the build
+* BuildSupport directory - Additional scripts to be used as sub-steps of/support for the build<br/>
 And additional bits:
 * mkbuildmachine directory - The scripts you used to [create your build machine](Windows Build Machine)
