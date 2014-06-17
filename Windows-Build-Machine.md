@@ -21,7 +21,11 @@ All of the scripts to create a build machine (bare metal or VM) are stored in ht
 
 ### VM
 
-* If a build machine is being installed on a OpenXT VM, it is recommended that only the PV drivers package be installed as the installation of the .NET frameworks from the other tools can cause problems for the silent install of the build machine. '''THIS NEEDS FIXING AS THE BOOTSTRAPPER ALWAYS INSTALLS .NET NOW'''
+* If a build machine is being installed on a OpenXT VM, it is recommended that you install the OpenXT tools. It will make the VM faster.
+
+## Before You Start
+* Check the UAC is turned off
+* Check that no login screen shows after reboot
 
 ## Ready To Start
 To start the process, you need to get the winbuild-setup.ps1 and config.xml files. Open Internet Explorer and visit the following URL:
@@ -30,14 +34,14 @@ To start the process, you need to get the winbuild-setup.ps1 and config.xml file
 https://raw.githubusercontent.com/OpenXT/openxt/master/windows/mkbuildmachine/winbuild-setup.ps1
 </pre>
 
-Copy the content of the URL to a file called say C:\winbuild-setup.ps1 or some such. 
+Copy the content of the URL to a file called winbuild-setup.ps1 to somewhere suitable on your PC. 
 
 Than visit the URL:
 <pre>
 https://raw.githubusercontent.com/OpenXT/openxt/master/windows/mkbuildmachine/config.xml
 </pre>
 
-Copy the content of the URL to a file called say C:\config.xml or some such.
+Copy the content of the URL to a file called say config.xml next to winbuild-setup.ps1.
 
 To kick off the installation of all the software needed on the build machine run winbuild-setup.ps1 from an Administrator cmd prompt as shown here:<br>
 
@@ -45,7 +49,7 @@ To kick off the installation of all the software needed on the build machine run
 powershell ./winbuild-setup.ps1 config.xml
 </pre>
 
-This should cause the Machine to reboot several times.
+This will cause the Machine to reboot several times.
 Wait until all is finished.
 
 ## Further Setup
@@ -54,4 +58,3 @@ Now all the software required by the build system is installed, there is however
 
 * Windows update should be run to pick up all the security updates for the newly installed build tools and Windows itself. Either do this manually or set updates to self-install again.
 * Consider disabling the auto-logon.
-* Manually install Wix 3.7 - Currently the setup scripts are broken... They're meant to & try to install Wix 3.6, however it doesn't work - to be fixed
