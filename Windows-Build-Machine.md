@@ -58,3 +58,28 @@ Now all the software required by the build system is installed, there is however
 
 * Windows update should be run to pick up all the security updates for the newly installed build tools and Windows itself. Either do this manually or set updates to self-install again.
 * Consider disabling the auto-logon.
+
+## Certificates
+To run windows builds requires the signing of drivers and executables in several places, as such you need a signing certificate. Depending what you'll be using your new build machine for, use one of the two following guides:
+
+### Development
+Being a developer, you should not have access to machines with official signing certificates installed on them - if you do you better have good reasons for why. Regardless, you still need to be able to actually create test builds for your new shiny code, meaning you first need to create a test certificate for your machine. This whole process has been scripted for you and can be done as follows:
+
+visit the following URL:
+
+<pre>
+https://raw.githubusercontent.com/OpenXT/openxt/master/windows/mkbuildmachine/makecert.bat
+</pre>
+
+Copy the content of the URL to a file called makecert.bat to somewhere suitable on your PC. 
+
+Run "makecert.bat <Your Certificate Name>" at an Administrator command prompt, e.g. "makecert.bat developer"
+
+Done
+
+For good measure, what this script actually does is simple. First it creates the bits needed to sign code, wraps them into a pfx file and then adds this file to the User's personal certificate store. To test that everything went okay either run certmgr.msc or add the certificates snap in to mmc.exe. Either example should show the newly created signing key under "Certificates (Current User) -> Personal -> Certificates".
+
+### Official Builds
+
+An Official signing certificate and key will need to be installed on the new build machine to do release signed builds. This key should be installed on production build machines by the authorised Administrators.
+Once you have the key, you will need to install it by double clicking on it and following the instructions in the wizard (including providing a password to install the private key). To test that everything went okay either run certmgr.msc or add the certificates snap in to mmc.exe. Either example should show the Official signing key under "Certificates (Current User) -> Personal -> Certificates".
