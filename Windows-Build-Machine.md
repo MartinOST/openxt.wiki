@@ -17,13 +17,7 @@ All of the scripts to create a build machine (bare metal or VM) are stored in ht
 * '''Turn off''' Automatic Windows Updates as they can cause automatic reboots of the system. Suggest selecting the option "Download but let me choose when to install".
 * The system should be Activated with a valid windows licence to allow the various software packages to install and update correctly. This should have been done when you installed Windows but if you haven't this is just a reminder...
 * As the setup script will cause multiple reboots it is a good idea to setup autologon for the account used to run the setup scripts. From an administrator command prompt type "control userpasswords2" select the account and uncheck "Users must enter name and password" or use SysInternals' Autologon.exe.
-* A number of the installations with happen over the network via a CIFS/SMB. Ensure that the particular server is accessible ahead of time by attempting to open or map a UNC to one of the following: <br>
 * Run powershell as an Administrator and enter the command "Set-ExecutionPolicy Unrestricted"
-
-<pre>
-Cambridge: \\stove.cam.xci-test.com\xc_dist
-Bedford: \\fridge.bos.xci-test.com\xc_dist
-</pre>
 
 ### VM
 
