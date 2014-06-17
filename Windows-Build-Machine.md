@@ -84,3 +84,8 @@ An official signing certificate and key will need to be installed on the new bui
 ### NOTE: 
 
 The signing step in the build uses the Issuer Id of the certificate to locate the cert/key in the store. This name is sometimes the same for older and newer certificates - e.g. "John Doe, Inc". This can lead to a name collision if older expired certificates have the same Issuer Id and cause signing to fail. It is recommended that you remove expired certificates first before installing a new one.
+
+# Windows Build Process
+
+A separate page has all the details on how to perform the windows build after the Machine has been setted up.
+[Windows Build Process](Windows Build Process)
