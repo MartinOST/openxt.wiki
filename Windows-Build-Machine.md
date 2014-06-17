@@ -79,5 +79,4 @@ For good measure, what this script actually does is simple. First it creates the
 
 ### Official Builds
 
-An Official signing certificate and key will need to be installed on the new build machine to do release signed builds. This key should be installed on production build machines by the authorised Administrators.
-Once you have the key, you will need to install it by double clicking on it and following the instructions in the wizard (including providing a password to install the private key). To test that everything went okay either run certmgr.msc or add the certificates snap in to mmc.exe. Either example should show the Official signing key under "Certificates (Current User) -> Personal -> Certificates".
+An official signing certificate and key will need to be installed on the new build machine for release signed builds. This key should be installed on production build machines only by authorised Administrators.
