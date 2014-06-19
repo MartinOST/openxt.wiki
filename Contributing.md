@@ -45,5 +45,8 @@ You can make your changes and commit them just like you always do with git but b
 
 This is the part where you iterate and test. Please be sure to test your changes before submitting them for inclusion in the project. Once your testing is done and you're happy with the results log into git and use the pull request mechanism to get someone to review your commits.
 
+## Please do ...
+Build the code. Fork to your hearts content. Send us pull requests and discuss architecture, code and other related stuff in the discussion forums.
+
 ## Please don't ...
-Even if you've got write access to the repos in the OpenXT organization please don't push there directly. For now we're trying out the GitHub pull request mechanism to see if it's "the right way" to get code review done before commits go into the "official" OpenXT repos.
+Even if you have write access to the repos in the OpenXT organization please don't push there directly. For now we're trying out the GitHub pull request mechanism to see if it's "the right way" to get code review done before commits go into the "official" OpenXT repos. Circumventing the pull request and review process is discouraged.
