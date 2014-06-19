@@ -18,3 +18,13 @@ Within this directory is everything that is required to drive the windows build:
 * BuildSupport directory - Additional scripts to be used as sub-steps of/support for the build<br/>
 And additional bits:
 * mkbuildmachine directory - The scripts you used to [create your build machine](Windows Build Machine)
+
+## Running a build
+
+To run a complete build, the script winbuild-prepare.ps1 must be used first to generate the config.xml file, followed by the winbuild-all.ps1 script.
+
+    C:\Somewhere\build-scripts\windows> powershell .\winbuild-prepare.ps1 config=<config-file> build=<build number> tag=<tag name> branch=<branch name> certname=<signing-certificate-name> developer=<true|false>
+    C:\Somewhere\build-scripts\windows> powershell .\winbuild-all.ps1
+
+
+
