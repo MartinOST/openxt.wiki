@@ -12,6 +12,8 @@ There are a number of ways you can contribute to OpenXT. In the future we hope t
 
 To do this the first thing you need to do is build the existing code. This isn't particularly difficult but there is a learning curve. Start with the instructions here: [How to build OpenXT](https://github.com/OpenXT/openxt/wiki/How-to-build-OpenXT)
 
+At a high level our preferred workflow is simply: fork, change, submit a pull request. What follows is a description of one example of this workflow. This is not the only way to do this and if you like to do things a bit differently please do. The high level process is simply fork, change, pull request. If you have a particular git workflow that works for you we don't intend to dictate every step. If you're not sure you're doing it right or have questions, get in touch with the community and ask questions.
+
 ### Fork
 Once you've got a functional build the first thing you need to do is fork the relevant repo from the OpenXT organization. GitHub already has great docs for the using the fork and merge request features so be sure to read up on those first:
 
