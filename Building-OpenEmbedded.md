@@ -45,8 +45,8 @@ server that offers the new version.
 If you are intending to distribute the results of your build you should look into how the OpenXT release signing system works and figure out how you are going to handle your certifcates. Otherwise, run these commands: 
 
     mkdir certs  # make a certs directory inside the openxt directory
-    openssl genrsa -out certs/prod-cacert.pem 2048
-    openssl genrsa -out certs/dev-cacert.pem 2048
+    openssl genrsa -out certs/prod-cakey.pem 2048
+    openssl genrsa -out certs/dev-cakey.pem 2048
     openssl req -new -x509 -key certs/prod-cakey.pem -out certs/prod-cacert.pem -days 1095
     openssl req -new -x509 -key certs/dev-cakey.pem -out certs/dev-cacert.pem -days 1095
 
