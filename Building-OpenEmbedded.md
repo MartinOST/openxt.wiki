@@ -4,7 +4,9 @@ on simplifying the procedure and help is welcome.
                                                                                                                                                                  
 # The OpenEmbedded build                                                                                                                                                  
                                                                                                                                                                           
-## Basic OpenEmbedded packages Follow the instructions for debian at                                                                                                      
+## Basic OpenEmbedded packages 
+
+Follow the instructions for debian at                                                                                                      
 [OEandYourDistro on the OpenEmbedded                                                                                                                                      
 wiki](http://www.openembedded.org/wiki/OEandYourDistro#deb-based_distributions)                                                                                           
 for installing a few packages required to get OpenEmbedded                                                                                                                
