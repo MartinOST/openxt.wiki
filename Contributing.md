@@ -6,3 +6,8 @@ We're using the available free tools as much as possible. You're reading this on
 https://groups.google.com/forum/#!forum/openxt
 
 Feel free to join the group and discuss any / all aspects of the project. The use of these tools is subject to change in the future. If it turns out that (for instance) the Google Group doesn't work the way we want / need it may be that some will expend the resources to set up an "old-school" mailing list. But for now, we're sticking to the free stuff.
+
+## Workflow
+There are a number of ways you can contribute to OpenXT. In the future we hope to have documentation to describe how you can contribute through testing, documentation, translations etc. The first step though is getting people to contribute code.
+
+To do this the first thing you need to do is build the existing code. This isn't particularly difficult but there is a learning curve. Start with the instructions here: [How to build OpenXT](https://github.com/OpenXT/openxt/wiki/How-to-build-OpenXT)
