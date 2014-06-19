@@ -1,14 +1,12 @@
-Building OpenXT is current unfortunately quite tricky. We are working on simplifying the procedure and help is welcome.                                                                                                                         
-                                                                                                                                                                          
-                                                                                                                                                                 
-# The OpenEmbedded build                                                                                                                                                  
-                                                                                                                                                                          
+Building OpenXT is current unfortunately quite tricky. We are working on simplifying the procedure and help is welcome.
+
+# The OpenEmbedded build
 ## Basic OpenEmbedded packages 
 
-Follow the instructions for debian at [OEandYourDistro on the OpenEmbedded wiki](http://www.openembedded.org/wiki/OEandYourDistro#deb-based_distributions) for installing a few packages required to get OpenEmbedded                                                                                                                
-going. OpenEmbedded itself will download and install a lot of                                                                                                             
-toolchain materials (e.g. specific compiler versions).                                                                                                                    
-                                                                                                                                                                          
+Follow the instructions for debian at [OEandYourDistro on the OpenEmbedded wiki](http://www.openembedded.org/wiki/OEandYourDistro#deb-based_distributions)
+for installing a few packages required to get OpenEmbedded going. OpenEmbedded itself will download 
+and install a lot of toolchain materials (e.g. specific compiler versions).
+
 ## Additional OpenXT specific packages                                                                                                                                    
                                                                                                                                                                           
 Install also these Debian packages:                                                                                                                                       
