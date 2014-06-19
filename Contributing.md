@@ -5,4 +5,4 @@ We're using the available free tools as much as possible. You're reading this on
 
 https://groups.google.com/forum/#!forum/openxt
 
-Feel free to join the group and discuss any / all aspects of the project.
+Feel free to join the group and discuss any / all aspects of the project. The use of these tools is subject to change in the future. If it turns out that (for instance) the Google Group doesn't work the way we want / need it may be that some will expend the resources to set up an "old-school" mailing list. But for now, we're sticking to the free stuff.
