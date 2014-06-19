@@ -1,7 +1,8 @@
+# Building OpenEmbedded
+
 Building OpenXT is current unfortunately quite tricky. We are working on simplifying the procedure and help is welcome.
 
-# The OpenEmbedded build
-## Basic OpenEmbedded packages 
+## Basic OpenEmbedded build machine setup
 
 Follow the instructions for debian at [OEandYourDistro on the OpenEmbedded wiki](http://www.openembedded.org/wiki/OEandYourDistro#deb-based_distributions)
 for installing a few packages required to get OpenEmbedded going. OpenEmbedded itself will download 
