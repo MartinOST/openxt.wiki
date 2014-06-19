@@ -36,4 +36,14 @@ origin  git://github.com/OpenXT/xenclient-oe.git (fetch)
 origin  git://github.com/OpenXT/xenclient-oe.git (push)
 ```
 
-Knowing that the OpenXT build scripts checkout this repo at this specific path isn't something that people will know off the top of their head. This is where the learning curve for contributing to OpenXT is steepest. The best thing to do when you have questions like this is to go into the #openxt IRC channel on freenode and ask.
+Knowing that the OpenXT build scripts checkout this repo at this specific path isn't something that people will know off the top of their head. This is where the learning curve for contributing to OpenXT is steepest. The best thing to do when you have questions about this sort of thing is to go into the #openxt IRC channel on freenode and ask.
+
+### Push to your Fork & make a pull request
+You can make your changes and commit them just like you always do with git but before you can push you need to set up the remote to your fork as described above. When you push your work, be sure to name your remote:
+
+`$ git push mygit master`
+
+This is the part where you iterate and test. Please be sure to test your changes before submitting them for inclusion in the project. Once your testing is done and you're happy with the results log into git and use the pull request mechanism to get someone to review your commits.
+
+## Please don't ...
+Even if you've got write access to the repos in the OpenXT organization please don't push there directly. For now we're trying out the GitHub pull request mechanism to see if it's "the right way" to get code review done before commits go into the "official" OpenXT repos.
