@@ -14,6 +14,10 @@ Install also these Debian packages:
  
     ghc guilt iasl quilt bin86 bcc libsdl1.2-dev liburi-perl genisoimage
 
+## Bash vs Bourne
+
+Be sure that your build system is using bash as the default system shell. Both Debian and Ubuntu use dash instead and the 'bashisms' in a lot of the build metadata will cause failures unless `/bin/sh` is a symlink to `/bin/bash`. The Ubuntu section of of the [OE and Your Distro](http://www.openembedded.org/wiki/OEandYourDistro#Ubuntu) describes a work-around for this issue.
+
 ## Clone openxt.git
 
 The first build scripts exist in openxt.git (along with this README.md file), so clone that:
