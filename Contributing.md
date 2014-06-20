@@ -25,7 +25,7 @@ Once you've got a functional build the first thing you need to do is fork the re
 
 For a simple example we can look at some of my previous work in which I modified some of our build metadata. In this example I moved some bitbake functionality common to two image recipes into a class and added a little bit of logging to detect a weird edge case that has given me trouble in some testing. Before you make any changes though, be sure to fork the relevant git repo from the OpenXT organization (did I say that already?). So in this case our build metadata is in the `xenclient-oe.git` repo so I'd fork that.
 
-Once you've got your own fork of the repo you need to go into the right place in your local build and set up a new remote to work from your fork. Let's assume that your build tree is relative to `/usr/src`. You'd want to go into the directory where the `xenclient-oe.git` repo is checked out and set up your new rewmote:
+Once you've got your own fork of the repo you need to go into the right place in your local build and set up a new remote to work from your fork. Let's assume that your build tree is relative to `/usr/src`. You'd want to go into the directory where the `xenclient-oe.git` repo is checked out and set up your new remote:
 
 ```sh
 $ cd /usr/src/openxt/build/oe
