@@ -18,7 +18,7 @@ Install also these Debian packages:
 
 The first build scripts exist in openxt.git (along with this README.md file), so clone that:
 
-    git clone git://git@github.com/OpenXT/openxt.git
+    git clone git://github.com/OpenXT/openxt.git
 
 You can of course clone your own fork. Be aware that there are another approximately 60 OpenXT repositories that will be checked out next.
 
