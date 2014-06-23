@@ -8,7 +8,7 @@ converted user docs [rick]
 
 content from wiki - (find useful pages, how stuff works eg. tomasz's pages)
 
-[Contributing](How to contribute to OpenXT)
+<a href="https://github.com/OpenXT/openxt/wiki/Contributing">How to contribute to OpenXT</a>
 
 [open bugs](Existing OpenXT bugs)
 
