@@ -26,5 +26,8 @@ To run a complete build, the script winbuild-prepare.ps1 must be used first to g
     C:\Somewhere\build-scripts\windows> powershell .\winbuild-prepare.ps1 config=<config-file> build=<build number> tag=<tag name> branch=<branch name> certname=<signing-certificate-name> developer=<true|false>
     C:\Somewhere\build-scripts\windows> powershell .\winbuild-all.ps1
 
+A typical developer prepare command would look like:
 
+    C:\Somewhere\build-scripts\windows> powershell .\winbuild-prepare.ps1 config=sample-config.xml build=123456 branch=master certname=xen developer=true
 
+Where xen is the name of the certificate generated
