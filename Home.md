@@ -10,8 +10,6 @@ content from wiki - (find useful pages, how stuff works eg. tomasz's pages)
 
 <a href="https://github.com/OpenXT/openxt/wiki/Contributing">How to contribute to OpenXT</a>
 
-[open bugs](Existing OpenXT bugs)
-
 Discussion
 ==========
 
