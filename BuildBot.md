@@ -116,3 +116,7 @@ copy.sh:
     # chown -R buildbot *
 
 ## Starting and testing
+    # /etc/init.d/buildbot stop
+    # /etc/init.d/buildbot start
+Then open http://127.0.0.1:8010 in a web browser.  
+As the scheduler is disabled, the only way to start a build is to force it, the the builder page.
