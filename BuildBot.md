@@ -58,8 +58,9 @@ Below is the content of my /etc/default/buildbot
 
 
 ## Creating the build scripts
-In /home/buildbot/build, I created the scripts corresponding to the steps added to the factory:  
-clean.sh:
+In /home/buildbot/build, I created the scripts corresponding to the steps added to the factory:
+
+### clean.sh
 
     #!/bin/bash
     
@@ -70,7 +71,7 @@ clean.sh:
 That removes the whole build tree and create an empty folder for the new build.  
 If the previous build finished, or at least lasted for a while, this step could take more than 15 minutes...
 
-fetch.sh:
+### fetch.sh
 
     #!/bin/bash
     
@@ -84,7 +85,7 @@ fetch.sh:
 This fetches all the repository for the local git mirror.  
 The fetch should take less than 10 seconds, hopefully not enough time for somebody to push half a feature!
 
-build.sh:
+### build.sh
 
     #!/bin/bash -ex
     
@@ -111,7 +112,7 @@ build.sh:
 This step clones the main openxt repo and overwrites some config bits to match the setup.  
 This assumes that a valid set of certificates has been created in /home/buildbot/build/certs
 
-copy.sh:
+### copy.sh
 
     #!/bin/bash
     
