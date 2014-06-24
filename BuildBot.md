@@ -67,6 +67,9 @@ clean.sh:
     rm -rf build
     mkdir build
 
+That removes the whole build tree and create an empty folder for the new build.  
+If the previous build finished, or at least lasted for a while, this step could take more than 15 minutes...
+
 fetch.sh:
 
     #!/bin/bash
@@ -77,6 +80,9 @@ fetch.sh:
         git fetch --all
         cd - > /dev/null
     done
+
+This fetches all the repository for the local git mirror.  
+The fetch should take less than 10 seconds, hopefully not enough time for somebody to push half a feature!
 
 build.sh:
 
@@ -90,10 +96,10 @@ build.sh:
     cp example-config .config
     cat <<EOF >> .config
     OPENXT_GIT_MIRROR="file:///home/buildbot/build/git"
-    REPO_PROD_CACERT="/home/jed/build/140619/openxt/certs/prod-cacert.pem"
-    REPO_DEV_CACERT="/home/jed/build/140619/openxt/certs/dev-cacert.pem"
-    REPO_DEV_SIGNING_CERT="/home/jed/build/140619/openxt/certs/dev-cacert.pem"
-    REPO_DEV_SIGNING_KEY="/home/jed/build/140619/openxt/certs/dev-cakey.pem"
+    REPO_PROD_CACERT="/home/buildbot/build/certs/prod-cacert.pem"
+    REPO_DEV_CACERT="/home/buildbot/build/certs/dev-cacert.pem"
+    REPO_DEV_SIGNING_CERT="/home/buildbot/build/certs/dev-cacert.pem"
+    REPO_DEV_SIGNING_KEY="/home/buildbot/build/certs/dev-cakey.pem"
     EOF
     ./do_build.sh | tee build.log
     ret=${PIPESTATUS[0]}
@@ -102,12 +108,17 @@ build.sh:
     
     exit $ret
 
+This step clones the main openxt repo and overwrites some config bits to match the setup.  
+This assumes that a valid set of certificates has been created in /home/buildbot/build/certs
+
 copy.sh:
 
     #!/bin/bash
     
     umask 0022
     cp build/openxt/build-output/openxt-dev--master/iso/installer.iso /var/www/openxt/installer.iso
+
+This steps copies the resulting OpenXT iso to the local web server, assuming that buildbot has write access to /var/www/openxt
 
 ## Mirroring the repositories
     # cd /home/buildbot/build
