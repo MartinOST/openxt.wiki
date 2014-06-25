@@ -1,2 +1,1 @@
-XT is Extreme!
-Yea verily.
+Coming soon...
