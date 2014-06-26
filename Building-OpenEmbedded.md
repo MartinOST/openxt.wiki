@@ -1,6 +1,6 @@
 # Building OpenEmbedded
 
-Building OpenXT is current unfortunately quite tricky. We are working on simplifying the procedure and help is welcome.
+OpenEmbedded (OE) is used to build the OpenXT installer ISO and all of the VMs that make up the OpenXT system. Currently, due to some limitations in our build, we recommend the use of Debian Squeeze as the distro for your build system. There are other distros that can be made to work but they require some ugly hacks in places.
 
 ## Basic OpenEmbedded build machine setup
 
