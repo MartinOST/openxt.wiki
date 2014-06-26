@@ -103,7 +103,7 @@ Setup OE:
 
 > ./do_build.sh -s setupoe
 
-Make sure OE builds for x32 (running kernel uname shows x86_64)
+Make sure OE builds for x32 (running kernel uname shows x86_64):
 
 > echo 'BUILD_ARCH="i686"' >> ~/openxt/build/oe/xenclient/conf/local.conf
 
