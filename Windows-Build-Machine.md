@@ -28,18 +28,10 @@ All of the scripts to create a build machine (bare metal or VM) are stored in ht
 * Check that no login screen shows after reboot
 
 ## Ready To Start
-To start the process, you need to get the winbuild-setup.ps1 and config.xml files. Open Internet Explorer and visit the following URL:
+To start the process, you need to get the winbuild-setup.ps1 and config.xml files. Use any web browser other than InternetExplorer to download the following files to the same directory. Right click and select 'save as...' leaving the names unchanged:
 
 [https://raw.githubusercontent.com/OpenXT/openxt/master/windows/mkbuildmachine/winbuild-setup.ps1](https://raw.githubusercontent.com/OpenXT/openxt/master/windows/mkbuildmachine/winbuild-setup.ps1)
-
-Copy the content of the URL to a file called **winbuild-setup.ps1** to somewhere suitable on your PC. You might care that windows is not hiding the file extension.
-
-Then visit the URL:
-
 [https://raw.githubusercontent.com/OpenXT/openxt/master/windows/mkbuildmachine/config.xml](https://raw.githubusercontent.com/OpenXT/openxt/master/windows/mkbuildmachine/config.xml)
-
-Copy the content of the URL to a file called say **config.xml** next to winbuild-setup.ps1.
-
 
 To kick off the installation of all the software needed on the build machine run winbuild-setup.ps1 from an Administrator cmd prompt as shown here:<br>
 
