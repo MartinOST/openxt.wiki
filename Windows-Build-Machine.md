@@ -40,9 +40,12 @@ Then visit the URL:
 
 Copy the content of the URL to a file called say **config.xml** next to winbuild-setup.ps1.
 
+
 To kick off the installation of all the software needed on the build machine run winbuild-setup.ps1 from an Administrator cmd prompt as shown here:<br>
 
 `powershell ./winbuild-setup.ps1 config.xml`
+
+(Alternatively, install [http://msysgit.github.io/](http://msysgit.github.io), use the git bash shell to git clone https://github.com/OpenXT/openxt.git and then run that command from the windows/mkbuildmachine directory)
 
 This will cause the Machine to reboot several times.
 Wait until all is finished.
