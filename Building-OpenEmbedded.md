@@ -1,14 +1,14 @@
 # Building OpenEmbedded
 
-OpenEmbedded (OE) is used to build the OpenXT installer ISO and all of the VMs that make up the OpenXT system. Currently, due to some limitations in our build, we recommend the use of Debian Squeeze as the distro for your build system. There are other distros that can be made to work but they require some ugly hacks in places.
+OpenEmbedded (OE) is used to build the OpenXT installer ISO and all of the VMs that make up the OpenXT system. Currently, due to our dependency on the older 6.12 version of the Haskell compiler, we recommend the use of Debian Squeeze as the distro for your build system. All build machines must be 32bit as well due to a few places where our build scripts invoke tools or use libraries on the host system.
+
+There are other distros that can be made to work but they require some ugly hacks in places. If you've have built OpenXT successfully on a platform not mentioned here please make a new page and link to your instructions here.
 
 ## Basic OpenEmbedded build machine setup
 
 Follow the instructions for debian at [OEandYourDistro on the OpenEmbedded wiki](http://www.openembedded.org/wiki/OEandYourDistro#deb-based_distributions)
 for installing a few packages required to get OpenEmbedded going. OpenEmbedded itself will download 
 and install a lot of toolchain materials (e.g. specific compiler versions).
-
-Currently the recommended Debian distro is Squeeze (AKA "Old Stable"). The reason for this is our dependency on the 6.12 version of GHC (the Haskell compiler). Debian Wheezy ships 7.5 and it won't build our Haskell bits. There is currently a workaround documented here for using Wheezy and they're noted in-line.
 
 ## Additional OpenXT specific packages
 
