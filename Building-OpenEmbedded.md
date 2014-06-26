@@ -8,11 +8,36 @@ Follow the instructions for debian at [OEandYourDistro on the OpenEmbedded wiki]
 for installing a few packages required to get OpenEmbedded going. OpenEmbedded itself will download 
 and install a lot of toolchain materials (e.g. specific compiler versions).
 
+Currently the recommended Debian distro is Squeeze (AKA "Old Stable"). The reason for this is our dependency on the 6.12 version of GHC (the Haskell compiler). Debian Wheezy ships 7.5 and it won't build our Haskell bits. There is currently a workaround documented here for using Wheezy and they're noted in-line.
+
 ## Additional OpenXT specific packages
 
-Install also these Debian packages:
+On Squeeze, install these additional packages:
  
     ghc guilt iasl quilt bin86 bcc libsdl1.2-dev liburi-perl genisoimage
+
+On Wheezy, install these additional packages:
+
+    guilt iasl quilt bin86 bcc libncurses5-dev libsdl1.2-dev liburi-perl genisoimage
+
+The Wheezy ghc won't work with our Haskell bits so we need to install the 6.12 binaries from haskell.org. These require a few packages unavailable in Wheezy so we need to manually download and install them from the Squeeze repos. You can get the two needed packages here:
+
+[https://packages.debian.org/eo/squeeze/i386/libgmpxx4ldbl/download](https://packages.debian.org/eo/squeeze/i386/libgmpxx4ldbl/download)
+
+[https://packages.debian.org/eo/squeeze/i386/libgmp3-dev/download](https://packages.debian.org/eo/squeeze/i386/libgmp3-dev/download)
+
+Select the mirror closest to you and save the `deb` files on your system. Install them with dpkg:
+
+    sudo dpkg -i libgmpxx4ldbl_4.3.2+dfsg-1_i386.deb libgmp3-dev_4.3.2+dfsg-1_i386.deb
+
+Then download and install the i386 GHC 6.12.3 binary distribution from haskell.org:
+
+    cd /tmp
+    wget http://www.haskell.org/ghc/dist/6.12.3/ghc-6.12.3-i386-unknown-linux-n.tar.bz2
+    tar jxf ghc-6.12.3-i386-unknown-linux-n.tar.bz2
+    cd ghc-6.12.3
+    ./configure --prefix=/usr
+    sudo make install
 
 ## Bash vs Bourne
 
