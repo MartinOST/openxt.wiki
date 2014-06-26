@@ -33,6 +33,8 @@ To start the process, you need to get the winbuild-setup.ps1 and config.xml file
 [https://raw.githubusercontent.com/OpenXT/openxt/master/windows/mkbuildmachine/winbuild-setup.ps1](https://raw.githubusercontent.com/OpenXT/openxt/master/windows/mkbuildmachine/winbuild-setup.ps1)
 [https://raw.githubusercontent.com/OpenXT/openxt/master/windows/mkbuildmachine/config.xml](https://raw.githubusercontent.com/OpenXT/openxt/master/windows/mkbuildmachine/config.xml)
 
+Once these files are downloaded use Windows Explorer to locate the `winbuild-setup.ps1` file, right click on it and select 'Properties'. At the bottom of the file properties dialog box click the button labeled 'Unblock'. Apply These changes and close the 'Properties' dialog. If you do not 'Unblock' the power shell script each time the script is run you will be prompted with a warning message that the file came from the internet and that it may be dangerous. This will cause all automated restarts to wait for your permission before proceeding. We recommend 'Unblock'ing this script so you don't have to babysit your install too closely.
+
 To kick off the installation of all the software needed on the build machine run winbuild-setup.ps1 from an Administrator cmd prompt as shown here:<br>
 
 `powershell ./winbuild-setup.ps1 config.xml`
