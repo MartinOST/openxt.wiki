@@ -3,7 +3,7 @@ The recommended OpenXT build environment is 32-bit debian squeeze.  For those th
 You may follow the instructions to configure LXC, available at:
 https://wiki.debian.org/LXC
 
-### On debian jessie x64
+### debian jessie x64 instructions
 
 Setup cgroup:
 
