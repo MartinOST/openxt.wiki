@@ -51,17 +51,7 @@ Now all the software required by the build system is installed, there is however
 To run windows builds requires the signing of drivers and executables in several places, as such you need a signing certificate. Depending what you'll be using your new build machine for, use one of the two following guides:
 
 ### Development
-Being a developer, you should not have access to machines with official signing certificates installed on them - if you do you better have good reasons for why. Regardless, you still need to be able to actually create test builds for your new shiny code, meaning you first need to create a test certificate for your machine. This whole process has been scripted for you and can be done as follows:
-
-visit the following URL:
-
-<pre>
-https://raw.githubusercontent.com/OpenXT/openxt/master/windows/mkbuildmachine/makecert.bat
-</pre>
-
-Copy the content of the URL to a file called makecert.bat to somewhere suitable on your PC. 
-
-Run "makecert.bat <Your Certificate Name>" at an Administrator command prompt, e.g. from an administrator cmd window:
+Being a developer, you should not have access to machines with official signing certificates installed on them - if you do you better have good reasons for why. Regardless, you still need to be able to actually create test builds for your new shiny code, meaning you first need to create a test certificate for your machine. This whole process has been scripted for you in the script [makecert.bat](https://github.com/OpenXT/openxt/blob/master/windows/mkbuildmachine/makecert.bat). So, if you cloned openxt.git earlier, run "makecert.bat <Your Certificate Name>" at an Administrator command prompt, e.g. from an administrator cmd window:
 
     cd openxt\windows\mkbuildmachine
     makecert developer
