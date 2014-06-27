@@ -25,8 +25,17 @@ And additional bits:
 
 To run a complete build, the script winbuild-prepare.ps1 must be used first to generate the config.xml file, followed by the winbuild-all.ps1 script. For example:
 
+    c:
     cd \Somewhere\openxt\windows
     powershell .\winbuild-prepare.ps1 config=sample-config.xml build=123456 branch=master certname=developer developer=true
     powershell .\winbuild-all.ps1
 
 Where developer is the name of the signing certificate.
+
+## Verification of your build 
+
+In Windows Explorer right click and select properties on C:\Somewhere\openxt\windows\msi-installer\iso\windows\setup.exe. There should be a tab called Digital Signatures and you should see the name of your certificate ("developer" in our example).
+
+## Installing your tools on an OpenXT VM
+
+The easiest way to test your Windows build is to copy  C:\Somewhere\openxt\windows\msi-installer\iso directory on to a OpenXT Windows VM and run the windows\setup.exe file which should install files. Note that unattendedInstall.bat has references to certificates in https://github.com/OpenXT/msi-installer/tree/master/iso/windows/SupportFiles which would need to be updated to install the certificate you used to build.
