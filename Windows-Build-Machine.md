@@ -65,7 +65,7 @@ https://raw.githubusercontent.com/OpenXT/openxt/master/windows/mkbuildmachine/ma
 
 Copy the content of the URL to a file called makecert.bat to somewhere suitable on your PC. 
 
-Run "makecert.bat <Your Certificate Name>" at an Administrator command prompt, e.g. "makecert.bat developer"
+Run "makecert.bat <Your Certificate Name>" at an Administrator command prompt, e.g. "makecert.bat developer". You will be prompted for a password several times; for scratch development certificates we typically leave this blank, and say yes when asked to create private key without password protection. You will also be prompted to install the certificate and should answer yes. 
 
 For good measure, what this script actually does is simple. First it creates the bits needed to sign code, wraps them into a pfx file and then adds this file to the User's personal certificate store. To test that everything went okay either run certmgr.msc or add the certificates snap in to mmc.exe. Either example should show the newly created signing key under "Certificates (Current User) -> Personal -> Certificates".
 
