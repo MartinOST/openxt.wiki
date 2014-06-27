@@ -21,13 +21,10 @@ And additional bits:
 
 ## Running a build
 
-To run a complete build, the script winbuild-prepare.ps1 must be used first to generate the config.xml file, followed by the winbuild-all.ps1 script.
+To run a complete build, the script winbuild-prepare.ps1 must be used first to generate the config.xml file, followed by the winbuild-all.ps1 script. For example:
 
-    C:\Somewhere\build-scripts\windows> powershell .\winbuild-prepare.ps1 config=<config-file> build=<build number> tag=<tag name> branch=<branch name> certname=<signing-certificate-name> developer=<true|false>
-    C:\Somewhere\build-scripts\windows> powershell .\winbuild-all.ps1
+    cd \Somewhere\openxt\windows
+    powershell .\winbuild-prepare.ps1 config=sample-config.xml build=123456 branch=master certname=developer developer=true
+    powershell .\winbuild-all.ps1
 
-A typical developer prepare command would look like:
-
-    C:\Somewhere\build-scripts\windows> powershell .\winbuild-prepare.ps1 config=sample-config.xml build=123456 branch=master certname=developer developer=true
-
-Where xen is the name of the certificate generated
+Where developer is the name of the signing certificate.
