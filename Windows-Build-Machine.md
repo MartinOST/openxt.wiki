@@ -38,7 +38,8 @@ Now, use a administrator cmd window and from the directory you cloned openxt run
     powershell .\winbuild-setup.ps1 config.xml
 
 This will cause the Machine to reboot several times.
-Wait until all is finished. You will see a cmd window with the message "Completed Installation of Tools - Press enter to exit" if everything worked out.
+Wait until all is finished. You will see a cmd window with the message "Completed Installation of Tools - Press enter to exit" if everything worked out. Note that the config.xml contains the working state of the install during reboot, and updated versions of the config.xml are written to disk during the installation, for instance to track the state of the install during the reboots involved.
+
 
 ## Further Setup
 
