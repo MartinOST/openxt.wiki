@@ -4,10 +4,12 @@ This page describes how the Windows build process operates and to run a build yo
 
 Having set up a build machine, everything is ready for you to perform a build. Within the git repository "openxt.git" is everything you need to compile all of the Windows components and package them. To get this process started check out openxt.git to any location on the build machine and navigate into the "windows" folder:
 
-    C:\Somewhere> git clone https://github.com/OpenXT/openxt.git
-    C:\Somewhere> cd openxt\windows
+    mkdir C:\Somewhere
+    c:
+    cd \Somewhere
+    git clone https://github.com/OpenXT/openxt.git
 
-NOTE: DO NOT CLONE INTO A PATH CONTAINING SPACES THE BUILD WILL FAIL DUE TO XC-WINDOWS' RELIANCE ON THE WINDDK.
+NOTE: DO NOT CLONE INTO A PATH CONTAINING SPACES BECAUSE THE BUILD WILL FAIL DUE TO XC-WINDOWS' RELIANCE ON THE WINDDK.
 
 ## Contents of openxt/windows
 
