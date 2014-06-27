@@ -28,7 +28,9 @@ All of the scripts to create a build machine (bare metal or VM) are stored in ht
 * Check that no login screen shows after reboot
 
 ## Ready To Start
-Install [http://msysgit.github.io/](http://msysgit.github.io), then use the git bash shell to git clone openxt:
+We have a script which installs all necessary software, including the .Net framework, cygwin, Visual Studio 2012 premium (unactivated and usable for 30 days) and the WDK. This is only expected to work on a fresh installation of Windows. (If you already have some software installed then review the config.xml and set steps you don't want to run to execute="false").
+
+Install [http://msysgit.github.io/](http://msysgit.github.io), (do not install github for Windows since that installs .Net which will confuse the setup script which also tries to install .Net). Then use the git bash shell to git clone openxt:
 
     git clone https://github.com/OpenXT/openxt.git 
 
