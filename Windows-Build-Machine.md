@@ -28,21 +28,17 @@ All of the scripts to create a build machine (bare metal or VM) are stored in ht
 * Check that no login screen shows after reboot
 
 ## Ready To Start
-To start the process, you need to get the winbuild-setup.ps1 and config.xml files. Use any web browser other than InternetExplorer to download the following files to the same directory. Right click and select 'save as...' leaving the names unchanged:
+Install [http://msysgit.github.io/](http://msysgit.github.io), then use the git bash shell to git clone openxt:
 
-[https://raw.githubusercontent.com/OpenXT/openxt/master/windows/mkbuildmachine/winbuild-setup.ps1](https://raw.githubusercontent.com/OpenXT/openxt/master/windows/mkbuildmachine/winbuild-setup.ps1)
-[https://raw.githubusercontent.com/OpenXT/openxt/master/windows/mkbuildmachine/config.xml](https://raw.githubusercontent.com/OpenXT/openxt/master/windows/mkbuildmachine/config.xml)
+    git clone https://github.com/OpenXT/openxt.git 
 
-Once these files are downloaded use Windows Explorer to locate the `winbuild-setup.ps1` file, right click on it and select 'Properties'. At the bottom of the file properties dialog box click the button labeled 'Unblock'. Apply These changes and close the 'Properties' dialog. If you do not 'Unblock' the power shell script each time the script is run you will be prompted with a warning message that the file came from the internet and that it may be dangerous. This will cause all automated restarts to wait for your permission before proceeding. We recommend 'Unblock'ing this script so you don't have to babysit your install too closely.
+Now, use a administrator cmd window and from the directory you cloned openxt run:
 
-To kick off the installation of all the software needed on the build machine run winbuild-setup.ps1 from an Administrator cmd prompt as shown here:<br>
-
-`powershell ./winbuild-setup.ps1 config.xml`
-
-(Alternatively, install [http://msysgit.github.io/](http://msysgit.github.io), use the git bash shell to git clone https://github.com/OpenXT/openxt.git and then run that command from the windows/mkbuildmachine directory)
+    cd openxt\windows\mkbuildmachine
+    powershell .\winbuild-setup.ps1 config.xml
 
 This will cause the Machine to reboot several times.
-Wait until all is finished.
+Wait until all is finished. You will see a cmd window with the message "Completed Installation of Tools - Press enter to exit" if everything worked out.
 
 ## Further Setup
 
@@ -65,9 +61,14 @@ https://raw.githubusercontent.com/OpenXT/openxt/master/windows/mkbuildmachine/ma
 
 Copy the content of the URL to a file called makecert.bat to somewhere suitable on your PC. 
 
-Run "makecert.bat <Your Certificate Name>" at an Administrator command prompt, e.g. "makecert.bat developer". You will be prompted for a password several times; for scratch development certificates we typically leave this blank, and say yes when asked to create private key without password protection. You will also be prompted to install the certificate and should answer yes. 
+Run "makecert.bat <Your Certificate Name>" at an Administrator command prompt, e.g. from an administrator cmd window:
 
-For good measure, what this script actually does is simple. First it creates the bits needed to sign code, wraps them into a pfx file and then adds this file to the User's personal certificate store. To test that everything went okay either run certmgr.msc or add the certificates snap in to mmc.exe. Either example should show the newly created signing key under "Certificates (Current User) -> Personal -> Certificates".
+    cd openxt\windows\mkbuildmachine
+    makecert developer
+
+You will be prompted for a certificate protection password several times; for scratch development certificates we typically leave this blank, and say yes when asked to create private key without password protection. You will also be prompted to install the certificate and should answer yes. Note that there seems to be a problem importing the certificate if you do supply a pasword.
+
+What this script actually does is simple. First it creates the bits needed to sign code, wraps them into a pfx file and then adds this file to the User's personal certificate store. To test that everything went okay either run certmgr.msc or add the certificates snap in to mmc.exe. Either example should show the newly created signing key under "Certificates (Current User) -> Personal -> Certificates".
 
 ### Official Builds
 
