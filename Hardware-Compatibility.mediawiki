@@ -10,10 +10,49 @@ This legend describes the intended purpose of each column in the <a href="#hcl_t
 | Column
 | Meaning
 |-
+| Platform
+|
+|-
+| CPU
+|
+|-
+| Graphics
+|
+|-
+| Firmware Version
+|
+|-
+| Network Adapter(s)
+|
+|-
+| Audio Device
+|
+|-
 !colspan="2" | Test Cases
 |-
 | Column
 | Meaning
+|-
+| TXT
+|
+|-
+| TPM
+|
+|-
+| HVM
+|
+|-
+| IOMMU
+|
+|-
+| Network
+|
+|-
+| Graphics
+|
+|-
+| Audio
+|
 |-
 !colspan="2" | Test Results
 |-
