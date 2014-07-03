@@ -9,7 +9,7 @@ OpenXT depends heavily on hardware to support software features. At times we run
 | CPU
 | Graphics
 | Firmware Version
-| Network Adapter
+| Network Adapter(s)
 | Audio Device
 | TXT
 | TPM
