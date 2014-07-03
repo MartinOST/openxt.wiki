@@ -68,9 +68,8 @@ This legend describes the intended purpose of each column in the <a href="#hcl_t
 
 <h2><a id="hcl_table">OpenXT HCL</a></h2>
 {| class="wikitable"
-!colspan="6"| Attributes
+!colspan="8"| Attributes
 !colspan="7"| Test Cases
-!rowspan="2"| Attribution
 |-
 | Platform
 | CPU
@@ -78,6 +77,8 @@ This legend describes the intended purpose of each column in the <a href="#hcl_t
 | Firmware Version
 | Network Adapter(s)
 | Audio Device
+| Reported By
+| Verified By
 | TXT
 | TPM
 | HVM
