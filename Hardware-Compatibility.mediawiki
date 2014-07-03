@@ -1,13 +1,31 @@
 OpenXT depends heavily on hardware to support software features. At times we run into problems with platforms (laptops / desktops etc) and their implementations of these hardware features. This page is a place where the OpenXT community can track the testing done on the available platforms and the level of support each platform provides. We expect this will start with developers reporting their successes and failures for their test systems but eventually we hope that OEMs will participate as well.
 
 <h2>OpenXT HCL Table Legend</h2>
-This legend describes the intended purpose of each column in the <a href="#hcl_table">OpenXT HCL</a> table
-{| class="wikitable"
-| Marking & Color
-| Meaning
+This legend describes the intended purpose of each column in the <a href="#hcl_table">OpenXT HCL</a> table.
+
+'''Note''': that I can't get the GitHub wiki to respect MediaWiki 'style' attributes so I can't figure out how to color the cell backgrounds. Anyone figure this out feel free to make 'success' green and 'fail' red.
+{|
+!colspan="2" | Attributes
 |-
 | Column
 | Meaning
+!span="2"
+|-
+!colspan="2" | Test Cases
+|-
+| Column
+| Meaning
+|-
+!colspan="2" | Test Results
+|-
+| Value
+| Meaning
+|-
+| Success
+| The string "Success" indicates that the hardware component functions as expected and the test passes. This is only valid in a "Test Case" column.
+|-
+| Fail
+| the string "Fail" indicates that the hardware component does not function as expected and the test failed. This is only valid in a "Test Case" column
 |}
 
 <h2><a id="hcl_table">OpenXT HCL</a></h2>
