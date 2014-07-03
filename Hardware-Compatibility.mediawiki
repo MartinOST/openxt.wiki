@@ -1,18 +1,21 @@
 OpenXT depends heavily on hardware to support software features. At times we run into problems with platforms (laptops / desktops etc) and their implementations of these hardware features. This page is a place where the OpenXT community can track the testing done on the available platforms and the level of support each platform provides. We expect this will start with developers reporting their successes and failures for their test systems but eventually we hope that OEMs will participate as well.
 
 {| class="wikitable"
-!colspan="5"| Attributes
-!colspan="6"| Test Cases
+!colspan="6"| Attributes
+!colspan="7"| Test Cases
+!rowspan="2"| Attribution
 |-
 | Platform
 | CPU
 | Graphics
 | Firmware Version
 | Network Adapter
+| Audio Device
 | TXT
 | TPM
 | HVM
 | IOMMU
 | Network
 | Graphics
+| Audio
 |}
