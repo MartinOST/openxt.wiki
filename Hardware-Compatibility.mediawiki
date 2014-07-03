@@ -28,6 +28,12 @@ This legend describes the intended purpose of each column in the <a href="#hcl_t
 | Audio Device
 |
 |-
+| Reported By
+|
+|-
+| Verified By
+|
+|-
 !colspan="2" | Test Cases
 |-
 | Column
