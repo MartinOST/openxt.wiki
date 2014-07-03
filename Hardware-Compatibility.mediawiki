@@ -9,7 +9,6 @@ This legend describes the intended purpose of each column in the <a href="#hcl_t
 |-
 | Column
 | Meaning
-!span="2"
 |-
 !colspan="2" | Test Cases
 |-
