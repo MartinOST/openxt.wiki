@@ -2,7 +2,7 @@ If you're trying to build OpenXT on Debian Wheezy you'll need to install ...
 
 ## Packages
 
-    guilt iasl quilt bin86 bcc libncurses5-dev libsdl1.2-dev liburi-perl genisoimage
+    guilt iasl quilt bin86 bcc libncurses5-dev libsdl1.2-dev liburi-perl genisoimage policycoreutils
 
 The Wheezy ghc won't work with our Haskell bits so we need to install the 6.12 binaries from haskell.org. These require a few packages unavailable in Wheezy so we need to manually download and install them from the Squeeze repos. You can get the three needed packages here:
 
