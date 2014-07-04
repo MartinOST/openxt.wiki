@@ -35,11 +35,15 @@ This legend describes the intended purpose of each column in the <a href="#openx
 | Column
 | Description
 |-
+
 | Reported By
 | The GitHub handle of the user adding data to the HCL table. Please announce all additions on the [https://groups.google.com/forum/#!forum/openxt OpenXT Google Group].
 |-
 | Verified By
 | The GitHub handle of an additional user who has reproduced the same results on the same system.
+|-
+| OpenXT Release
+| The version of XT used to produce these test results. We don't actually have any "versions" yet but maybe we will soon?
 |-
 | TXT
 | Results reported by the TXT test case.
@@ -77,7 +81,7 @@ This legend describes the intended purpose of each column in the <a href="#openx
 <h2>OpenXT HCL</h2>
 {| class="wikitable"
 !colspan="6"| Attributes
-!colspan="9"| Test Cases
+!colspan="10"| Test Cases
 |-
 | Platform
 | CPU
@@ -87,6 +91,7 @@ This legend describes the intended purpose of each column in the <a href="#openx
 | Audio Device
 | Reported By
 | Verified By
+| OpenXT Release
 | TXT
 | TPM
 | HVM
