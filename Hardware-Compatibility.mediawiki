@@ -11,7 +11,7 @@ This legend describes the intended purpose of each column in the <a href="#hcl_t
 | Meaning
 |-
 | Platform
-|
+| The platform is an identifier for the system under test. For a specific laptop or desktop this will be the name used by the manufacturer. For non-traditional systems ("beige box") this should be the manufacturers name for the motherboard.
 |-
 | CPU
 |
