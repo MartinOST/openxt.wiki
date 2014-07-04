@@ -28,17 +28,18 @@ This legend describes the intended purpose of each column in the <a href="#hcl_t
 |-
 | Audio Device
 | Manufacturer and model of the audio device on to the system.
+
+|-
+!colspan="2" | Test Cases
+|-
+| Column
+| Description
 |-
 | Reported By
 | The GitHub handle of the user adding data to the HCL table. Please announce all additions on the [https://groups.google.com/forum/#!forum/openxt OpenXT Google Group].
 |-
 | Verified By
 | The GitHub handle of an additional user who has reproduced the same results on the same system.
-|-
-!colspan="2" | Test Cases
-|-
-| Column
-| Description
 |-
 | TXT
 | Results reported by the TXT test case.
@@ -75,8 +76,8 @@ This legend describes the intended purpose of each column in the <a href="#hcl_t
 
 <h2><a id="hcl_table">OpenXT HCL</a></h2>
 {| class="wikitable"
-!colspan="8"| Attributes
-!colspan="7"| Test Cases
+!colspan="6"| Attributes
+!colspan="9"| Test Cases
 |-
 | Platform
 | CPU
