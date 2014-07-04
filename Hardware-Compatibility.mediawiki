@@ -8,7 +8,7 @@ This legend describes the intended purpose of each column in the <a href="#hcl_t
 !colspan="2" | Attributes
 |-
 | Column
-| Meaning
+| Description
 |-
 | Platform
 | The platform is an identifier for the system under test. For a specific laptop or desktop this will be the name used by the manufacturer. For non-traditional systems ("beige box") this should be the manufacturers name for the motherboard.
@@ -37,7 +37,7 @@ This legend describes the intended purpose of each column in the <a href="#hcl_t
 !colspan="2" | Test Cases
 |-
 | Column
-| Meaning
+| Description
 |-
 | TXT
 |
@@ -63,7 +63,7 @@ This legend describes the intended purpose of each column in the <a href="#hcl_t
 !colspan="2" | Test Results
 |-
 | Value
-| Meaning
+| Description
 |-
 | Success
 | The string "Success" indicates that the hardware component functions as expected and the test passes. This is only valid in a "Test Case" column.
