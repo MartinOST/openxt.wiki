@@ -23,7 +23,7 @@ This legend describes the intended purpose of each column in the <a href="#hcl_t
 | The version number assigned by the manufacturer to the system firmware (aka "the BIOS" version).
 |-
 | Network Adapter(s)
-|
+| List of the network adapters on the system. Include manufacturer and model number of each device.
 |-
 | Audio Device
 |
