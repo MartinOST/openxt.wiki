@@ -4,6 +4,7 @@ OpenXT depends heavily on hardware to support software features. At times we run
 This legend describes the intended purpose of each column in the <a href="#hcl_table">OpenXT HCL</a> table.
 
 '''Note''': that I can't get the GitHub wiki to respect MediaWiki 'style' attributes so I can't figure out how to color the cell backgrounds. Anyone figure this out feel free to make 'success' green and 'fail' red.
+'''Note''': that all test cases are currently manual. As actual test cases are added they should each be documented and this page updated with links.
 {|
 !colspan="2" | Attributes
 |-
@@ -40,25 +41,25 @@ This legend describes the intended purpose of each column in the <a href="#hcl_t
 | Description
 |-
 | TXT
-|
+| Results reported by the TXT test case.
 |-
 | TPM
-|
+| Results reported by the TPM test case.
 |-
 | HVM
-|
+| Results reported by the HVM test case.
 |-
 | IOMMU
-|
+| Results reported by the IOMMU test case.
 |-
 | Network
-|
+| Results reported by the Networking test case.
 |-
 | Graphics
-|
+| Results reported by the Graphics test case.
 |-
 | Audio
-|
+| Results reported by the Audio test case.
 |-
 !colspan="2" | Test Results
 |-
