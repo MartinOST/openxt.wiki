@@ -20,7 +20,7 @@ This legend describes the intended purpose of each column in the <a href="#hcl_t
 | The manufacturers name for the Graphics Processing Unit (GPU) on the system. As is increasingly common, the GPU will often be integrated into the CPU but in some cases it will be a discrete device still.
 |-
 | Firmware Version
-|
+| The version number assigned by the manufacturer to the system firmware (aka "the BIOS" version).
 |-
 | Network Adapter(s)
 |
