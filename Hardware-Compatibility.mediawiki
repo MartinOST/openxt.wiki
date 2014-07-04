@@ -29,7 +29,7 @@ This legend describes the intended purpose of each column in the <a href="#hcl_t
 | Manufacturer and model of the audio device on to the system.
 |-
 | Reported By
-|
+| The GitHub handle of the user adding data to the HCL table. Please announce all additions on the [https://groups.google.com/forum/#!forum/openxt OpenXT Google Group].
 |-
 | Verified By
 |
