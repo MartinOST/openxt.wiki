@@ -26,7 +26,7 @@ This legend describes the intended purpose of each column in the <a href="#hcl_t
 | List of the network adapters on the system. Include manufacturer and model number of each device.
 |-
 | Audio Device
-|
+| Manufacturer and model of the audio device on to the system.
 |-
 | Reported By
 |
