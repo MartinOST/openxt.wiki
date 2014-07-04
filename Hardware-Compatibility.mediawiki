@@ -17,7 +17,7 @@ This legend describes the intended purpose of each column in the <a href="#hcl_t
 | The manufacturers name for the CPU.
 |-
 | Graphics
-| 
+| The manufacturers name for the GPU on the system. As is increasingly common the GPU will be integrated into the CPU but in some cases it will be a discrete device.
 |-
 | Firmware Version
 |
