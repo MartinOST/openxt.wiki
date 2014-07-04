@@ -32,7 +32,7 @@ This legend describes the intended purpose of each column in the <a href="#hcl_t
 | The GitHub handle of the user adding data to the HCL table. Please announce all additions on the [https://groups.google.com/forum/#!forum/openxt OpenXT Google Group].
 |-
 | Verified By
-|
+| The GitHub handle of an additional user who has reproduced the same results on the same system.
 |-
 !colspan="2" | Test Cases
 |-
