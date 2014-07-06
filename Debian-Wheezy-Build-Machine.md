@@ -1,4 +1,4 @@
-If you're trying to build OpenXT on Debian Wheezy you'll need to install ...
+Start with the instructions here: [https://github.com/OpenXT/openxt/wiki/OpenXT-Build-Machine](https://github.com/OpenXT/openxt/wiki/OpenXT-Build-Machine). Below are additional packages required to build OpenXT Wheezy.
 
 ## Packages
 
