@@ -16,7 +16,7 @@ On Squeeze, install these additional packages:
  
     ghc guilt iasl quilt bin86 bcc libsdl1.2-dev liburi-perl genisoimage policycoreutils
 
-See the [Debian Wheezy packages](https://github.com/OpenXT/openxt/wiki/Debian-Wheezy-Build-Machine) page for the hacks necessary to get the necessary packages installed on Wheezy.
+On Wheezy, follow the additional instructions here: [Debian Wheezy packages](https://github.com/OpenXT/openxt/wiki/Debian-Wheezy-Build-Machine).
 
 ## Bash vs Bourne
 
