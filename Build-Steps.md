@@ -21,5 +21,6 @@ license:
 sourceinfo:
 extra_pkgs: Builds a bunch of extra OpenEmbedded packages, that will be installable separately.
 packages_tree: Adds the built packages to an OpenEmbedded repository pool, that uses hardlinks to save disk space.
+
 To create a minimum build the easiest way to specify the steps across multiple builds is to use the line below in your .config file.
 STEPS="initramfs,stubinitramfs,dom0,uivm,ndvm,syncvm,installer,installer2,ship"
