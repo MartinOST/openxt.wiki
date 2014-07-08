@@ -1,26 +1,51 @@
 There are several build steps to OpenXT.
 
-Items with a * are required for a minimum build
+<h2>Required Steps</h2>
+<dl>
+  <dt>setupoe</dt>
+  <dd>Clones all of the git repos needed to build OpenXT and processes .config to make OE's local.conf.</dd>
+  <dt>initramfs</dt>
+  <dd>The initial ram file system of OpenXT.  This contains all the device drivers necessary to mount the actual file system.</dd>
+  <dt>stubinitramfs</dt>
+  <dd>The initramfs of the stub domains in which VMs run.</dd>
+  <dt>dom0</dt>
+  <dd>OpenXT control domain.</dd>
+  <dt>uivm</dt>
+  <dd>OpenXT service VM that runs the user interface.</dd>
+  <dt>ndvm</dt>
+  <dd>OpenXT service VM that runs the networking domain.</dd>
+  <dt>syncvm</dt>
+  <dd>OpenXT synchronizer service VM, responsible for remote image/policy management.</dd>
+  <dt>sysroot</dt>
+  <dd>Coming soon.</dd>
+  <dt>syncui</dt>
+  <dd>OpenXT synchronizer UI.</dd>
+  <dt>installer</dt>
+  <dd>OpenXT installer.</dd>
+  <dt>installer2</dt>
+  <dd>OpenXT installer program.
+  <dt>ship</dt>
+  <dd>Pull everything together and create the ISOs and other packages.</dt>
+</dl>
+<h2>Optional Steps</h2>
+<dl>
+  <dt>copy</dt>
+  <dd>Copy the build out to a central location.  This is really only used in automated build scenarios.  The default location is /master unless the build script is passed a -d option.  e.g. do_build.sh -d "~/some_path".</dd>
+  <dt>source</dt>
+  <dd>TODO</dd>
+  <dt>sdk</dt>
+  <dd>TODO</dd>
+  <dt>license</dt>
+  <dd>TODO</dd>
+  <dt>sourceinfo</dt>
+  <dd>TODO</dd>
+  <dt>extra_pkgs</dt>
+  <dd>Builds a bunch of extra OpenEmbedded packages, that will be installable separately.</dd>
+  <dt>packages_tree</dt>
+  <dd>Adds the built packages to an OpenEmbedded repository pool, that uses hardlinks to save disk space.</dd>
+</dl>
 
-setupoe*: Clones all of the git repos needed to build OpenXT and processes .config to make OE's local.conf.  
-initramfs*: The initial ram file system of OpenXT.  This contains all the device drivers necessary to mount the actual file system.  
-stubinitramfs*: The initramfs of the stub domains in which VMs run.  
-dom0*: OpenXT control domain  
-uivm*: OpenXT service VM that runs the user interface  
-ndvm*: OpenXT service VM that runs the networking domain  
-syncvm*: OpenXT synchronizer service VM, responsible for remote image/policy management  
-sysroot:   
-syncui: OpenXT synchronizer UI  
-installer*: OpenXT installation  
-installer2*: OpenXT installer program  
-ship*: Pull everything together and create the ISOs and other packages  
-copy: Copy the build out to a central location.  This is really only used in automated build scenarios.  The default location is /master unless the build script is passed a -d option.  e.g. do_build.sh -d "~/some_path"  
-source:  
-sdk:  
-license:  
-sourceinfo:  
-extra_pkgs: Builds a bunch of extra OpenEmbedded packages, that will be installable separately.  
-packages_tree: Adds the built packages to an OpenEmbedded repository pool, that uses hardlinks to save disk space.  
+<h2>Minimum Required Steps</h2>
+To create a minimum build the easiest way to specify the steps across multiple builds is to use the line below in your .config file.
 
-To create a minimum build the easiest way to specify the steps across multiple builds is to use the line below in your .config file.  
-STEPS="initramfs,stubinitramfs,dom0,uivm,ndvm,syncvm,installer,installer2,ship"
+    STEPS="initramfs,stubinitramfs,dom0,uivm,ndvm,syncvm,installer,installer2,ship"
