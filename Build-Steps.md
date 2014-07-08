@@ -17,15 +17,15 @@ There are several build steps to OpenXT.
   <dt>syncvm</dt>
   <dd>OpenXT synchronizer service VM, responsible for remote image/policy management.</dd>
   <dt>sysroot</dt>
-  <dd>Coming soon.</dd>
+  <dd>TODO</dd>
   <dt>syncui</dt>
   <dd>OpenXT synchronizer UI.</dd>
   <dt>installer</dt>
   <dd>OpenXT installer.</dd>
   <dt>installer2</dt>
-  <dd>OpenXT installer program.
+  <dd>OpenXT installer program.</dd>
   <dt>ship</dt>
-  <dd>Pull everything together and create the ISOs and other packages.</dt>
+  <dd>Pull everything together and create the ISOs and other packages.</dd>
 </dl>
 <h2>Optional Steps</h2>
 <dl>
