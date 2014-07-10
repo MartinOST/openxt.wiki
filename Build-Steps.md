@@ -31,6 +31,8 @@ There are several build steps to OpenXT.
 <dl>
   <dt>copy</dt>
   <dd>Copy the build out to a central location.  This is really only used in automated build scenarios.  The default location is /master unless the build script is passed a -d option.  e.g. do_build.sh -d "~/some_path".</dd>
+  <dt>debian</dt>
+  <dd>Builds the Debian, Ubuntu, CentOS, and RedHat tools.</dd>
   <dt>source</dt>
   <dd>TODO</dd>
   <dt>sdk</dt>
