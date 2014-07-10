@@ -32,7 +32,7 @@ There are several build steps to OpenXT.
   <dt>copy</dt>
   <dd>Copy the build out to a central location.  This is really only used in automated build scenarios.  The default location is /master unless the build script is passed a -d option.  e.g. do_build.sh -d "~/some_path".</dd>
   <dt>xctools</dt>
-  <dd>Pulls together the various xen tools into an ISO.  Calls debian step.</dd>
+  <dd>Pulls together the various xen tools into an ISO.  Requires "WIN_BUILD_OUTPUT" to be specified in .config or the path passed to do_build.sh via the -w switch.  Calls debian step.</dd>
   <dt>debian</dt>
   <dd>Builds the Debian, Ubuntu, CentOS, and RedHat tools.  Requires "rpm" package to be installed (apt-get install rpm).  Called by xctools step.</dd>
   <dt>source</dt>
