@@ -17,7 +17,7 @@ To get started, "cd /var/lib/buildbot" as root (or as buildbot, after enabling i
     # mv master.cfg.sample master.cfg
     # cd ..
     # buildbot create-slave slave 127.0.0.1:9989 slave password
-    # cd ../master
+    # cd master
 
 ## Configuring the master
 
