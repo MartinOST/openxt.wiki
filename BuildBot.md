@@ -22,7 +22,7 @@ To get started, "cd /var/lib/buildbot" as root (or as buildbot, after enabling i
 ## Configuring the master
 
 master.cfg is the main BuildBot file. That's where you define projects, steps and schedulers. Here's some modifications I made to it:
-- Renaming the "BuildSlave" from "but1name" to "slave", and changing the password from "bot1passwd" to "password". 
+- Renaming the "BuildSlave" from "bot1name" to "slave", and changing the password from "bot1passwd" to "password". 
 - Disable the scheduler by commenting out the `c['schedulers'].append` line(s).
 - Fix the factory steps (the scripts are detailed in the "Creating the build scripts" section):
 
