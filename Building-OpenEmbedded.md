@@ -62,9 +62,8 @@ Then edit your .config file and find the variable initializations for keys, and 
 
 1. REPO_PROD_CACERT to the absolute path to your openxt/certs/prod-cacert.pem file.
 2. REPO_DEV_CACERT to the absolute path to your openxt/certs/dev-cacert.pem file.
-3. REPO_DEV_CAKEY to the absolute path to your openxt/certs/dev-cakey.pem file. 
-4. REPO_DEV_SIGNING_CERT to the absolute path to your openxt/certs/dev-cacert.pem file.
-5. REPO_DEV_SIGNING_KEY to the absolute path to your openxt/certs/dev-cakey.pem file.
+3. REPO_DEV_SIGNING_CERT to the absolute path to your openxt/certs/dev-cacert.pem file.
+4. REPO_DEV_SIGNING_KEY to the absolute path to your openxt/certs/dev-cakey.pem file.
 
 ## Run the build
     ./do_build.sh # run within the openxt directory
