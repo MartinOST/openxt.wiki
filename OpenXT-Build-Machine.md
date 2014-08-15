@@ -41,7 +41,7 @@ Login to the container with root/root
 
 Get the required packages installed:
 
-> apt-get install vim sed wget cvs subversion git-core coreutils unzip texi2html texinfo docbook-utils gawk python-pysqlite2 diffstat help2man make gcc build-essential g++ desktop-file-utils chrpath ghc guilt iasl quilt bin86 bcc libsdl1.2-dev liburi-perl genisoimage cpio sudo
+> apt-get install vim sed wget cvs subversion git-core coreutils unzip texi2html texinfo docbook-utils gawk python-pysqlite2 diffstat help2man make gcc build-essential g++ desktop-file-utils chrpath ghc guilt iasl quilt bin86 bcc libsdl1.2-dev liburi-perl genisoimage cpio sudo rpm
 
 Add your user account:
 
