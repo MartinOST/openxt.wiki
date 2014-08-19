@@ -1,3 +1,19 @@
+***
+***
+***
+
+
+
+**Those instructions seem to be more up-to-date: https://github.com/OpenXT/openxt/blob/master/windows/Windows-Build-Machine.md**
+
+
+
+***
+***
+***
+
+
+
 This page describes how to create a build machine to build the windows components of OpenXT.
 
 # The Making of a Build Machine
