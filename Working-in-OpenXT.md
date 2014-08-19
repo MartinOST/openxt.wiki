@@ -38,11 +38,12 @@ force_rebuild | Brings the state of the package back (usually from "done buildin
 
 ## Example
 
-Let's say trousers build failed because of a typo in the code, here's how to fix it:  
-$ cd build-scripts/build/oe  
-$ less tmp-eglibc/work/core2-oe-linux/trousers-0.3.2-1-r2/temp/log.do_compile  # figure out what failed  
-$ emacs tmp-eglibc/work/core2-oe-linux/trousers-0.3.2-1-r2/trousers-0.3.2-1/src/tcs/tcs_caps.c  # fix it  
-$ ./bb -c makeclean trousers  
-$ ./bb -c force_rebuild trousers  
-$ ./bb trousers  
-$ dpkg -c tmp-eglibc/work/core2-oe-linux/trousers-0.3.2-1-r2/deploy-ipks/core2/trousers_0.3.2-1-r2_core2.ipk  # check the contents of the final package
+Let's say trousers build failed because of a typo in the code, here's how to fix it:
+ 
+    $ cd build-scripts/build/oe
+    $ less tmp-eglibc/work/core2-oe-linux/trousers-0.3.2-1-r2/temp/log.do_compile  # figure out what failed
+    $ emacs tmp-eglibc/work/core2-oe-linux/trousers-0.3.2-1-r2/trousers-0.3.2-1/src/tcs/tcs_caps.c  # fix it
+    $ ./bb -c makeclean trousers
+    $ ./bb -c force_rebuild trousers
+    $ ./bb trousers
+    $ dpkg -c tmp-eglibc/work/core2-oe-linux/trousers-0.3.2-1-r2/deploy-ipks/core2/trousers_0.3.2-1-r2_core2.ipk  # check the contents of the final package
