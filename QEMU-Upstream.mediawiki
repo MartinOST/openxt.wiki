@@ -91,8 +91,15 @@ Missing features:
 * Mouse emulation via a PCI device.
 
 == ATAPI-PASSTHROUGH ==
-This is a huge patch.
-[[Qemu_Upstream_ATAPI_Passthrough| ATAPI Pass through patch]]
+
+This is a re-implementation of the original ATAPI-Passthrough patch for IOEMU.
+Even if the logic has been kept (directly forward the SYSCall to the disk drive), the design has been changed.
+
+Now there are 2 parts:
+* the device emulation
+* the device drivers
+** directly execute the IOCTL
+** one for the stubdom (It implements IOCTL over v4v)
 
 '''Command line'''
   -drive file=/dev/bsg/1:0:0:0,media=cdrom,if=atapi-pt,format=pt
