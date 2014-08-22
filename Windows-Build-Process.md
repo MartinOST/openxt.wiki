@@ -42,8 +42,7 @@ In Windows Explorer right click and select properties on C:\Somewhere\openxt\win
 
 When using developement signing certificates and keys as outlined on the [Windows Build Machine](Windows Build Machine) page, the certificates need to be imported to the certificate store on the target system. For 23b systems this is optional but it is required on 64b ones. On the target machine do the following:
 
-* Open a command prompt with right click and "Run as Administrator"
-* Run the following and reboot:
+Open a command prompt with right click and "Run as Administrator". Run the following and reboot:
     bcdedit /set testsigning on
 
 ## Installing your tools on an OpenXT VM
