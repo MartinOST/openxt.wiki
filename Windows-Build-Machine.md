@@ -43,6 +43,8 @@ This will download a bunch of files and create logs in your system temp director
 
 If there are errors, deal with them (e.g. reboot) and try again.
 
+<b>NOTE:</b> Currently the automated installation of the Win8 WDK is not working. The mkbuildmachine.ps1 script will terminate with an error and the WDK may or may not install correctly. The workaround is to reboot after this failure and run the wdksetup.exe manually (probably downloaded to somewhere like from C:\Users\<user>\AppData\Local\Temp). After it is complete, you can restart mkbuildmachine.ps1.
+
 ## Further Setup
 
 Now all the software required by the build system is installed, there is however still yet more to do. For example:
