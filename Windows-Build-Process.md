@@ -38,6 +38,10 @@ Where developer is the name of the signing certificate.
 
 In Windows Explorer right click and select properties on C:\Somewhere\openxt\windows\msi-installer\iso\windows\setup.exe. There should be a tab called Digital Signatures and you should see the name of your certificate ("developer" in our example).
 
+## Installing your development certificates
+
+When using developement signing certificates and keys as outlined on the [Windows Build Machine] page.
+
 ## Installing your tools on an OpenXT VM
 
 The output from the build should end up in a file like this:
