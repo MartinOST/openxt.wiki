@@ -1,63 +1,49 @@
-***
-***
-***
-
-
-
-**Those instructions seem to be more up-to-date: https://github.com/OpenXT/openxt/blob/master/windows/Windows-Build-Machine.md**
-
-
-
-***
-***
-***
-
-
-
 This page describes how to create a build machine to build the windows components of OpenXT.
 
 # The Making of a Build Machine
 
+Multiple gigabytes of software need to be installed on a Windows build machine for it to work. Sometimes things can go wrong during the install. We have provided a script to help.
+
 ## Install Windows
 
-Simple, either set up a native install or VM. In addition, currently all build machines run windows 7 32 bit so deviate from this at your own risk. The setup and build scripts should work on 32 and 64 bit Windows7 and on Windows 2008 R2 according to the previous author, but personally writing this right now I only guarantee Win 7 32 bit.
+Set up either a native install or VM. Currently all build machines run windows 7 32 bit so deviate from this at your own risk. The mkbuildmachine and build scripts should work on 32 and 64 bit Windows 7 and on Windows 2008 R2 according to the previous author, but personally writing this right now I only guarantee Win 7 32 bit.
 
 ## Before You Start
-All of the scripts to create a build machine (bare metal or VM) are stored in https://github.com/OpenXT/openxt/tree/master/windows/mkbuildmachine. Consider the following before starting the process of making a build machine:<br>
+The script you need to create a build machine (bare metal or VM) are stored in https://github.com/OpenXT/openxt/tree/master/windows/mkbuildmachine.ps1. Some reboots will be necessary to install all the tools. You can either do the reboots yourself or have the script cause reboots and itself to get re-run. Consider the following before starting the process of making a build machine:<br>
 
 ### Any Machine
 
 * The installation process should be done logged in as the Administrator or with an account that has administrative access ('''and UAC turned off'''). To turn off UAC, hit start, type UAC, select "Change User Account Control Settings" and set slider to "never notify".
 * To be on the safe side, '''disable''' Power Management features like Sleep after a certain period. (A '''must''' for build-slaves)
 * The C: drive should be at least '''60G''' just to handle all the tools that need to be installed.
-* '''Turn off''' Automatic Windows Updates as they can cause automatic reboots of the system. Suggest selecting the option "Download but let me choose when to install".
+* If you wish mkbuildmachine.ps1 to handle reboots then '''Turn off''' Automatic Windows Updates as they can cause automatic reboots of the system. Suggest selecting the option "Download but let me choose when to install".
 * The system should be Activated with a valid windows licence to allow the various software packages to install and update correctly. This should have been done when you installed Windows but if you haven't this is just a reminder...
 * As the setup script will cause multiple reboots it is a good idea to setup autologon for the account used to run the setup scripts. From an administrator command prompt type "control userpasswords2" select the account and uncheck "Users must enter name and password" or use SysInternals' Autologon.exe.
 * Run powershell as an Administrator and enter the command "Set-ExecutionPolicy Unrestricted"
+* Check the UAC is turned off
+* If you wish mkbuildmachine.ps1 to handle reboots then Check that no login screen shows after reboot
 
 ### VM
 
 * If a build machine is being installed on a OpenXT VM, it is recommended that you install the OpenXT tools. It will make the VM faster.
 
-## Before You Start
-* Check the UAC is turned off
-* Check that no login screen shows after reboot
-
 ## Ready To Start
-We have a script which installs all necessary software, including the .Net framework, cygwin, Visual Studio 2012 premium (unactivated and usable for 30 days) and the WDK. This is only expected to work on a fresh installation of Windows. (If you already have some software installed then review the config.xml and set steps you don't want to run to execute="false").
+The script https://github.com/OpenXT/openxt/tree/master/windows/mkbuildmachine.ps1 installs all necessary software, including the .Net framework, cygwin, Visual Studio 2012 premium (unactivated and usable for 30 days) and the WDK. This uses some powershell modules in the same directory, so the easiest approach is to clone the whole repository. 
 
-Install [http://msysgit.github.io/](http://msysgit.github.io), (do not install github for Windows since that installs .Net which will confuse the setup script which also tries to install .Net). Then use the git bash shell to git clone openxt:
+mkbuildmachine.ps1 should work well on a cleanly installed Windows machine. It has checks to avoid reinstalling software. Also in the same directory is inspectbuildmachine.ps1, which will simply run the tests and you can use to verify that the build machine is in the state that mkbuildmachine.ps1 tries to get it to. If you find the XT Windows drivers won't build on a machine which these scripts thing is ready then we should work to enhance the tests. 
+
+Install [http://msysgit.github.io/](http://msysgit.github.io). Then use the git bash shell to git clone openxt:
 
     git clone https://github.com/OpenXT/openxt.git 
 
 Now, use a administrator cmd window and from the directory you cloned openxt run:
 
-    cd openxt\windows\mkbuildmachine
-    powershell .\winbuild-setup.ps1 config.xml
+    cd openxt\windows
+    powershell .\mkbuildmachine.ps1
 
-This will cause the Machine to reboot several times.
-Wait until all is finished. You will see a cmd window with the message "Completed Installation of Tools - Press enter to exit" if everything worked out. Note that the config.xml contains the working state of the install during reboot, and updated versions of the config.xml are written to disk during the installation, for instance to track the state of the install during the reboots involved.
+This will download a bunch of files and create logs in your system temp directory. Or specify the -workdir option to specifiy an alternative work directory. You'll find a log in %TEMP%\mkbuildmachine.log. It doesn't render well in Notepad (since powershell doesn't put carriage returns everywhere it might) but should be fine in most other editors.
 
+If there are errors, deal with them (e.g. reboot) and try again.
 
 ## Further Setup
 
