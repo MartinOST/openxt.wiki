@@ -40,6 +40,10 @@ In Windows Explorer right click and select properties on C:\Somewhere\openxt\win
 
 ## Installing your tools on an OpenXT VM
 
-The easiest way to test your Windows build is to copy C:\Somewhere\openxt\windows\output\xctools-iso.zip on to an OpenXT Windows VM, expand it and run the windows\setup.exe file which should install files.
+The output from the build should end up in a file like this:
+
+    C:\Somewhere\openxt\windows\output\xctools-iso.zip
+
+The easiest way to test your Windows build is to copy the zip file on to an OpenXT Windows VM, expand it and run the windows\setup.exe file which should install files.
 
 <b>NOTE:</b> that unattendedInstall.bat has references to certificates in windows\SupportFiles which would need to be updated to install the certificate you used to build.
