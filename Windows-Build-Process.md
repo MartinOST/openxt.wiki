@@ -40,7 +40,7 @@ In Windows Explorer right click and select properties on C:\Somewhere\openxt\win
 
 ## Installing your development certificates
 
-When using developement signing certificates and keys as outlined on the [Windows Build Machine] page.
+When using developement signing certificates and keys as outlined on the [Windows Build Machine](Windows Build Machine) page.
 
 ## Installing your tools on an OpenXT VM
 
