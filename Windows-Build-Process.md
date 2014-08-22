@@ -43,7 +43,15 @@ In Windows Explorer right click and select properties on C:\Somewhere\openxt\win
 When using developement signing certificates and keys as outlined on the [Windows Build Machine](Windows Build Machine) page, the certificates need to be imported to the certificate store on the target system. For 23b systems this is optional but it is required on 64b ones. On the target machine do the following:
 
 Open a command prompt with right click and "Run as Administrator". Run the following and reboot:
+
     bcdedit /set testsigning on
+
+Get a copy of your test signing certificate file. This will be found in the location where you ran makecert.bat (developer.cer in our examples). Open a command prompt with right click and "Run as Administrator". Run the following and reboot:
+
+    certutil -addstore -f "Root" developer.cer
+    certutil -addstore -f "TrustedPublisher" developer.cer
+
+Not you can install the test signed tools package.
 
 ## Installing your tools on an OpenXT VM
 
