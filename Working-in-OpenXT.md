@@ -9,11 +9,11 @@ Make sure it is always set to something valid. Having "export MACHINE=xenclient-
 
 Folder | Description
 -------|------------
-build-scripts/build/oe/ | The main work folder, where bb (bitbake wrapper) lives
-build-scripts/build/oe/xenclient/recipes/ | The OpenXT-specific recipes (xenclient-oe.git)
-build-scripts/build/oe/tmp-eglibc/ | The build folder, made not so "tmp" by INHIBIT_RMWORK
-build-scripts/build/oe/tmp-eglibc/work/ | Where the building of the packages happen, each subfolder is an OE "machine"
-build-scripts/build/oe/tmp-eglibc/work/core2-oe-linux/ | For non-machine-specific work, most of the non-kernel-related packages are built here
+<pre>build-scripts/build/oe/</pre> | The main work folder, where bb (bitbake wrapper) lives
+<pre>build-scripts/build/oe/xenclient/recipes/</pre> | The OpenXT-specific recipes (xenclient-oe.git)
+<pre>build-scripts/build/oe/tmp-eglibc/</pre> | The build folder, made not so "tmp" by INHIBIT_RMWORK
+<pre>build-scripts/build/oe/tmp-eglibc/work/</pre> | Where the building of the packages happen, each subfolder is an OE "machine"
+<pre>build-scripts/build/oe/tmp-eglibc/work/core2-oe-linux/</pre> | For non-machine-specific work, most of the non-kernel-related packages are built here
 
 ## The package folders
 
@@ -21,11 +21,11 @@ Those are located in build-scripts/build/oe/tmp-eglibc/work/*/[Package name]_[Pa
 
 Folder | Description
 -------|------------
-[Package name]-[Package version]/ | The source code location for most non-git-based packages
-git/ | The source code location for git-based packages
-image/ | The build target folder, used to create the final packages
-temp/ | The build logs
-deploy_ipks/*/ | Where the final packages are
+<pre>[Package name]-[Package version]/</pre> | The source code location for most non-git-based packages
+<pre>git/</pre> | The source code location for git-based packages
+<pre>image/</pre> | The build target folder, used to create the final packages
+<pre>temp/</pre> | The build logs
+<pre>deploy_ipks/*/</pre> | Where the final packages are
 
 ## Custom bibake rules
 
@@ -33,8 +33,8 @@ To run in build-scripts/build/oe using ./bb -c [rule] [Package name]
 
 Rule | Description
 -----|------------
-makeclean | Run a cross-compile version of "make clean" inside the build folder
-force_rebuild | Brings the state of the package back (usually from "done building") to "needs compiling"
+<pre>makeclean</pre> | Run a cross-compile version of "make clean" inside the build folder
+<pre>force_rebuild</pre> | Brings the state of the package back (usually from "done building") to "needs compiling"
 
 ## Example
 
