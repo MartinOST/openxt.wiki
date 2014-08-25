@@ -54,12 +54,14 @@ Rule | Description
 -----|------------
 <pre>makeclean</pre> | Run a cross-compile version of "make clean" inside the build folder
 <pre>force_rebuild</pre> | Brings the state of the package back (usually from "done building") to "needs compiling"
+<pre>cleansstate</pre> | Cleans the package and removes its state (which means "initial state" to OE)
 
 ## Example
 
-Let's say trousers build failed because of a typo in the code, here's how to fix it:
+Let's say trousers build failed because of a typo in the code, here's how to fix it (some of the steps here can usually be skipped, like the rebuild at the beginning):
  
     $ cd build-scripts/build/oe
+    $ ./bb -c cleansstate trousers && ./bb trousers  # rebuild the package to make sure it's clean
     $ less tmp-eglibc/work/core2-oe-linux/trousers-0.3.2-1-r2/temp/log.do_compile  # figure out what failed
     $ emacs tmp-eglibc/work/core2-oe-linux/trousers-0.3.2-1-r2/trousers-0.3.2-1/src/tcs/tcs_caps.c  # fix it
     $ ./bb -c makeclean trousers
