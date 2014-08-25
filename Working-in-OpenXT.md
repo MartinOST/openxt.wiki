@@ -7,13 +7,32 @@ Make sure it is always set to something valid. Having "export MACHINE=xenclient-
 
 ## The main folders
 
-Folder | Description
--------|------------
-<pre>build-scripts/build/oe/</pre> | The main work folder, where bb (bitbake wrapper) lives
-<pre>build-scripts/build/oe/xenclient/recipes/</pre> | The OpenXT-specific recipes (xenclient-oe.git)
-<pre>build-scripts/build/oe/tmp-eglibc/</pre> | The build folder, made not so "tmp" by INHIBIT_RMWORK
-<pre>build-scripts/build/oe/tmp-eglibc/work/</pre> | Where the building of the packages happen, each subfolder is an OE "machine"
-<pre>build-scripts/build/oe/tmp-eglibc/work/core2-oe-linux/</pre> | For non-machine-specific work, most of the non-kernel-related packages are built here
+<table>
+ <tr>
+  <th>Folder</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <td nowrap><code>build-scripts/build/oe/</code></td>
+  <td>The main work folder, where bb (bitbake wrapper) lives</td>
+ </tr>
+ <tr>
+  <td nowrap><code>build-scripts/build/oe/xenclient/recipes/</code></td>
+  <td>The OpenXT-specific recipes (xenclient-oe.git)</td>
+ </tr>
+ <tr>
+  <td nowrap><code>build-scripts/build/oe/tmp-eglibc/</code></td>
+  <td>The build folder, made not so "tmp" by INHIBIT_RMWORK</td>
+ </tr>
+ <tr>
+  <td nowrap><code>build-scripts/build/oe/tmp-eglibc/work/</code></td>
+  <td>Where the building of the packages happen, each subfolder is an OE "machine"</td>
+ </tr>
+ <tr>
+  <td nowrap><code>build-scripts/build/oe/tmp-eglibc/work/core2-oe-linux/</code></td>
+  <td>For non-machine-specific work, most of the non-kernel-related packages are built here</td>
+ </tr>
+</table>
 
 ## The package folders
 
