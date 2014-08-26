@@ -22,3 +22,30 @@ Needless to say the software community understands the utility of autobuilders (
 OpenXT has a long history that stretches back years before it was released as OSS. Thoughout this time we had a very robust autobuilder created on top of the framework provided by buildbot. I can't come up with a reason to use anything other than buildbot for our first attempt at setting up a public autobuilder. It's an immensely robust and flexible tool. It's actively developed and in use by other large projects that use OpenEmbedded (see the [Yocto Autobuilder](https://autobuilder.yoctoproject.org/)). And Jed has already made a [buildbot](https://github.com/OpenXT/openxt/wiki/buildbot) page documenting a simple configuration to build OpenXT.
 
 Anyone interested in experimenting with other autobuilders should feel free to do so. Once you have a functional example please share it on the Google group. If it's something that the community feels will improve our process it may end up replacing whatever implementation we have in place.
+
+## Requirements
+Outline.
+### Build Triggers
+Commit and Time triggered builds.
+### Efficient
+Start with full builds each time.
+Migrate to shared sstate-cache. Debate the pros / cons of partial builds (infrastructure smart enough to only rebuild packages affected by a change).
+### Reproducible
+Builds must be reproducible by anyone (documented).
+Tagging git repos not an option any longer.
+Consider generating build manifests (basically persist git ID of latest commit from each repo).
+### Accessible
+Build output must be available to the public.
+Available bandwidth is currently low so bittorrent is attractive.
+### Available
+Build output must be available for X years.
+This could be a simple guarantee that some part of the OpenXT infrastructure will seed a build torrent for no less than a month or something.
+I doubt there's a reason for the tracker to drop any torrents so it's reasonable to assume it will track all builds "forever".
+This will allow anyone else to seed build torrents for as long as they like.
+### Platforms
+We need build slaves for:
+* OpenXT platform bits (built with OE)
+* In-guest tools for Windows
+* SyncXT RPMs (CentOS)
+Would like to migrate Linux in-guest tools out of OE build.
+Need strategy to either generate the tools iso from multiple build sources or consider a new approach to distribution (Debian repos and downloads for Windows tools).
