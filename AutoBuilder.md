@@ -16,3 +16,9 @@ There are a lot of different autobuilders out there. There's no way to know them
 * [bamboo](http://www.atlassian.com/software/bamboo)
 * [TeamCity](http://www.jetbrains.com/teamcity/)
 * [CruiseControl](http://cruisecontrol.sourceforge.net/)
+
+Needless to say the software community understands the utility of autobuilders (thanks to Martin Fowler's [seminal paper](http://www.martinfowler.com/articles/continuousIntegration.html)) and has produced a number of systems to achieve the goals of continuous build. I've included this list of tools for completeness so that anyone interested can use this as a starting point to dig into the tools available.
+
+OpenXT has a long history that stretches back years before it was released as OSS. Thoughout this time we had a very robust autobuilder created on top of the framework provided by buildbot. I can't come up with a reason to use anything other than buildbot for our first attempt at setting up a public autobuilder. It's an immensely robust and flexible tool. It's actively developed and in use by other large projects that use OpenEmbedded (see the [Yocto Autobuilder](https://autobuilder.yoctoproject.org/)). And Jed has already made a [buildbot](https://github.com/OpenXT/openxt/wiki/buildbot) page documenting a simple configuration to build OpenXT.
+
+Anyone interested in experimenting with other autobuilders should feel free to do so. Once you have a functional example please share it on the Google group. If it's something that the community feels will improve our process it may end up replacing whatever implementation we have in place.
