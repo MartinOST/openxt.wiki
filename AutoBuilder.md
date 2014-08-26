@@ -11,8 +11,8 @@ Building OpenXT takes time and hardware. A full build, including the in-guest to
 ## Tools
 
 There are a lot of different autobuilders out there. There's no way to know them all but searching for "continuous integration" on Google produces over 85 million results and the most well known CI systems (to me at least) are on the first page:
-* (Jenkins)[http://jenkins-ci.org]
-* (Buildbot)[http://buildbot.net]
-* (bamboo)[http://www.atlassian.com/software/bamboo]
-* (TeamCity)[http://www.jetbrains.com/teamcity/]
-* (CruiseControl)[http://cruisecontrol.sourceforge.net/]
+* [Jenkins](http://jenkins-ci.org)
+* [Buildbot](http://buildbot.net)
+* [bamboo](http://www.atlassian.com/software/bamboo)
+* [TeamCity](http://www.jetbrains.com/teamcity/)
+* [CruiseControl](http://cruisecontrol.sourceforge.net/)
