@@ -16,3 +16,7 @@ Often abbreviated 'TPM'. A TPM is required for the use of Measured Launch.
 
 ## AES crypto acceleration
 Hardware assistance for AES cryptographic operations is optional. However guest disk encryption is very slow and battery life will be degraded without it. Currently we use OpenSSL with the Intel AES-NI instructions.
+
+## How can I determine a system might be compatible?
+To be vPro compatible there needs to be vPro support in the CPU, motherboard chipset and networking chipset.  The best place to look up information is at the Intel Ark site.  http://ark.intel.com  Each component should list if it supports vPro, i.e. the Intel i217LM/i218LM NICs support vPro whereas the Intel i210 does not.  Remember that assembling all vPro compatible components does not mean OpenXT will definitely work on the machine.  Remember to check the Hardware matrix to see what has been tested so far.
+
