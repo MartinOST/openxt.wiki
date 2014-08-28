@@ -24,7 +24,8 @@ OpenXT has a long history that stretches back years before it was released as OS
 Anyone interested in experimenting with other autobuilders should feel free to do so. Once you have a functional example please share it on the Google group. If it's something that the community feels will improve our process it may end up replacing whatever implementation we have in place.
 
 ## Requirements
-Outline.
+"Requirements" sounds very formal. This however is an informal description of what we think the autobuilder should do. This section is intended to be a "first stop" for people wanting to understand how our autobuilder works, how to duplicate our configuration and how to setup a slave if they wish to contribute resources to the project. We also provide justification for our design decisions here as well. People wishing to understand why we're doing things a specific way should be able to find that data here as well.
+
 ### Build Triggers
 Commit and Time triggered builds.
 ### Efficient
