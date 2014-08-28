@@ -47,5 +47,6 @@ We need build slaves for:
 * OpenXT platform bits (built with OE)
 * In-guest tools for Windows
 * SyncXT RPMs (CentOS)
+
 Would like to migrate Linux in-guest tools out of OE build.
 Need strategy to either generate the tools iso from multiple build sources or consider a new approach to distribution (Debian repos and downloads for Windows tools).
