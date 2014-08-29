@@ -129,8 +129,8 @@ This steps copies the resulting OpenXT iso to the local web server, assuming tha
 
 Or run replicate_github.py from https://github.com/dickon/scripts/blob/master/replicate_github.py like this:
  
-  mkdir /home/buildbot/build/git
-  replicate_github.py openxt /home/buildbot/build/git
+    # mkdir /home/buildbot/build/git
+    # replicate_github.py openxt /home/buildbot/build/git
 
 ## Starting and testing
     # /etc/init.d/buildbot stop
