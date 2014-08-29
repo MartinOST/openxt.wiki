@@ -127,6 +127,11 @@ This steps copies the resulting OpenXT iso to the local web server, assuming tha
     # for i in blktap.git bootage.git dm-agent.git dm-wrapper.git fbtap.git gene3fs.git icbinn.git idl.git input.git installer.git ioemu.git ioemu-pq.git ipxe-pq.git libedid.git libpciemu.git libxcdbus.git libxenbackend.git linux-3.11-pq.git manager.git meta-selinux.git msi-installer.git network.git ocaml.git openxt.git polmod-example.git pv-linux-drivers.git qemu-dm.git qemu-dm-pq.git refpolicy-xt-pq.git resized.git sdk.git seabios.git seabios-pq.git selinux-policy.git surfman.git sync-client.git sync-cli.git sync-database.git sync-server.git sync-ui-helper.git sync-wui.git toolstack-data.git toolstack.git uid.git v4v.git win-tools.git xblanker.git xclibs.git xctools.git xc-vusb-daemon.git xc-vusb.git xc-windows.git xenaccess.git xenaccess-pq.git xenclient-oe-extra.git xenclient-oe.git xen-common-pq.git xenfb2.git xsm-policy.git; do git clone --mirror git://github.com/OpenXT/$i git/$i; done
     # chown -R buildbot *
 
+Or run replicate_github.py from https://github.com/dickon/scripts/blob/master/replicate_github.py like this:
+ 
+  mkdir /home/buildbot/build/git
+  replicate_github.py openxt /home/buildbot/build/git
+
 ## Starting and testing
     # /etc/init.d/buildbot stop
     # /etc/init.d/buildbot start
