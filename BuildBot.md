@@ -139,3 +139,18 @@ Or run replicate_github.py from https://github.com/dickon/scripts/blob/master/re
     # /etc/init.d/buildbot start
 Then open http://127.0.0.1:8010 in a web browser.  
 As the scheduler is disabled, the only way to start a build is to force it, in the builder page.
+
+## Windows builds
+
+Buildbot buildslaves can run on Windows. See https://github.com/OpenXT-Extras/build-machines/blob/master/buildmaster/buildbot2.cfg for a complex configuration of buildbot that includes Windows builds.
+
+## Reproducible builds
+
+The steps above will build whatever is at the tip of master. Git does not store the history of what was head at a specific time, so even if you know when your build with the technique above in general you can't get back to the source code for that build.
+
+The build scripts all have support for building a specific tag. See https://github.com/dickon/scripts/blob/master/build.sh for the start of an attempt to do this, evolving the build.sh above to add support. Usage would be something like:
+
+    replicate_openxt.py openxt /build/dickonr/openxt-replicas
+    # inspect the code to make sure that no one has pushed anything that will compromise the build machine or its network
+    build.sh /build/dickonr/openxt-replicas cam openxt master /build/dickonr/build
+
