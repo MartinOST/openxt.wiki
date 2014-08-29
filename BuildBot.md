@@ -146,11 +146,9 @@ Buildbot buildslaves can run on Windows. See https://github.com/OpenXT-Extras/bu
 
 ## Reproducible builds
 
-*Dickon is working on this*
+The steps above will build whatever is at the tip of master. Git does not store the history of what was head at a specific time, so even if you know from timestamps when your build was completed with the technique above in general you can't get back to the source code for that build.
 
-The steps above will build whatever is at the tip of master. Git does not store the history of what was head at a specific time, so even if you know when your build with the technique above in general you can't get back to the source code for that build.
-
-The build scripts all have support for building a specific tag. A procedure for using this might be:
+The OpenXT build scripts all have support for building a specific tag. A procedure for using this might be: (*I say might because I'm still working on this - Dickon 29 August 2014*)
 
 1. This would allow you to replicate all the github openxt repos (maybe using https://github.com/dickon/scripts/blob/master/replicate_github.py), so that you can create tags in the replicas. 
 2. Then, run https://github.com/dickon/build-machines/blob/master/do_tag.py to create a tag at the head of each branch across every repository that is in use, then 
