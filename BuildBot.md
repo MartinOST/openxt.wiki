@@ -148,9 +148,15 @@ Buildbot buildslaves can run on Windows. See https://github.com/OpenXT-Extras/bu
 
 The steps above will build whatever is at the tip of master. Git does not store the history of what was head at a specific time, so even if you know when your build with the technique above in general you can't get back to the source code for that build.
 
-The build scripts all have support for building a specific tag. See https://github.com/dickon/scripts/blob/master/build.sh for the start of an attempt to do this, evolving the build.sh above to add support. Usage would be something like:
+The build scripts all have support for building a specific tag. A procedure for using this might be:
+
+1. This would allow you to replicate all the github openxt repos (maybe using https://github.com/dickon/scripts/blob/master/replicate_github.py), so that you can create tags in the replicas. 
+2. Then, run https://github.com/dickon/build-machines/blob/master/do_tag.py to create a tag at the head of each branch across every repository that is in use, then 
+3. run https://github.com/OpenXT/openxt/blob/master/do_build.sh
+4. Keep both the github replica containing your tags and the build output. It is possible to work back from an installed machine with that build to all the source code using the tag number in the UIVM and dom0 filesystem.
+
+See https://github.com/dickon/scripts/blob/master/build.sh for the start of an attempt to do this, evolving the build.sh above to add support. Usage would be something like:
 
     replicate_openxt.py openxt /build/dickonr/openxt-replicas
     # inspect the code to make sure that no one has pushed anything that will compromise the build machine or its network
     build.sh /build/dickonr/openxt-replicas cam openxt master /build/dickonr/build
-
