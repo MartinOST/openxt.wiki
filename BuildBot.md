@@ -146,6 +146,8 @@ Buildbot buildslaves can run on Windows. See https://github.com/OpenXT-Extras/bu
 
 ## Reproducible builds
 
+*Dickon is working on this*
+
 The steps above will build whatever is at the tip of master. Git does not store the history of what was head at a specific time, so even if you know when your build with the technique above in general you can't get back to the source code for that build.
 
 The build scripts all have support for building a specific tag. A procedure for using this might be:
