@@ -69,7 +69,9 @@ In /home/buildbot/build, I created the scripts corresponding to the steps added 
     mkdir build
 
 That removes the whole build tree and create an empty folder for the new build.  
-If the previous build finished, or at least lasted for a while, this step could take more than 15 minutes...
+If the previous build finished, or at least lasted for a while, this step could take more than 60 minutes...
+
+One way to speed this up which is left out here for clarity is to put the build on a filesystem on a block device which is unmounted, reformatted and mounted for each build.
 
 ### fetch.sh
 
