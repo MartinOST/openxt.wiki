@@ -160,3 +160,11 @@ See https://github.com/dickon/scripts/blob/master/build.sh for the start of an a
     replicate_openxt.py openxt /build/dickonr/openxt-replicas
     # inspect the code to make sure that no one has pushed anything that will compromise the build machine or its network
     build.sh /build/dickonr/openxt-replicas cam openxt master /build/dickonr/build
+
+## Windows builds
+
+The above only builds the OpenXT platform using do_build.sh and OpenEmbedded. The same technique should work on Windows. 
+
+Currently OpenXT can be built with the Windows and Linux VM tools integrated into the platform build. This puts quite a lot of complexity into the buildbot configuration since the tags and intermediate build binaries need to be transferred across multiple machines with different operating systems.
+
+(*Work in progress - Dickon Reed, 30 August 2014*). A simple approach would be to handle tagging, building and distribution of tools (and maybe syncXT server side) separately to the platform build. This would change the way users install tools, perhaps in a positive way. It also introduces issues with version skew. For me the overriding concern is getting a simple and maintainable automated Windows build together on OpenXT. So, the idea would be to run replicate_openxt.py and do_tag.py and then winbuild-prepare.ps1 and winbuild-all.ps1, and  again distribute the tagged git repos with the resulting binary ZIP file.
