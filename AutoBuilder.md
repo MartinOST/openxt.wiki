@@ -77,6 +77,8 @@ Would like to migrate Linux in-guest tools out of OE build.
 Need strategy to either generate the tools iso from multiple build sources or consider a new approach to distribution (Debian repos and downloads for Windows tools).
 
 # Buildbot bits
+Much of this duplicates what's on the [buildbot page](https://github.com/OpenXT/openxt/wiki/buildbot). **This will be deconflicted.**
+
 Buildbot is great but it has its limitations.
 This section describes a specific limitation of buildbot that's been giving me a hard time as well as a few work arounds.
 When the work on the autobuilder starts getting into implementation this is the right place to document our specific configuration too.
