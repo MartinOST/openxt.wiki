@@ -153,16 +153,16 @@ The OpenXT build scripts all have support for building a specific tag. A procedu
 1. This would allow you to replicate all the github openxt repos (maybe using https://github.com/dickon/scripts/blob/master/replicate_github.py), so that you can create tags in the replicas. If you have work in progress that has not yet been merged into openxt you may also want to overlay those central openxt github repos with some with additional changes on the branches you care about.
 2. Then, run https://github.com/dickon/build-machines/blob/master/do_tag.py to create a tag at the head of each branch across every repository that is in use, then 
 3. run https://github.com/OpenXT/openxt/blob/master/do_build.sh
-4. Keep both the github replica containing your tags and the build output. It is possible to work back from an installed machine with that build to all the source code using the tag number in the UIVM and dom0 filesystem.
+4. Publish both the github replica containing your tags and the build output. It is possible to work back from an installed machine with that build to all the source code using the tag number in the UIVM and dom0 filesystem.
 
 Note that you don't necessarily need to use buildbot to run this (and in fact Dickon isn't doing so yet during development).
 
-See https://github.com/dickon/scripts/blob/master/build.sh for the start of an attempt to do this, evolving the build.sh above to add support. Usage would be something like:
+See https://github.com/dickon/scripts/blob/master/build_tag.sh for a script which does this, evolving the build.sh above to add support. Usage would be something like:
 
-    replicate_openxt.py openxt /build/dickonr/openxt-replicas
-    # inspect the code to make sure that no one has pushed anything that will compromise the build machine or its network
-    build.sh /build/dickonr/openxt-replicas cam openxt master /build/dickonr/build
+    build_tag.sh -u dickon -r dickonr@tezcat.xen-client.com:/data/openxt-www/platform cam tagging /build/dickonr/build
 
+Current output is at http://openxt.xci-test.com/platform/
+ 
 ## Windows builds
 
 The above only builds the OpenXT platform using do_build.sh and OpenEmbedded. The same technique should work on Windows. 
