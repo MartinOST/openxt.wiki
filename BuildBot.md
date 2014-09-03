@@ -163,6 +163,7 @@ See https://github.com/dickon/scripts/blob/master/build_tag.sh for a script whic
 
 Current output is at http://openxt.xci-test.com/platform/
  
+Next step is to explore using a source manifest file that lists the commits used on each repo, so that the source manifest can be included in the builds. Possibly use https://source.android.com/source/using-repo.html and possibly avoid the local git cloning.
 ## Windows builds
 
 The above only builds the OpenXT platform using do_build.sh and OpenEmbedded. The same technique should work on Windows. 
