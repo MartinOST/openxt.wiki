@@ -1,4 +1,4 @@
-# Original XT Component List:
+## Original XT Component List:
 
 <pre>
 ACPI / WMI
