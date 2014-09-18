@@ -6,7 +6,7 @@ Some questions:
 
 (RP) Hierarchical components would be good, but are unfortunately a ten-year old enhancement request, https://jira.atlassian.com/browse/JRA-846
 
-# JIRA Components 
+# Merged Component List
 
 Tracker | Orig XT | OpenXT Proposed 
 --------|---------|-----------------
@@ -22,8 +22,10 @@ Tracker | Orig XT | OpenXT Proposed
  Hardware Support | Hardware Support and BIOS | OEM Hardware Support & BIOS
  | HCL | HCL Docs 
  | Host Installer | Installer 
- | hvmloader | (RP) does this need a separate category? could it go under guest support? 
+ | hvmloader | :question: (RP) does this need a separate category? could it go under guest support? 
  Input Devices | Input (keys, mouse, touchpad) | HID (Human Interface Device)  
+ Linux Kernel |  Linux Guest Support | :question: Guest - Linux 
+ Linux FS | Linux In-Guest Software | :question: Guest Tools - Linux
 
 
 # JIRA Components
