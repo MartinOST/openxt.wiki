@@ -13,7 +13,7 @@ Tracker | Orig XT | OpenXT Proposed |
  Audio | Audio | Audio
  | Build | Build System 
  | BVT | Automated Test 
- | Dev Infrastructure | (RP)is this needed? OpenXT infrastructure is hosted by GitHub or Atlassian. | :question: 
+ | Dev Infrastructure | :question: (RP)is this needed? OpenXT infrastructure is hosted by GitHub or Atlassian. | abc
  | Device-model (qemu-dm) | Qemu 
  Documentation | Documentation | Documentation 
  Linux FS | Domain 0 FS | Domain 0 FS
