@@ -28,6 +28,9 @@ Tracker | Orig XT | OpenXT Proposed
  Linux FS | Linux In-Guest Software | :question: Guest Tools - Linux
  Network | NDVM | NDVM :question: (RP) should this be Device Hardware?
  | Networking | Networking |
+ | Non-VM | :question: (RP) delete?
+ | OEM | :question: (RP) delete, merge with "HW Support and BIOS"
+
 
 
 # JIRA Components
