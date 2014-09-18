@@ -4,6 +4,8 @@ Some questions:
 
 1. Does our JIRA instance support subcomponents so that we can arrange things hierarchically? A flat list will likely need to be vague to prevent the component list from getting too long.
 
+(RP) Hierarchical components would be good, but are unfortunately a ten-year old enhancement request, https://jira.atlassian.com/browse/JRA-846
+
 # JIRA Components
 * Audio
 * Build System
@@ -54,3 +56,64 @@ Do not edit unless something was missed
 * User Interface
 * Video
 * Windows PV Drivers
+
+# Old non-tracker component list provided by Ross
+
+## Original XT Component List:
+
+<pre>
+ACPI / WMI
+
+AMT
+Audio
+Build
+BVT
+Dev Infrastructure
+Device model (qemu-dm)
+Documentation
+Domain 0 FS
+Domain 0 Kernel
+Graphics Passthrough (PVM)
+Hardware Support and BIOS
+HCL
+Host Installer
+hvmloader
+
+Input (keys, mouse, touchpad)
+Linux Guest Support
+Linux In-Guest Software
+NDVM
+Networking
+Non-VM
+OEM
+Open Source Activities
+OVF import
+
+Power Management
+Release Note
+Security
+SELinux Policy
+Service VM
+Status Report
+Storage
+Stub domain
+Supportibility
+Synchronizer XT
+Test cases
+Toolstack
+Touch
+TPM / TXT
+UIVM
+USB
+User Interface (Client)
+V4V
+VM Graphics - drmplugin and surfman (no PVM)
+Windows 3rd party drivers
+Windows 3rd party software (not drivers)
+Windows Guest Support
+Windows In-Guest Software
+Windows PV Drivers
+Xen Hypervisor
+XenClient Tools Installer
+</pre>
+
