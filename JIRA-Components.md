@@ -16,7 +16,6 @@ Tracker | Orig XT | OpenXT Proposed
  | Dev Infrastructure | :exclamation: (RP) delete? OpenXT infrastructure is hosted by GitHub or Atlassian. 
  | Device-model (qemu-dm) | Qemu 
  Documentation | Documentation | Documentation 
- | Graphics Passthrough (PVM) | Device - Passthrough 
  Hardware Support | Hardware Support and BIOS | OEM Hardware & BIOS
  | HCL | HCL Docs 
  | Host Installer | Installer 
@@ -26,7 +25,7 @@ Tracker | Orig XT | OpenXT Proposed
  Linux Kernel | Domain 0 Kernel | Linux - Dom0 Kernel
  Linux Kernel |  Linux Guest Support | Linux - Guest Kernel
  Linux FS | Linux In-Guest Software | Linux - Guest Tools
- Network | NDVM | :exclamation: : NDVM (RP) delete, use "Device - Passthrough" or "Networking" or "Linux - Dom0 Kernel"?
+ Network | NDVM | NDVM
  | Networking | Networking |
  | Non-VM | :exclamation: (RP) delete?
  | OEM | :question: (RP) merge with "OEM Hardware & BIOS"?
@@ -52,7 +51,7 @@ Management Policy | | :question:
  | User Interface (Client) | :exclamation: (RP) was this the old sync UI? delete?
  | V4V | V4V 
 Video | VM Graphics - drmplugin and surfman (no PVM) | :question: Graphics - Switched
-Video | Graphics Passthrough (PVM) | Graphics - Passthrough 
+Video | Graphics Passthrough (PVM) | Graphics - Passthrough (no PVM, VT-d only)
  | Windows 3rd Party drivers | :question: (RP) merge with "Windows - 3rd-party software"?
  | Windows 3rd party software (not drivers) | Windows - 3rd-party Software
  | Windows Guest Support | Windows - Guest Support
