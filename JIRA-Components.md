@@ -16,16 +16,15 @@ Tracker | Orig XT | OpenXT Proposed
  | Build | Build System 
  | BVT | Automated Test 
  | Dev Infrastructure | (RP)is this needed? OpenXT infrastructure is hosted by GitHub or Atlassian. 
-
-| | Device-model (qemu-dm) | Qemu |
-| Linux FS | Domain0 FS | dom0fs |
-| Linux Kernel | Domain0 Kernel | dom0 kernel |
-| | Graphics Passthrough (PVM) | PCI Passthrough |
-| Hardware Support | Hardware Support and BIOS | (RP) How about "OEM Hardware Support & BIOS" | 
-| | HCL | (RP) How about "HCL Documentation"? |
-| | Host Installer | Installer |
-| | hvmloader | (RP) does this need a separate category? could it go under guest support? | 
-| Input Devices | Input (keys, mouse, touchpad) | (RP) How about HID (Human Interface Device) to cover yet undefined devices? | 
+ | Device-model (qemu-dm) | Qemu 
+ Linux FS | Domain0 FS | dom0fs 
+ Linux Kernel | Domain0 Kernel | dom0 kernel 
+ | Graphics Passthrough (PVM) | PCI Passthrough 
+ Hardware Support | Hardware Support and BIOS | (RP) How about "OEM Hardware Support & BIOS"?
+ | HCL | (RP) How about "HCL Documentation"? 
+ | Host Installer | Installer 
+ | hvmloader | (RP) does this need a separate category? could it go under guest support? 
+ Input Devices | Input (keys, mouse, touchpad) | (RP) How about HID (Human Interface Device) to cover yet undefined devices? 
 
 
 # JIRA Components
