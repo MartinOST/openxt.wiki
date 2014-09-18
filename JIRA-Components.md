@@ -23,9 +23,9 @@ Tracker | Orig XT | OpenXT Proposed
  | HCL | HCL Docs 
  | Host Installer | Installer 
  | hvmloader | :question: (RP) merge with domain builder?
- Input Devices | Input (keys, mouse, touchpad) | :question: HID (Human Interface Device)  
- Linux Kernel |  Linux Guest Support | :question: Guest OS - Linux 
- Linux FS | Linux In-Guest Software | :question: Guest Tools - Linux
+ Input Devices | Input (keys, mouse, touchpad) | HID (Human Interface Device)  
+ Linux Kernel |  Linux Guest Support | Guest OS - Linux 
+ Linux FS | Linux In-Guest Software | Guest Tools - Linux
  Network | NDVM | :question: NDVM (RP) merge with Device Hardware?
  | Networking | Networking |
  | Non-VM | :exclamation: (RP) delete?
