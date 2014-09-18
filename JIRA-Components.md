@@ -13,7 +13,7 @@ Tracker | Orig XT | OpenXT Proposed
  Audio | Audio | Audio
  | Build | Build System 
  | BVT | Automated Test 
- | Dev Infrastructure | :question: (RP) delete? OpenXT infrastructure is hosted by GitHub or Atlassian. 
+ | Dev Infrastructure | :exclamation: (RP) delete? OpenXT infrastructure is hosted by GitHub or Atlassian. 
  | Device-model (qemu-dm) | Qemu 
  Documentation | Documentation | Documentation 
  Linux FS | Domain 0 FS | Domain 0 FS
@@ -28,7 +28,7 @@ Tracker | Orig XT | OpenXT Proposed
  Linux FS | Linux In-Guest Software | :question: Guest Tools - Linux
  Network | NDVM | :question: NDVM (RP) merge with Device Hardware?
  | Networking | Networking |
- | Non-VM | :question: :exclamation: (RP) delete?
+ | Non-VM | :exclamation: (RP) delete?
  | OEM | :question: (RP) merge with "HW Support and BIOS"?
  | Open-Source Activities | :exclamation: (RP) delete
  | OVF Import | :exclamation: (RP) delete
