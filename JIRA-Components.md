@@ -55,7 +55,7 @@ sync-client |  | sync-client
 Video | VM Graphics - drmplugin and surfman (no PVM) | :question: Graphics - Switched
 Video | Graphics Passthrough (PVM) | Graphics - Passthrough (no PVM, discrete GPU only)
  | Windows 3rd Party drivers | :question: (RP) merge with "Windows - 3rd-party software"?
- | Windows 3rd party software (not drivers) | Windows - 3rd-party Software
+ | Windows 3rd party software (not drivers) | Windows - 3rd-party Software :question: (RP) does OpenXT include _any_ 3rd-party proprietary Windows software or drivers?
  | Windows Guest Support | Windows - Guest Support
  | Windows In-Guest Software | Windows - Guest Tools
 Windows PV Drivers | Windows PV Drivers | Windows - PV Drivers
