@@ -51,7 +51,7 @@ Management Policy | | :question:
  | User Interface (Client) | :exclamation: (RP) was this the old sync UI? delete?
  | V4V | V4V 
 Video | VM Graphics - drmplugin and surfman (no PVM) | :question: Graphics - Switched
-Video | Graphics Passthrough (PVM) | Graphics - Passthrough (no PVM, VT-d only)
+Video | Graphics Passthrough (PVM) | Graphics - Passthrough (no PVM, discrete GPU only)
  | Windows 3rd Party drivers | :question: (RP) merge with "Windows - 3rd-party software"?
  | Windows 3rd party software (not drivers) | Windows - 3rd-party Software
  | Windows Guest Support | Windows - Guest Support
