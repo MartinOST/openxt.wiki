@@ -11,7 +11,7 @@ Some questions:
 * Audio
 * Documentation
 
-| Tracker | Orig XT | OpenXT Proposed |
+|| Tracker || Orig XT || OpenXT Proposed ||
 | | Build | Build System |
 | | BVT | Automated Test |
 | | Dev Infrastructure | (RP)is this needed? OpenXT infrastructure is hosted by GitHub or Atlassian. |
