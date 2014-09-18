@@ -24,7 +24,7 @@ Tracker | Orig XT | OpenXT Proposed
  | Host Installer | Installer 
  | hvmloader | :question: (RP) does this need a separate category? could it go under guest support? 
  Input Devices | Input (keys, mouse, touchpad) | HID (Human Interface Device)  
- Linux Kernel |  Linux Guest Support | :question: Guest - Linux 
+ Linux Kernel |  Linux Guest Support | :question: Guest OS - Linux 
  Linux FS | Linux In-Guest Software | :question: Guest Tools - Linux
 
 
