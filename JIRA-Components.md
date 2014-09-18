@@ -32,6 +32,10 @@ Tracker | Orig XT | OpenXT Proposed
  | OEM | :question: (RP) merge with "OEM Hardware & BIOS"?
  | Open-Source Activities | :exclamation: (RP) delete
  | OVF Import | :exclamation: (RP) delete
+ | Power Management | Power Management 
+ | Release Note | Release Note 
+Security Policy | Security | :question: 
+Management Policy | | :question: 
 
 
 # JIRA Components
