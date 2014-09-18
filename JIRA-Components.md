@@ -33,17 +33,18 @@ Tracker | Orig XT | OpenXT Proposed
  | OVF Import | :exclamation: (RP) delete
  | Power Management | Power Management 
  | Release Note | Release Note 
-Security Policy | Security | :question: 
-Management Policy | | :question: 
+Security Policy | Security | :exclamation: (RP) too broad, delete?
+Management Policy | | :exclamation: (RP) delete, covered by Toolstack, sync-client, Synchronizer XT
  | SE Linux Policy | SE Linux & XSM Policy 
- | Service VM | :question: 
+ | Service VM | :question: (RP) was this for NILFVM?
  | Status Report | :question: (RP) merge with Supportability?
- | Storage | :question: 
+ | Storage | :question: (RP) would this cover encryption and DAR? 
 Stubdom | Stub domain | Stub Domain
  | Supportibility | Supportability |
 sync-client |  | sync-client 
  | Synchronizer XT | Synchronizer XT
- | Test cases | :question:  
+ | Test cases | Test Case - Manual
+ | Test cases | Test Case - Automated
  | Toolstack | Toolstack 
  | Touch | :question: (RP) Merge with HID?
  | TPM / TXT | TPM / TXT
