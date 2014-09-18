@@ -43,7 +43,7 @@ Management Policy | | :exclamation: (RP) delete, covered by Toolstack, sync-clie
 Stubdom | Stub domain | Stub Domain
  | Supportibility | Supportability |
 sync-client |  | sync-client 
- | Synchronizer XT | Synchronizer XT
+ | Synchronizer XT | :question: (RP) sync-server
  | Test cases | Test Case - Manual
  | Test cases | Test Case - Automated
  | Toolstack | Toolstack 
