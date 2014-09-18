@@ -36,7 +36,7 @@ Tracker | Orig XT | OpenXT Proposed
  | Release Note | Release Note 
 Security Policy | Security | :question: 
 Management Policy | | :question: 
- | SE Linux Policy | SE Linux Policy 
+ | SE Linux Policy | SE Linux & XSM Policy 
  | Service VM | :question: 
  | Status Report | :question: (RP) merge with Supportability?
  | Storage | :question: 
@@ -52,14 +52,13 @@ Management Policy | | :question:
  | User Interface (Client) | :exclamation: (RP) was this the old sync UI? delete?
  | V4V | V4V 
  | VM Graphics - drmplugin and surfman (no PVM) | :question: (RP) can we pick a shorter name, e.g. DVM Graphics?
- | Windows 3rd Party drivers | 
- | Windows 3rd party drivers
- | Windows 3rd party software (not drivers)
- | Windows Guest Support
- | Windows In-Guest Software
- | Windows PV Drivers | 
- | Xen Hypervisor | 
- | Windows Tools Installer
+ | Windows 3rd Party drivers | :question: (RP) merge with "Windows - 3rd-party software"?
+ | Windows 3rd party software (not drivers) | Windows - 3rd-party Software
+ | Windows Guest Support | Windows - Guest OS
+ | Windows In-Guest Software | Windows - Guest Tools
+ | Windows PV Drivers | Windows - PV Drivers
+ | Xen Hypervisor | Xen Hypervisor
+ | Windows Tools Installer | :question: (RP) merge with "Windows - Guest Tools"?
 
 # JIRA Components
 * Audio
