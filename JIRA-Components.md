@@ -15,9 +15,11 @@ Tracker | Orig XT | OpenXT Proposed
  | BVT | Automated Test 
  | Dev Infrastructure | :exclamation: (RP) delete? OpenXT infrastructure is hosted by GitHub or Atlassian. 
  | Device-model (qemu-dm) | Qemu 
- Documentation | Documentation | Documentation 
+ Documentation | Documentation | Docs - Dev Guide
+ Documentation | Documentation | Docs - Admin Guide
+ | Release Notes | Docs - Release Notes
+ | HCL | Docs - HCL
  Hardware Support | Hardware Support and BIOS | OEM Hardware & BIOS
- | HCL | HCL Docs 
  | Host Installer | Installer 
  | hvmloader | hvmloader
  Input Devices | Input (keys, mouse, touchpad) | HID (Human Interface Device)  
@@ -32,7 +34,6 @@ Tracker | Orig XT | OpenXT Proposed
  | Open-Source Activities | :exclamation: (RP) delete
  | OVF Import | :exclamation: (RP) delete
  | Power Management | Power Management 
- | Release Note | Release Note 
 Security Policy | Security | :exclamation: (RP) too broad, delete?
 Management Policy | | :exclamation: (RP) delete, covered by Toolstack, sync-client, Synchronizer XT
  | SE Linux Policy | SE Linux & XSM Policy 
