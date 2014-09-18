@@ -22,14 +22,14 @@ Tracker | Orig XT | OpenXT Proposed
  Hardware Support | Hardware Support and BIOS | OEM Hardware Support & BIOS
  | HCL | HCL Docs 
  | Host Installer | Installer 
- | hvmloader | :question: (RP) does this need a separate category? could it go under guest support? 
+ | hvmloader | :question: (RP) merge with domain builder?
  Input Devices | Input (keys, mouse, touchpad) | :question: HID (Human Interface Device)  
  Linux Kernel |  Linux Guest Support | :question: Guest OS - Linux 
  Linux FS | Linux In-Guest Software | :question: Guest Tools - Linux
- Network | NDVM | NDVM :question: (RP) should this be Device Hardware?
+ Network | NDVM | NDVM :question: (RP) merge with Device Hardware?
  | Networking | Networking |
  | Non-VM | :question: (RP) delete?
- | OEM | :question: (RP) delete, merge with "HW Support and BIOS"
+ | OEM | :question: (RP) merge with "HW Support and BIOS"?
 
 
 
