@@ -54,7 +54,7 @@ Management Policy | | :question:
  | VM Graphics - drmplugin and surfman (no PVM) | :question: (RP) can we pick a shorter name, e.g. DVM Graphics?
  | Windows 3rd Party drivers | :question: (RP) merge with "Windows - 3rd-party software"?
  | Windows 3rd party software (not drivers) | Windows - 3rd-party Software
- | Windows Guest Support | Windows - Guest OS
+ | Windows Guest Support | Windows - Guest Support
  | Windows In-Guest Software | Windows - Guest Tools
  | Windows PV Drivers | Windows - PV Drivers
  | Xen Hypervisor | Xen Hypervisor
