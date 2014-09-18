@@ -16,16 +16,16 @@ Tracker | Orig XT | OpenXT Proposed
  | Dev Infrastructure | :exclamation: (RP) delete? OpenXT infrastructure is hosted by GitHub or Atlassian. 
  | Device-model (qemu-dm) | Qemu 
  Documentation | Documentation | Documentation 
- Linux FS | Domain 0 FS | Domain 0 FS
- Linux Kernel | Domain 0 Kernel | Domain 0 Kernel
  | Graphics Passthrough (PVM) | Device - Passthrough 
  Hardware Support | Hardware Support and BIOS | OEM Hardware & BIOS
  | HCL | HCL Docs 
  | Host Installer | Installer 
  | hvmloader | :question: (RP) merge with domain builder?
  Input Devices | Input (keys, mouse, touchpad) | HID (Human Interface Device)  
- Linux Kernel |  Linux Guest Support | Guest OS - Linux 
- Linux FS | Linux In-Guest Software | Guest Tools - Linux
+ Linux FS | Domain 0 FS | Linux - Dom0 FS
+ Linux Kernel | Domain 0 Kernel | Linux - Dom0 Kernel
+ Linux Kernel |  Linux Guest Support | Linux - Guest Kernel
+ Linux FS | Linux In-Guest Software | Linux - Guest Tools
  Network | NDVM | :question: NDVM (RP) merge with Device Hardware?
  | Networking | Networking |
  | Non-VM | :exclamation: (RP) delete?
@@ -45,6 +45,21 @@ Management Policy | | :question:
  | Synchronizer XT | :question: Arbitrator (RP) How about a new name? :)
  | Test cases | :question:  
  | Toolstack | Toolstack 
+ | Touch | :question: (RP) Merge with HID?
+ | TPM / TXT | TPM / TXT
+ | UIVM | UIVM
+ | USB | USB |
+ | User Interface (Client) | :exclamation: (RP) was this the old sync UI? delete?
+ | V4V | V4V 
+ | VM Graphics - drmplugin and surfman (no PVM) | :question: (RP) can we pick a shorter name, e.g. DVM Graphics?
+ | Windows 3rd Party drivers | 
+ | Windows 3rd party drivers
+ | Windows 3rd party software (not drivers)
+ | Windows Guest Support
+ | Windows In-Guest Software
+ | Windows PV Drivers | 
+ | Xen Hypervisor | 
+ | Windows Tools Installer
 
 # JIRA Components
 * Audio
