@@ -8,15 +8,17 @@ Some questions:
 
 # JIRA Components - No Discussion Needed
 
-* Audio
-* Documentation
+
+
 
 Tracker | Orig XT | OpenXT Proposed 
 --------|---------|----------------
+ Audio | Audio | Audio
  | Build | Build System 
  | BVT | Automated Test 
  | Dev Infrastructure | (RP)is this needed? OpenXT infrastructure is hosted by GitHub or Atlassian. 
  | Device-model (qemu-dm) | Qemu 
+ Documentation | Documentation | Documentation 
  Linux FS | Domain 0 FS | Domain 0 FS
  Linux Kernel | Domain 0 Kernel | Domain 0 Kernel
  | Graphics Passthrough (PVM) | PCI Passthrough 
