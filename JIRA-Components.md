@@ -17,8 +17,8 @@ Tracker | Orig XT | OpenXT Proposed
  | BVT | Automated Test 
  | Dev Infrastructure | (RP)is this needed? OpenXT infrastructure is hosted by GitHub or Atlassian. 
  | Device-model (qemu-dm) | Qemu 
- Linux FS | Domain0 FS | dom0fs 
- Linux Kernel | Domain0 Kernel | dom0 kernel 
+ Linux FS | Domain 0 FS | Domain 0 FS
+ Linux Kernel | Domain 0 Kernel | Domain 0 Kernel
  | Graphics Passthrough (PVM) | PCI Passthrough 
  Hardware Support | Hardware Support and BIOS | OEM Hardware Support & BIOS
  | HCL | HCL Docs 
