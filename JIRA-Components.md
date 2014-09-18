@@ -20,11 +20,11 @@ Tracker | Orig XT | OpenXT Proposed
  Linux FS | Domain0 FS | dom0fs 
  Linux Kernel | Domain0 Kernel | dom0 kernel 
  | Graphics Passthrough (PVM) | PCI Passthrough 
- Hardware Support | Hardware Support and BIOS | (RP) How about "OEM Hardware Support & BIOS"?
- | HCL | (RP) How about "HCL Documentation"? 
+ Hardware Support | Hardware Support and BIOS | OEM Hardware Support & BIOS
+ | HCL | HCL Docs 
  | Host Installer | Installer 
  | hvmloader | (RP) does this need a separate category? could it go under guest support? 
- Input Devices | Input (keys, mouse, touchpad) | (RP) How about HID (Human Interface Device) to cover yet undefined devices? 
+ Input Devices | Input (keys, mouse, touchpad) | HID (Human Interface Device)  
 
 
 # JIRA Components
