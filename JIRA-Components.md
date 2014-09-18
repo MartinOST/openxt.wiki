@@ -6,13 +6,10 @@ Some questions:
 
 (RP) Hierarchical components would be good, but are unfortunately a ten-year old enhancement request, https://jira.atlassian.com/browse/JRA-846
 
-# JIRA Components - No Discussion Needed
+# JIRA Components 
 
-
-
-
-Tracker | Orig XT | OpenXT Proposed 
---------|---------|----------------
+Tracker | Orig XT | OpenXT Proposed |
+--------|---------|-----------------|------
  Audio | Audio | Audio
  | Build | Build System 
  | BVT | Automated Test 
