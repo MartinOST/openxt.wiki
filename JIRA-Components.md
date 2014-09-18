@@ -26,11 +26,12 @@ Tracker | Orig XT | OpenXT Proposed
  Input Devices | Input (keys, mouse, touchpad) | :question: HID (Human Interface Device)  
  Linux Kernel |  Linux Guest Support | :question: Guest OS - Linux 
  Linux FS | Linux In-Guest Software | :question: Guest Tools - Linux
- Network | NDVM | NDVM :question: (RP) merge with Device Hardware?
+ Network | NDVM | :question: NDVM (RP) merge with Device Hardware?
  | Networking | Networking |
- | Non-VM | :question: (RP) delete?
+ | Non-VM | :question: :exclamation: (RP) delete?
  | OEM | :question: (RP) merge with "HW Support and BIOS"?
-
+ | Open-Source Activities | :exclamation: (RP) delete
+ | OVF Import | :exclamation: (RP) delete
 
 
 # JIRA Components
