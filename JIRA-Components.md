@@ -26,7 +26,7 @@ Tracker | Orig XT | OpenXT Proposed
  Linux Kernel | Domain 0 Kernel | Linux - Dom0 Kernel
  Linux Kernel |  Linux Guest Support | Linux - Guest Kernel
  Linux FS | Linux In-Guest Software | Linux - Guest Tools
- Network | NDVM | :question: NDVM (RP) merge with Device Hardware?
+ Network | NDVM | :exclamation: : NDVM (RP) delete, use "Device - Passthrough" or "Networking" or "Linux - Dom0 Kernel"?
  | Networking | Networking |
  | Non-VM | :exclamation: (RP) delete?
  | OEM | :question: (RP) merge with "OEM Hardware & BIOS"?
@@ -51,12 +51,13 @@ Management Policy | | :question:
  | USB | USB |
  | User Interface (Client) | :exclamation: (RP) was this the old sync UI? delete?
  | V4V | V4V 
- | VM Graphics - drmplugin and surfman (no PVM) | :question: (RP) can we pick a shorter name, e.g. DVM Graphics?
+Video | VM Graphics - drmplugin and surfman (no PVM) | :question: Graphics - Switched
+Video | Graphics Passthrough (PVM) | Graphics - Passthrough 
  | Windows 3rd Party drivers | :question: (RP) merge with "Windows - 3rd-party software"?
  | Windows 3rd party software (not drivers) | Windows - 3rd-party Software
  | Windows Guest Support | Windows - Guest Support
  | Windows In-Guest Software | Windows - Guest Tools
- | Windows PV Drivers | Windows - PV Drivers
+Windows PV Drivers | Windows PV Drivers | Windows - PV Drivers
  | Xen Hypervisor | Xen Hypervisor
  | Windows Tools Installer | :question: (RP) merge with "Windows - Guest Tools"?
 
