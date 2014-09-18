@@ -19,7 +19,7 @@ Tracker | Orig XT | OpenXT Proposed
  Linux FS | Domain 0 FS | Domain 0 FS
  Linux Kernel | Domain 0 Kernel | Domain 0 Kernel
  | Graphics Passthrough (PVM) | PCI Passthrough 
- Hardware Support | Hardware Support and BIOS | OEM Hardware Support & BIOS
+ Hardware Support | Hardware Support and BIOS | OEM Hardware & BIOS
  | HCL | HCL Docs 
  | Host Installer | Installer 
  | hvmloader | :question: (RP) merge with domain builder?
@@ -29,7 +29,7 @@ Tracker | Orig XT | OpenXT Proposed
  Network | NDVM | :question: NDVM (RP) merge with Device Hardware?
  | Networking | Networking |
  | Non-VM | :exclamation: (RP) delete?
- | OEM | :question: (RP) merge with "HW Support and BIOS"?
+ | OEM | :question: (RP) merge with "OEM Hardware & BIOS"?
  | Open-Source Activities | :exclamation: (RP) delete
  | OVF Import | :exclamation: (RP) delete
 
