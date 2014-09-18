@@ -10,7 +10,17 @@ Some questions:
 * Audio
 * Build System
   * (KP) Added, as this is just as important as the code itself and should be tracked appropriately
+* BVT
+  * (RP) From old list
+* Dev Infrastructure
+  * (RP) From old list - is this needed? OpenXT infrastructure is hosted by GitHub or Atlassian.
+* Device-model (qemu-dm)
+  * (RP) from old list
 * Documentation
+* Domain 0 FS
+ * (RP) from old list
+* Domain 0 kernel
+ * (RP) from old list
 * Hardware Support
 * Input Devices
 * Installer
@@ -64,7 +74,7 @@ Do not edit unless something was missed
 <pre>
 ACPI / WMI
 
-AMT
+AMT - (RP) Drop
 Audio
 Build
 BVT
