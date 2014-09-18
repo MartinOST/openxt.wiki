@@ -36,7 +36,15 @@ Tracker | Orig XT | OpenXT Proposed
  | Release Note | Release Note 
 Security Policy | Security | :question: 
 Management Policy | | :question: 
-
+ | SE Linux Policy | SE Linux Policy 
+ | Service VM | :question: 
+ | Status Report | :question: (RP) merge with Supportability?
+ | Storage | :question: 
+ | Stub domain | :question: 
+ | Supportibility | Supportability |
+ | Synchronizer XT | :question: Arbitrator (RP) How about a new name? :)
+ | Test cases | :question:  
+ | Toolstack | Toolstack 
 
 # JIRA Components
 * Audio
