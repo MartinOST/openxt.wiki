@@ -43,12 +43,12 @@ Management Policy | | :exclamation: (RP) delete, covered by Toolstack, sync-clie
 Stubdom | Stub domain | Stub Domain
  | Supportibility | Supportability |
 sync-client |  | sync-client 
- | Synchronizer XT | :question: (RP) sync-server
+ | Synchronizer XT | :question: (RP) rename to sync-server
  | Test cases | Test Case - Manual
  | Test cases | Test Case - Automated
  | Toolstack | Toolstack 
  | Touch | :question: (RP) Merge with HID?
- | TPM / TXT | TPM / TXT
+ | TPM / TXT | +1 Measured Launch (RP) per email comments from Phil
  | UIVM | UIVM
  | USB | USB |
  | User Interface (Client) | :exclamation: (RP) was this the old sync UI? delete?
