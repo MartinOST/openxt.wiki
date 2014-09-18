@@ -39,9 +39,10 @@ Management Policy | | :question:
  | Service VM | :question: 
  | Status Report | :question: (RP) merge with Supportability?
  | Storage | :question: 
- | Stub domain | :question: 
+Stubdom | Stub domain | Stub Domain
  | Supportibility | Supportability |
- | Synchronizer XT | :question: Arbitrator (RP) How about a new name? :)
+sync-client |  | sync-client 
+ | Synchronizer XT | Synchronizer XT
  | Test cases | :question:  
  | Toolstack | Toolstack 
  | Touch | :question: (RP) Merge with HID?
