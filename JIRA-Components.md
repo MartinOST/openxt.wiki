@@ -14,10 +14,9 @@ Some questions:
 Tracker | Orig XT | OpenXT Proposed 
 --------|---------|----------------
  | Build | Build System 
+ | BVT | Automated Test 
+ | Dev Infrastructure | (RP)is this needed? OpenXT infrastructure is hosted by GitHub or Atlassian. 
 
-
-| | BVT | Automated Test |
-| | Dev Infrastructure | (RP)is this needed? OpenXT infrastructure is hosted by GitHub or Atlassian. |
 | | Device-model (qemu-dm) | Qemu |
 | Linux FS | Domain0 FS | dom0fs |
 | Linux Kernel | Domain0 Kernel | dom0 kernel |
