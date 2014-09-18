@@ -18,7 +18,7 @@ Tracker | Orig XT | OpenXT Proposed
  Documentation | Documentation | Documentation 
  Linux FS | Domain 0 FS | Domain 0 FS
  Linux Kernel | Domain 0 Kernel | Domain 0 Kernel
- | Graphics Passthrough (PVM) | PCI Passthrough 
+ | Graphics Passthrough (PVM) | Device - Passthrough 
  Hardware Support | Hardware Support and BIOS | OEM Hardware & BIOS
  | HCL | HCL Docs 
  | Host Installer | Installer 
