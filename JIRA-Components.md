@@ -8,12 +8,12 @@ Some questions:
 
 # JIRA Components 
 
-Tracker | Orig XT | OpenXT Proposed |
---------|---------|-----------------|------
+Tracker | Orig XT | OpenXT Proposed 
+--------|---------|-----------------
  Audio | Audio | Audio
  | Build | Build System 
  | BVT | Automated Test 
- | Dev Infrastructure | :question: (RP)is this needed? OpenXT infrastructure is hosted by GitHub or Atlassian. | abc
+ | Dev Infrastructure | :question: (RP) needed? OpenXT infrastructure is hosted by GitHub or Atlassian. 
  | Device-model (qemu-dm) | Qemu 
  Documentation | Documentation | Documentation 
  Linux FS | Domain 0 FS | Domain 0 FS
