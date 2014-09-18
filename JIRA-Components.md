@@ -6,21 +6,30 @@ Some questions:
 
 (RP) Hierarchical components would be good, but are unfortunately a ten-year old enhancement request, https://jira.atlassian.com/browse/JRA-846
 
+# JIRA Components - No Discussion Needed
+
+* Audio
+* Documentation
+
+| Tracker | Orig XT | OpenXT Proposed |
+| | Build | Build System |
+| | BVT | Automated Test |
+| | Dev Infrastructure | (RP)is this needed? OpenXT infrastructure is hosted by GitHub or Atlassian. |
+| | Device-model (qemu-dm) | Qemu |
+| Linux FS | Domain0 FS | dom0fs |
+| Linux Kernel | Domain0 Kernel | dom0 kernel |
+| | Graphics Passthrough (PVM) | PCI Passthrough |
+| Hardware Support | Hardware Support and BIOS | (RP) How about "OEM Hardware Support & BIOS" | 
+| | HCL | (RP) How about "HCL Documentation"? |
+| | Host Installer | Installer |
+| | hvmloader | (RP) does this need a separate category? could it go under guest support? | 
+| Input Devices | Input (keys, mouse, touchpad) | (RP) How about HID (Human Interface Device) to cover yet undefined devices? | 
+
+
 # JIRA Components
 * Audio
 * Build System
   * (KP) Added, as this is just as important as the code itself and should be tracked appropriately
-* BVT
-  * (RP) From old list
-* Dev Infrastructure
-  * (RP) From old list - is this needed? OpenXT infrastructure is hosted by GitHub or Atlassian.
-* Device-model (qemu-dm)
-  * (RP) from old list
-* Documentation
-* Domain 0 FS
- * (RP) from old list
-* Domain 0 kernel
- * (RP) from old list
 * Hardware Support
 * Input Devices
 * Installer
