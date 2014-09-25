@@ -1,9 +1,15 @@
-The recommended OpenXT build environment is 32-bit debian squeeze.  For those that are using 64-bit and/or newer distros, one way to get a debian squeeze build environment up and running is using linux containers (LXC).
+### Debian Squeeze i386 instructions
+
+The recommended OpenXT build environment is 32-bit debian squeeze. The following Debian Squeeze packages are needed before building:
+
+> sudo apt-get install make gcc automake git-core bcc ruby genisoimage libglib2.0-dev libdbus-glib-1-dev libc6-dev initramfs-tools gzip bzip2 g++ file flex bison bin86 gawk rsync iasl ccache gettext libxml-parser-perl libpci-dev smbclient unzip help2man diffstat texi2html texinfo cvs subversion python2.5-dev sun-java6-jdk python-flup python-setuptools python-routes makeself wget build-essential coreutils libsdl1.2-dev docbook-utils diffstat x11-xserver-utils quilt x11proto-core-dev xsltproc xutils-dev expect lib64gcc1 libc6-dev-amd64 genext2fs python-simplejson python-psycopg2 guilt debootstrap ghc gfortran xz-utils zip libtool cproto indent chrpath reprepro lintian
+
+For those that are using 64-bit and/or newer distros, one way to get a debian squeeze build environment up and running is using linux containers (LXC).
 
 You may follow the instructions to configure LXC, available at:
 https://wiki.debian.org/LXC
 
-### debian jessie x64 instructions
+### Debian Jessie x64 instructions
 
 Setup cgroup:
 
