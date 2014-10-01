@@ -2,7 +2,7 @@ The main build script in the [OpenXT](https://github.com/OpenXT/openxt) repo is 
 
 If you want to override this variable you can do so by redefining it on the <code>.config</code> file at the root of your build script directory. You can also execute a single or series of build steps using <code>do_build.sh</code> directly on the command line:
 
-    do_build.sh -S step1,step2,step3
+    do_build.sh -s step1,step2,step3
 
 The rest of this page documents the steps that <code>do_build.sh</code> can execute.
 
