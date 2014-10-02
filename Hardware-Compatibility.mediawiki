@@ -12,22 +12,28 @@ This legend describes the intended purpose of each column in the <a href="#openx
 | Description
 |-
 | Platform
-| The platform is an identifier for the system under test. For a specific laptop or desktop this will be the name used by the manufacturer. For non-traditional systems ("beige box") this should be the manufacturers name for the motherboard.
+| The platform is an identifier for the system under test. For a specific laptop or desktop this will be the model name and number used by the manufacturer. For other than Tier 1 OEM systems ("white box") this should be the motherboard manufacturer's name.
 |-
 | CPU
-| The manufacturers name for the CPU.
+| The manufacturer's brand name for the processor in the system.
 |-
-| GPU
-| The manufacturers name for the Graphics Processing Unit (GPU) on the system. As is increasingly common, the GPU will often be integrated into the CPU but in some cases it will be a discrete device still.
+| Onboard GPU
+| The manufacturer's brand name for the Graphics Processing Unit (GPU) on the system. As is increasingly common, the GPU will often be integrated into the CPU but in some cases it will be a discrete device on the board.
 |-
-| Firmware Version
-| The version number assigned by the manufacturer to the system firmware (aka "the BIOS" version).
+| Discrete GPU
+| The manufacturer's brand name for the Graphics Processing Unit (GPU) add-in peripheral card. PCI-Express is the most widely used interface for graphics today however some legacy 32-bit PCI devices still exist.
 |-
-| Network Adapter(s)
-| List of the network adapters on the system. Include manufacturer and model number of each device.
+| BIOS Version
+| The motherboard firmware version number assigned by the manufacturer.
+|-
+| Onboard Network Adapter(s)
+| Network adapters included on the system motherboard. Include manufacturer model number of each device.
+|-
+| Discrete Network Adapter(s)
+| Network adapter card(s) installed in the system. Include manufacturer model number and card interface of each device.
 |-
 | Audio Device
-| Manufacturer and model of the audio device on to the system.
+| Manufacturer and model of the audio device in the system.  In most client systems the audio device is integrated on the motherboard.
 
 |-
 !colspan="2" | Test Cases
@@ -80,13 +86,14 @@ This legend describes the intended purpose of each column in the <a href="#openx
 
 <h2>OpenXT HCL</h2>
 {| class="wikitable"
-!colspan="6"| Attributes
+!colspan="7"| Attributes
 !colspan="10"| Test Cases
 |-
 | Platform
 | CPU
-| GPU
-| Firmware Version
+| Onboard GPU
+| Discrete GPU
+| BIOS Version
 | Network Adapter(s)
 | Audio Device
 | Reported By
