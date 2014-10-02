@@ -86,7 +86,7 @@ This legend describes the intended purpose of each column in the <a href="#openx
 
 <h2>OpenXT HCL</h2>
 {| class="wikitable"
-!colspan="7"| Attributes
+!colspan="8"| Attributes
 !colspan="10"| Test Cases
 |-
 | Platform
@@ -94,7 +94,8 @@ This legend describes the intended purpose of each column in the <a href="#openx
 | Onboard GPU
 | Discrete GPU
 | BIOS Version
-| Network Adapter(s)
+| Onboard Network Adapter(s)
+| Discrete Network Adapter(s)
 | Audio Device
 | Reported By
 | Verified By
