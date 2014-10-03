@@ -34,6 +34,9 @@ This legend describes the intended purpose of each column in the <a href="#openx
 |-
 | Audio Device
 | Manufacturer and model of the audio device in the system.  In most client systems the audio device is integrated on the motherboard.
+|-
+| Input Devices
+| Manufacturer and model of the input devices (keyboard, mouse, touchpad, pen, and/or touchscreen) for supported system configurations.
 
 |-
 !colspan="2" | Test Cases
@@ -72,13 +75,19 @@ This legend describes the intended purpose of each column in the <a href="#openx
 | Audio
 | Results reported by the Audio test case.
 |-
+| Input
+| Results reported by the Input test case.
+|-
 !colspan="2" | Test Results
 |-
 | Value
 | Description
 |-
-| Success
+| Pass
 | The string "Success" indicates that the hardware component functions as expected and the test passes. This is only valid in a "Test Case" column.
+|-
+| Exception
+| The string "Exception" indicated that the hardware component functions in a limited configuration. An example being a network card that works when passed directly to a guest, but not with an NDVM. This is only valid in a "Test Case" column.
 |-
 | Fail
 | the string "Fail" indicates that the hardware component does not function as expected and the test failed. This is only valid in a "Test Case" column
@@ -97,6 +106,7 @@ This legend describes the intended purpose of each column in the <a href="#openx
 | Onboard Network Adapter(s)
 | Discrete Network Adapter(s)
 | Audio Device
+| Input Devices
 | Reported By
 | Verified By
 | OpenXT Release
