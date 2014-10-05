@@ -30,7 +30,7 @@ Tracker | Orig XT | OpenXT Proposed
  Network | NDVM | NDVM
  | Networking | Networking |
  | Non-VM | --deleted--
- | OEM | :question: merged with "OEM Hardware & BIOS"
+ | OEM | merged with "OEM Hardware & BIOS"
  | Open-Source Activities | --deleted--
  | OVF Import | OVF Import
  | Power Management | Power Management 
