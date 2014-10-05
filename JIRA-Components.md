@@ -29,7 +29,7 @@ Tracker | Orig XT | OpenXT Proposed
  Linux FS | Linux In-Guest Software | Linux - Guest Tools
  Network | NDVM | NDVM
  | Networking | Networking |
- | Non-VM | :exclamation: deleted
+ | Non-VM | -deleted-
  | OEM | :question: merged with "OEM Hardware & BIOS"
  | Open-Source Activities | --deleted--
  | OVF Import | :exclamation: (RP) delete
