@@ -53,7 +53,7 @@ sync-client |  | sync-client
  | USB | USB |
  | User Interface (Client) | --delete--
  | V4V | IDC (Inter Domain Communication)
-Video | VM Graphics - drmplugin and surfman (no PVM) | :question: Graphics - Switched
+Video | VM Graphics - drmplugin and surfman (no PVM) | Graphics - Switched
 Video | Graphics Passthrough (PVM) | Graphics - Passthrough (no PVM, discrete GPU only)
  | Windows 3rd Party drivers | --deleted--
  | Windows 3rd party software (not drivers) | Windows - App Compatibility
