@@ -25,43 +25,43 @@ Tracker | Orig XT | OpenXT Proposed
  Input Devices | Input (keys, mouse, touchpad) | HID (Human Interface Device)  
  Linux FS | Domain 0 FS | Linux - Dom0 FS
  Linux Kernel | Domain 0 Kernel | Linux - Dom0 Kernel
- Linux Kernel |  Linux Guest Support | Linux - Guest Kernel
+ Linux Kernel |  Linux Guest Support | Linux - Guest Support
  Linux FS | Linux In-Guest Software | Linux - Guest Tools
  Network | NDVM | NDVM
  | Networking | Networking |
- | Non-VM | -deleted-
+ | Non-VM | --deleted--
  | OEM | :question: merged with "OEM Hardware & BIOS"
  | Open-Source Activities | --deleted--
- | OVF Import | :exclamation: (RP) delete
+ | OVF Import | OVF Import
  | Power Management | Power Management 
-Security Policy | Security | :exclamation: (RP) too broad, delete?
-Management Policy | | :exclamation: (RP) delete, covered by Toolstack, sync-client, Synchronizer XT
+Security Policy | Security | Security
+Management Policy | | --deleted--
  | SE Linux Policy | SE Linux & XSM Policy 
- | Service VM | :question: (RP) was this for NILFVM?
- | Status Report | :question: (RP) merge with Supportability?
- | Storage | :question: (RP) would this cover encryption and DAR? 
+ | Service VM | Service VM SDK
+ | Status Report | Status Report
+ | Storage | Storage
 Stubdom | Stub domain | Stub Domain
- | Supportibility | Supportability |
+ | Supportibility | --deleted--
 sync-client |  | sync-client 
- | Synchronizer XT | :question: (RP) rename to sync-server
+ | Synchronizer XT | sync-server
  | Test cases | Test Case - Manual
  | Test cases | Test Case - Automated
  | Toolstack | Toolstack 
- | Touch | :question: (RP) Merge with HID?
+ | Touch | merge with HID
  | TPM / TXT | +1 Measured Launch (RP) per email comments from Phil
  | UIVM | UIVM
  | USB | USB |
- | User Interface (Client) | :exclamation: (RP) was this the old sync UI? delete?
- | V4V | V4V 
+ | User Interface (Client) | --delete--
+ | V4V | IDC (Inter Domain Communication)
 Video | VM Graphics - drmplugin and surfman (no PVM) | :question: Graphics - Switched
 Video | Graphics Passthrough (PVM) | Graphics - Passthrough (no PVM, discrete GPU only)
- | Windows 3rd Party drivers | :question: (RP) merge with "Windows - 3rd-party software"?
- | Windows 3rd party software (not drivers) | Windows - 3rd-party Software :question: (RP) does OpenXT include _any_ 3rd-party proprietary Windows software or drivers?
+ | Windows 3rd Party drivers | --deleted--
+ | Windows 3rd party software (not drivers) | Windows - App Compatibility
  | Windows Guest Support | Windows - Guest Support
  | Windows In-Guest Software | Windows - Guest Tools
 Windows PV Drivers | Windows PV Drivers | Windows - PV Drivers
  | Xen Hypervisor | Xen Hypervisor
- | Windows Tools Installer | :question: (RP) merge with "Windows - Guest Tools"?
+ | Windows Tools Installer | Windows Tools Installer
 
 # JIRA Components
 * Audio
