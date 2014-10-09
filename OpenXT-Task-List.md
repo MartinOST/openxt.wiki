@@ -126,3 +126,10 @@ Really kind of a general bucket for audio related tasks and issues.
 
 * We don't even have PV audio support. We should.
 * Audio microphone.
+
+**Sync XT Improvements**
+
+* implement postgresql as an alternative (or replacement if we can do migration?) to the use of the Oracle RDBMS.
+* selinux policy for the server
+* selinux policy for the client syncvm
+* an open source web interface for SyncXT
