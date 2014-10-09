@@ -43,6 +43,7 @@ _TODO leaving mostly this for others to fill in._
 * Uprev bitbake & upstream/eliminate bitbake patches/classes where possible.
 * simplify do_build.sh, finding what solutions the OE community use to the work done in it and adopting or innovating in OE where possible.
 * look at moving back to the standard OE approach of referencing the openxt repositories by commit ID and secure content hash rather by branch. As well as making OpenXT less unusual this would make versioning simpler since you'd need to consider versions in many fewer repositories which makes consistent updates to OpenXT easier (get your work merged into central repositories and then later get the updates made to openxt's OE recipes to move standard builds over to it). We'd still need good workflows for developers to test their changes to OpenXT specific components. 
+
 **PV USB**
 
 This is a blanket item to cover all the PV USB work. Some of the specifics...
