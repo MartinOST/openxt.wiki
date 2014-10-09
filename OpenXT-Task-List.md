@@ -11,6 +11,7 @@ Our current TBOOT if quite old. It needs a serious upgrade to the latest. This w
 * Update to the newest TBOOT.
 * Clean up the patch queue and upstream patches where possible.
 * Update TPM tools and remove custom ones (Phil knows about this).
+* Patch for CVE-2014-5118
 
 **Update Xen**
 
