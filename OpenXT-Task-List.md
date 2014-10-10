@@ -81,7 +81,7 @@ Dependencies: Update TBOOT, Update Xen
 
 This seems like a very broad item but here it is specifically addressing the core pieces like xenmgr->xenvm->libxc.
 
-* Documentation! Especially the Haskell and OCaml bits. This will help make some of the other decisions.
+* Documentation! Especially the Haskell and OCaml bits. This will help in making some of the other decisions.
 * The future of the Ocaml code and moving to libxl (or something else).
 * Investigations into how well libxl scales.
 * The future of the Haskell code and what to do with xenmgr and friends.
