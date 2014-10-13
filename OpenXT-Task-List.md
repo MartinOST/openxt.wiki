@@ -24,9 +24,9 @@ We would like to track upstream as closely as possible and minimize our patch qu
 
 Again, we would like to track upstream as closely as possible and minimize our patch queue. This would be an ongoing task as new Kernel versions are released or new hardware support is needed. Update schedules would have to be carefully planned.
 
-* Update to latest reasonable Linux 3.x.
+* Update to latest reasonable Linux 3.x. Maybe stick with LTS ones?
 * Download from kernel.org and don't use Ubuntu kernels (like linux-3.11.10.4.tar.gz).
-* Move to 64b kernel.
+* Move to 64b kernel?
 * Clean up the patch queue.
 
 **Update QEMU**
