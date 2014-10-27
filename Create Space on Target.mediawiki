@@ -11,6 +11,10 @@ This works within the 1G that is spare on a default install.
 
 This is for when you need more expansion than will fit in the spare room of the install.
 
+First you have to stop the monit daemon (don't ask):
+
+$ /etc/init.d/monit stop
+
 Stop [[xenmgr]] so nobody use storage anymore:
 
 $ /etc/init.d/xenmgr stop
@@ -50,6 +54,7 @@ NOTE: it takes a while for the root resize. Don't start installing packages etc.
 ===Here it is as a script===
 
  # Stop xenmgr so nobody use storage anymore:
+ /etc/init.d/monit stop
  /etc/init.d/xenmgr stop
  umount /storage
  # Resize storage filesystem (shrink it to 100G):
