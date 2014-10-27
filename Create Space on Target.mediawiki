@@ -11,6 +11,11 @@ This works within the 1G that is spare on a default install.
 
 This is for when you need more expansion than will fit in the spare room of the install.
 
+If SELinux is enforcing you need to turn that off:
+
+$ nr
+$ setenforce 0
+
 First you have to stop the monit daemon (don't ask):
 
 $ /etc/init.d/monit stop
