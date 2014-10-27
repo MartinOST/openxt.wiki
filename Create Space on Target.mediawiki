@@ -51,6 +51,8 @@ $ df -h
 
 NOTE: it takes a while for the root resize. Don't start installing packages etc. until it is done.
 
+NOTE: it should be possible to restart xenmgr but this may not always work out for you. It is better to just reboot when you are done.
+
 ===Here it is as a script===
 
  # Stop xenmgr so nobody use storage anymore:
