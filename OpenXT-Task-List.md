@@ -166,7 +166,7 @@ Adopting the vTPM work done in Xen and elsewhere in OpenXT.
 * _TODO and beyond that_
 * _TODO remote attestation, realm support, etc.
 
-** Documentation**
+**Documentation**
 
 OpenXT needs a plan for documentation. Currently there are just a bunch of PDFs pushed out in the open source effort.
 
