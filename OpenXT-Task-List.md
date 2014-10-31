@@ -93,12 +93,16 @@ This seems like a very broad item but here it is specifically addressing the cor
 * The future of the Haskell code and what to do with xenmgr and friends.
 * Domain startup is tricky ... qemu-wrapper/dm-agent/svirt/.../qemu. We should do something about that (documentation at least).
 
+Dependencies: Everything
+
 **Graphics Stack**
 
-This is the Display Handler project introducing a whole new graphics architecture. _TODO leaving this for others to fill in._
+This is the Display Handler project introducing a whole new graphics architecture. 
 
 * RFC posted for review.
-* _TODO etc..._
+* _TODO leaving this for others to fill in._
+
+Dependencies: Input Server Changes, PV USB, Superhid
 
 **Input Server Changes**
 
@@ -107,6 +111,8 @@ The input server definitely needs a major overhaul and may need a complete redoi
 * First need a specification or RFC document as a starting point.
 * Using libinput was brought up as a possibility.
 * Changes to support new graphics stack.
+
+Dependencies: Graphics Stack
 
 **Superhid**
 
@@ -151,3 +157,18 @@ Really kind of a general bucket for audio related tasks and issues.
 * selinux policy for the server
 * selinux policy for the client syncvm
 * an open source web interface for SyncXT
+
+**vTPM Integration**
+
+Adopting the vTPM work done in Xen and elsewhere in OpenXT.
+
+* Basic integration with existing vTPM solutions.
+* _TODO and beyond that_
+* _TODO remote attestation, realm support, etc.
+
+** Documentation**
+
+OpenXT needs a plan for documentation. Currently there are just a bunch of PDFs pushed out in the open source effort.
+
+* What tools etc do we use to edit and maintain documentation.
+* Mechanisms for ensuring documentation is kept up to date and ready for eventual OpenXT release cycles.
