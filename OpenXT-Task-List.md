@@ -164,7 +164,7 @@ Adopting the vTPM work done in Xen and elsewhere in OpenXT.
 
 * Basic integration with existing vTPM solutions.
 * _TODO and beyond that_
-* _TODO remote attestation, realm support, etc.
+* _TODO remote attestation, realm support, etc._
 
 **Documentation**
 
