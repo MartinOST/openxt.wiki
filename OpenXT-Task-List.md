@@ -37,7 +37,7 @@ Currently OpenXT is moving to 1.4. The next step would be to move even further u
 
 * Finish move to 1.4 (in progress).
 * Get rid of unneeded patches, old functionality, etc.
-* TODO other items here?
+* _TODO other items here?_
 
 **Open Embedded Enhancements**
 
@@ -57,6 +57,7 @@ This is a blanket item to cover all the PV USB work. Some of the specifics...
 * Stabilize the new PV USB solution in OpenXT (in progresss)
 * Create a Linux front end driver (in progress)
 * Upstream the drivers into Linux and the XenServer Windows PV drivers.
+* Upstream usbback into Xen.
 * USB 3
 
 Dependencies: XenServer PV Windows Drivers
@@ -94,7 +95,10 @@ This seems like a very broad item but here it is specifically addressing the cor
 
 **Graphics Stack**
 
-_TODO leaving this for others to fill in._
+This is the Display Handler project introducing a whole new graphics architecture. _TODO leaving this for others to fill in._
+
+* RFC posted for review.
+* _TODO etc..._
 
 **Input Server Changes**
 
@@ -103,7 +107,13 @@ The input server definitely needs a major overhaul and may need a complete redoi
 * First need a specification or RFC document as a starting point.
 * Using libinput was brought up as a possibility.
 * Changes to support new graphics stack.
-* Superhid implementation.
+
+**Superhid**
+
+Superhid introduces a whole new way of creating virtual USB devices in guests, allowing guests to use native drivers and software to do all the standard HID business.
+
+* RFC posted for review.
+* _TODO more on this._
 
 Dependencies: PV USB, Graphics Stack
 
