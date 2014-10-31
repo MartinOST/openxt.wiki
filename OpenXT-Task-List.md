@@ -99,7 +99,7 @@ Dependencies: Everything
 
 This is the Display Handler project introducing a whole new graphics architecture. 
 
-* RFC posted for review.
+* RFC post for review.
 * _TODO leaving this for others to fill in._
 
 Dependencies: Input Server Changes, PV USB, Superhid
@@ -118,7 +118,7 @@ Dependencies: Graphics Stack
 
 Superhid introduces a whole new way of creating virtual USB devices in guests, allowing guests to use native drivers and software to do all the standard HID business.
 
-* RFC posted for review.
+* RFC post for review.
 * _TODO more on this._
 
 Dependencies: PV USB, Graphics Stack
