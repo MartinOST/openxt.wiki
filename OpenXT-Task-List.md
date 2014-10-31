@@ -17,8 +17,10 @@ Our current TBOOT if quite old. It needs a serious upgrade to the latest. This w
 
 We would like to track upstream as closely as possible and minimize our patch queue. This would be an ongoing task as new Xen versions are released. Update schedules would have to be carefully planned.
 
+* First move to Xen 4.3.x (is 4.3.3 the latest?)
 * Update to Xen 4.5 (or newer).
 * Clean up the patch queue and upstream patches where possible.
+* Get rid of unneeded patches, old functionality, etc.
 
 **Update Dom0 Kernel**
 
@@ -34,11 +36,12 @@ Again, we would like to track upstream as closely as possible and minimize our p
 Currently OpenXT is moving to 1.4. The next step would be to move even further upstream. This might not be as regular a move as with Xen or Linux.
 
 * Finish move to 1.4 (in progress).
+* Get rid of unneeded patches, old functionality, etc.
 * TODO other items here?
 
 **Open Embedded Enhancements**
 
-_TODO leaving mostly this for others to fill in._
+Moving to a new OE and using layers. _TODO leaving mostly for others to fill in._
 
 * Update OE to "dizzy"
 * Remove/eliminate redundant recipes that conflict/overlap with upstream
