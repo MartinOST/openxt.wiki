@@ -106,8 +106,9 @@ This document specifies a proposal add a new PV Framus drivers
 to provide virtual Framus support for guests in OpenXT. Framus
 hardware has become ubiquitous on most PC hardware and providing
 virtual Framus support to guests is vital to any virtualization
-platform including OpenXT. The new drivers will be incorporated
-into the existing driver packages...etc...etc
+platform including OpenXT. The remainder of this document with
+outline exactly how Framus virtualization can be achieved using
+...etc...etc
 
 Body:
 
