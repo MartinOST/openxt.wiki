@@ -73,7 +73,7 @@ And some more RFC guidelines:
 In general, following the IETF RFC format to a greater or lesser degree is a reasonable choice.
 
 ### Best Practices
-The OpenXT organization would like to make some suggestions as to what the community believes would be best practices in format and content for submitting RFC's. First though, realize that the OpenXT community welcomes all contributions to the organization. So if someone has good reason to make a submission using their own format/content/etc, they should do so. An example is a contributor that has an existing specification with many diagrams embedded in it that fully describes their system and wants to add it to their RFC as say an attachment to a mailing list post.
+The OpenXT organization would like to make some suggestions as to what the community believes would be best practices in format and content for submitting RFC's. First though, realize that the OpenXT community welcomes all contributions to the organization. So if someone has good reason to make a submission using their own format/content/etc, they should do so. An example is a contributor that has an existing specification with many diagrams embedded in it that fully describes their system and wants to add it to their RFC (perhaps as an attachment).
 
 The preferred format for RFC submission is plain text directly inline in a post on the mailing list (Google Group). This allows easy viewing without special tools. It also allows simple inline comments and suggestions to be posted back to the list.
 
@@ -92,7 +92,7 @@ Some other elements an author may or may not want to include:
 A few other things to keep in mind:
 
 * The abstract section should clearly indicate why the submission is being done, what problem they are solving and why it benefits the OpenXT organization.
-* If the body section is very large, the author consider using a TOC or some other means to organize the text. This will also make it easier to referrence in specific items by a number or tag.
+* If the body section is very large, the author consider using a TOC or some other means to organize the text. This will also make it easier to reference in specific items by a number or tag.
 
 ### Example:
 ```
@@ -102,7 +102,12 @@ November 2014
 
 Abstract:
 
-This document specifies a proposal add a new PV Framus drivers to provide virtual Framus support for guests in OpenXT. Framus hardware has become ubiquitous on most PC hardware and providing virtual Framus support to guests is vital to any virtualization platform. The new drivers will be incorporated into the existing driver packages...etc...etc
+This document specifies a proposal add a new PV Framus drivers
+to provide virtual Framus support for guests in OpenXT. Framus
+hardware has become ubiquitous on most PC hardware and providing
+virtual Framus support to guests is vital to any virtualization
+platform including OpenXT. The new drivers will be incorporated
+into the existing driver packages...etc...etc
 
 Body:
 
