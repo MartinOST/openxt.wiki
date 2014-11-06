@@ -151,6 +151,14 @@ Really kind of a general bucket for audio related tasks and issues.
 * We don't even have PV audio support. We should.
 * Audio microphone.
 
+**BVT Automated Tests**
+
+The original BVT automated test framework was also pushed to open source under the openxt-extras organization. Good automated tests may be key to success of the overall project.
+
+* Improvements to the existing framework (in progress)
+* Deployment/integration within a larger build infrastructure.
+* Engineering participation in test writing.
+
 **Sync XT Improvements**
 
 * implement postgresql as an alternative (or replacement if we can do migration?) to the use of the Oracle RDBMS.
