@@ -100,6 +100,7 @@ Dependencies: Everything
 This is the Display Handler project introducing a whole new graphics architecture. 
 
 * RFC post for review.
+* XenGT/GVT-g plan for OpenXT
 * _TODO leaving this for others to fill in._
 
 Dependencies: Input Server Changes, PV USB, Superhid
