@@ -5,8 +5,8 @@ Patch files are stored in the "master" directory. Additionally, the filename for
 ## Validating the Patch
 In the absence of a test program, you can validate the patch application from the source in a build tree. (Replace version with appropriate value)
 
-1. **Clean the state for xen**: `MACHINE=xenclient-dom0 ./bb -c clean xen-<version>`
-2. **Run the patch queue**: `MACHINE=xenclient-dom0 ./bb -v -c apply_patchqueue xen-<version>`
+1. **Clean the state for xen**: `MACHINE=xenclient-dom0 ./bb -c cleanall xen`
+2. **Run the patch queue**: `MACHINE=xenclient-dom0 ./bb -v -c apply_patchqueue xen`
 3. **Validate the patch**: You can either trust that the patch applied from the output above, or validate the source at `tmp-eglibc/work/core2-oe-linux/xen-4.3.3+git<blah>/xen-<version>` in the OE build directory (where `<blah>` corresponds with the commit hash of the pq repo you are building against.  it should be  visible in the above build step logs).
 
 ## Verifying the Patch
