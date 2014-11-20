@@ -172,13 +172,12 @@ The next byte, 0x0F, corresponds to the "misc" field. So it needs to be cut in t
 
 From low bit to high:
 
-1 is the "TIP SWITCH", meaning that the finger represented here is touching the screen
-1 is "DATA VALID", meaning that the device determined that it was a "proper" event, not a user "accident".
-1 is "IN RANGE", meaning that the coordinates are in-range...
-00001 is the finger ID: 1
-The next two bytes are the X coordinate of the finger: 0x1234. Now sometimes there's some endian crap to consider here, the value could actually be 0x3412.
-
-The last two are the Y coordinate.
+* 1 is the "TIP SWITCH", meaning that the finger represented here is touching the screen
+* 1 is "DATA VALID", meaning that the device determined that it was a "proper" event, not a user "accident".
+* 1 is "IN RANGE", meaning that the coordinates are in-range...
+* 00001 is the finger ID: 1
+* The next two bytes are the X coordinate of the finger: 0x1234. Now sometimes there's some endian crap to consider here, the value could actually be 0x3412.
+* The last two are the Y coordinate.
 
 # References
 
