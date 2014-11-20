@@ -1,9 +1,11 @@
-The [HID](http://en.wikipedia.org/wiki/Human_interface_device) [specs](http://www.usb.org/developers/hidpage/) are quite long and difficult to apprehend.  
+The [HID](http://en.wikipedia.org/wiki/Human_interface_device) [specs](http://www.usb.org/developers/hidpage/) are quite long and difficult to apprehend.
+
 The main purpose of this page is to give some HID background to understand [SuperHID](SuperHID).
 
 # The HID descriptor
 
-Every HID device has a HID descriptor, that is read by the driver during its initialization.  
+Every HID device has a HID descriptor, that is read by the driver during its initialization.
+
 The HID descriptor defines the format of the data the device will send. It is mandatory, as there's no pre-defined data format in HID.
 
 Here is a HID descriptor (a stripped version of the one used in SuperHID) and its equivalent structure in C format. See next section for the explanations.
