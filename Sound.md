@@ -13,9 +13,9 @@ Previously, a patch was applied to QEMU to move sound to a separate thread to fi
 
 ### With stubdomains
 
-alsaaudio.c has a patch to make the sound follow a different path when using stubdomain.
+alsaaudio.c has a patch to make the sound follow a different path when using a stubdomain.
 Audio is then sent to a daemon in dom0 (audio_helper), using V4V.
-The audio helper then takes care of the communication with ALSA, which relieves QEMU and prevents any major signs of "choppyness".
+The audio helper then takes care of the communication with ALSA, which relieves QEMU and prevents any major "choppyness".
 
 ## Remaining issues
 
