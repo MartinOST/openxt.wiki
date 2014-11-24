@@ -13,6 +13,8 @@ https://groups.google.com/forum/#!forum/openxt
 
 Feel free to join the group and discuss any / all aspects of the project. The use of these tools is subject to change in the future. If it turns out that (for instance) the Google Group doesn't work the way we want / need it may be that some will expend the resources to set up an "old-school" mailing list. But for now, we're sticking to the free stuff.
 
+We're tracking bugs / issues in JIRA: https://openxt.atlassian.net
+
 We also have an #openxt IRC channel set up on freenode. Feel free to join and ask questions there too.
 
 ## Workflow
