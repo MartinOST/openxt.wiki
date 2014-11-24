@@ -68,3 +68,26 @@ Let's say trousers build failed because of a typo in the code, here's how to fix
     $ ./bb -c force_rebuild trousers
     $ ./bb trousers
     $ dpkg -c tmp-eglibc/work/core2-oe-linux/trousers-0.3.2-1-r2/deploy-ipks/core2/trousers_0.3.2-1-r2_core2.ipk  # check the contents of the final package
+
+## The case of dom0 Linux
+
+Rebuilding Linux and updating a target is a bit more complicated and can break the target if not done properly.  
+Here's what to do after modifying the dom0 Linux code:
+
+    $ ./bb -c force_rebuild linux-xenclient-dom0 && ./bb linux-xenclient-dom0
+    $ ./bb -c cleansstate v4v-module && ./bb v4v-module  # This out-of-tree module needs to be updated as well
+    $ ./bb -c cleansstate xenclient-initramfs-image && ./bb xenclient-initramfs-image  # The initramfs needs the new modules
+    $ scp -r tmp-eglibc/work/xenclient_dom0-oe-linux/linux-xenclient-dom0*/deploy-ipks root@<target>:<folder>  # Send the new kernel
+    $ scp -r tmp-eglibc/work/xenclient_dom0-oe-linux/v4v-module*/deploy-ipks root@<target>:<folder>  # Send the new V4V module
+    $ scp tmp-eglibc/deploy/images/xenclient-initramfs-image-xenclient-dom0.cpio.gz root@<target>:<folder>  # Send the new initramfs
+    $ ssh root@<target>  # Connect to the target to put stuff where they belong
+    # nr  # Become sysadm
+    # rw  # Put the rootfs in rw
+    # lvresize -L+1G /dev/mapper/xenclient-root && resize2fs /dev/mapper/xenclient-root  # Frees some space, the default is usually not enough
+    # mv xenclient-initramfs-image-xenclient-dom0.cpio.gz /boot/initramfs.gz
+    # opkg install <every scp-ed ipk>
+    # # maybe fix some SELinux labels, or make SELinux permissive...
+    # ro
+    # reboot
+
+If, for example, you forgot the V4V module, the toolstack won't boot and the UI won't come up. In that case, simply reboot, choose the command line boot in grub, log in, enable networking (udhcpc -i eth0), and fix it.
