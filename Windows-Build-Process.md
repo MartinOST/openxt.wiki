@@ -67,10 +67,10 @@ The easiest way to test your Windows build is to copy the zip file on to an Open
 
 An enhancement to the Windows build is being added to cause the Windows build scripts to also generate an ISO. The ISO file ends up in ```$Outdir\xc-wintools.iso``` with the rest of the Windows build output. It of course only contains the Windows specific guest tools.
 
-The change requires the <pre>mkisofs</pre> Cygwin package to be installed. If you use the scripts to setup a build machine after the feature is in, you will get this automatically. On older build machines the ISO step will be skipped so as not to break existing kit.
+The change requires the ```mkisofs``` Cygwin package to be installed. If you use the scripts to setup a build machine after the feature is in, you will get this automatically. On older build machines the ISO step will be skipped so as not to break existing kit.
 
-If you want to manually add <pre>mkisofs</pre> to your existing build machine, you need to rerun the Cygwin installer which you can find here:
+If you want to manually add ```mkisofs``` to your existing build machine, you need to rerun the Cygwin installer which you can find here:
 
  https://www.cygwin.com/setup-x86.exe
 
-Run it, take the default options until you get to the package selector. The installer will detect what you already have so you can just check new packages and install them. The <pre>mkisofs</pre> is found in several places including under the "Utilities" list.
+Run it, take the default options until you get to the package selector. The installer will detect what you already have so you can just check new packages and install them. The ```mkisofs``` is found in several places including under the "Utilities" list.
