@@ -90,4 +90,6 @@ Here's what to do after modifying the dom0 Linux code:
     # ro
     # reboot
 
+This will obviously break any TPM measurement.
+
 If, for example, you forgot the V4V module, the toolstack won't boot and the UI won't come up. In that case, simply reboot, choose the command line boot in grub, log in, enable networking (udhcpc -i eth0), and fix it.
