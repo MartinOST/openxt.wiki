@@ -19,5 +19,5 @@ The audio helper then takes care of the communication with ALSA, which relieves 
 
 ## Remaining issues
 
-* As pointed out in [OXT-13](https://openxt.atlassian.net/browse/OXT-13), the HDA code currently used in the OpenXT QEMU (that seems to be a backport) doesn't seem to support simultaneous input and output. (launching a sound recorder breaks sound playback). This could get fixed by simply upgrading QEMU.
+* As pointed out in [OXT-13](https://openxt.atlassian.net/browse/OXT-13), the HDA code currently used in the OpenXT QEMU (that seems to be a backport) doesn't seem to support simultaneous input and output (launching a sound recorder breaks sound playback). This could get fixed by simply upgrading QEMU.
 * Also from OXT-13, there are some issues with input/output handling on some desktops.
