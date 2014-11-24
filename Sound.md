@@ -8,7 +8,7 @@ There's a patch in both cards emulation code to handle the platform policy used 
 
 The sound goes directly from QEMU to ALSA in dom0, using the code in alsaaudio.c.
 
-The sound ends up being very choppy, because of the slowness of alsa.  
+The sound ends up being very choppy, because of the slowness of ALSA.  
 Previously, a patch was applied to QEMU to move sound to a separate thread to fix this issue. This patch is now commented out in the patchqueue, as it's suspected to cause issues (QEMU is not supposed to have threads).   More recently, using HRTIMERS in dom0 for sound (CONFIG_SND_TIMER=y) have been found to be a good workaround for that issue.
 
 ### With stubdomains
