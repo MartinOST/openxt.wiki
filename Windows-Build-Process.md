@@ -65,7 +65,7 @@ The easiest way to test your Windows build is to copy the zip file on to an Open
 
 ## Windows ISO
 
-An enhancement to the Windows build is being added to cause the Windows build scripts to also generate an ISO. The ISO file ends up in <pre>$Outdir\xc-wintools.iso</pre> with the rest of the Windows build output. It of course only contains the Windows specific guest tools.
+An enhancement to the Windows build is being added to cause the Windows build scripts to also generate an ISO. The ISO file ends up in ```$Outdir\xc-wintools.iso``` with the rest of the Windows build output. It of course only contains the Windows specific guest tools.
 
 The change requires the <pre>mkisofs</pre> Cygwin package to be installed. If you use the scripts to setup a build machine after the feature is in, you will get this automatically. On older build machines the ISO step will be skipped so as not to break existing kit.
 
