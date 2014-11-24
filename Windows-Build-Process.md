@@ -73,4 +73,4 @@ If you want to manually add ```mkisofs``` to your existing build machine, you ne
 
  https://www.cygwin.com/setup-x86.exe
 
-Run it, take the default options until you get to the package selector. The installer will detect what you already have so you can just check new packages and install them. The ```mkisofs``` is found in several places including under the "Utilities" list.
+Run it, take the default options until you get to the package selector. The installer will detect what you already have so you can just check new packages and install them. The ```mkisofs``` is found in several places including under the "Utils" list.
