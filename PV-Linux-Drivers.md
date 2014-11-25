@@ -1,5 +1,35 @@
 The Linux PV drivers for OpenXT are a DKMS package that is built/rebuilt on in the Linux guest.
 
+### DKMS Manually for Development
+
+It is possible to do development work directly on the Linux PV driver sources directly on in a guest VM with just the Github repository here:
+
+https://github.com/OpenXT/pv-linux-drivers
+
+Or with your own forked repository (and branch). Simply clone your repository in the guest. Then install these packages:
+
+`$ sudo apt-get install git vim dkms`
+
+The DKMS script is going to expect the DKMS sources to be in a specific place, specifically here for version 1.0:
+
+`/usr/src/xenclient-pv-drivers-dkms-1.0`
+
+The simplest thing is to link this to the sources in your repo:
+
+`ln -fs /home/somebody/pv-linux-drivers.git /usr/src/xenclient-pv-drivers-dkms-1.0
+
+Then switch to the directory where the DKMS install script is:
+
+`cd /home/somebody/pv-linux-drivers.git/dkms`
+
+Then run:
+
+`./postinst`
+
+If you want to remove your package at a later point (e.g. to re-install it), you can use this and then rerun the `postinst` script after your changes are done:
+
+`$ dkms remove -m xenclient-pv-drivers-dkms -v 1.0 -k <kernel-ver>`
+
 ### Driver Installation
 
 This section comes from the OpenXT documentation but it presented here for convenience.
