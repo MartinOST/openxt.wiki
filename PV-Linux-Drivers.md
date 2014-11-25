@@ -30,6 +30,12 @@ If you want to remove your package at a later point (e.g. to re-install it), you
 
 `$ sudo dkms remove -m xenclient-pv-drivers-dkms -v 1.0 -k <kernel-ver>`
 
+Most of your built modules will end up here (if you want to manually replace them as you go):
+
+`/lib/modules/<kernel-ver>/updates/dkms`
+
+The modules `xc-xen xc-blkfront xc-netfront` end up in the initramfs too so you would have to deal with that by manual initramfs frobbing or doing a remove and re-install of the package.
+
 ### Driver Installation
 
 This section comes from the OpenXT documentation but it presented here for convenience.
