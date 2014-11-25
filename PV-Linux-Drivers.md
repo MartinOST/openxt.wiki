@@ -22,7 +22,7 @@ Then switch to the directory where the DKMS install script is:
 
 `$ cd /home/somebody/pv-linux-drivers.git/dkms`
 
-Then run:
+And run:
 
 `$ sudo ./postinst`
 
