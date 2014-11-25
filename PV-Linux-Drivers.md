@@ -10,7 +10,7 @@ Or with your own forked repository (and branch). Simply clone your repository in
 
 `$ sudo apt-get install git vim dkms`
 
-The DKMS script is going to expect the DKMS sources to be in a specific place, specifically here for version 1.0:
+The DKMS script is going to expect the DKMS sources to be in a predefined place, specifically here for version 1.0:
 
 `/usr/src/xenclient-pv-drivers-dkms-1.0`
 
