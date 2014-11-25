@@ -23,12 +23,9 @@ Note that for this procedure:
 
 1. At a command line shell on the VM, change users to become the superuser:
  sudo su
-2. Display the available drives with the command
+2. Display the available drives with the command and Observe the name of the optical drive with the OpenXT Tools; it will be something like /media/Optical-tools-\<version number\>.
 
  df -k
-
-Observe the name of the optical drive with the OpenXT Tools; it will be something like /media/
-Optical-tools-<version number>.
 
 3. Change to the linux directory on the optical drive with the OpenXT Tools package:
 
