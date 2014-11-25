@@ -19,7 +19,7 @@ The preferred format for RFC submission is plain text directly inline in a post 
 
 The RFC should contain the following elements:
 
-* Title: The RFC should include a succinct single line title that indicates what the RFC is; this should also be part of the subject for the posting. Have the title start with [RFC] for searching purposes.
+* Title: The RFC should include a succinct single line title that indicates what the RFC is; this should also be part of the subject for the posting. Have the title start with RFC (or some derivative like [RFC]) for searching purposes.
 * Date: The RFC should include the month and year for the submission.
 * Abstract Section: The RFC should provide a concise and comprehensive overview of the purpose and contents of the entire document.
 * Body Section: The RFC should have a body where the bulk of the information resides.
