@@ -10,7 +10,7 @@ And some more RFC guidelines:
 
 [https://www.rfc-editor.org/policy.html](https://www.rfc-editor.org/policy.html)
 
-In general, following the IETF RFC format to a greater or lesser degree is a reasonable choice.
+Referencing the IETF RFC procedures here is mainly to give some context and background to the idea of submitting RFCs. Below are the specifics for OpenXT RFCs.
 
 ### Best Practices
 The OpenXT organization would like to make some suggestions as to what the community believes would be best practices in format and content for submitting RFC's. First though, realize that the OpenXT community welcomes all contributions to the organization. So if someone has good reason to make a submission using their own format/content/etc, they should do so. An example is a contributor that has an existing specification with many diagrams embedded in it that fully describes their system and wants to add it to their RFC (perhaps as an attachment). The downside to this is that other formats require reviewers to use other tools and it is not as easy (or even possible) to comment inline within the RFC.
