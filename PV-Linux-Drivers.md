@@ -1,14 +1,4 @@
 
-To Install the OpenXT Tools on a Linux VM:
-Note
-Do not install the OpenXT Tools on Linux using dpkg directly, nor by double-clicking on the package
-via the graphical desktop.
-1.
-At a command line shell on the VM, change users to become the superuser:
-sudo su
-2.
-The PV Linux drivers for OpenXT are a DKMS package that provides sources that are built/rebuilt on the Linux guest.
-
 ### Installation
 
 This section comes from the OpenXT documentation but it presented here for convenience.
