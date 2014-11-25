@@ -2,7 +2,7 @@ The Linux PV drivers for OpenXT are a DKMS package that is built/rebuilt on in t
 
 ### DKMS Manually for Development
 
-It is possible to do development work directly on the Linux PV driver sources directly on in a guest VM with just the Github repository here:
+It is possible to do development work on the Linux PV driver sources directly on in a guest VM with just the Github repository here:
 
 https://github.com/OpenXT/pv-linux-drivers
 
