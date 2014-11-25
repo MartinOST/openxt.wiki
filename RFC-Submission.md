@@ -32,6 +32,7 @@ Some other elements an author may or may not want to include:
 A few other things to keep in mind:
 
 * The abstract section should clearly indicate why the submission is being done, what problem the proposal is solving and why it benefits the OpenXT organization.
+* It is preferable to keep a given RFC discussion on a single mail thread making it easier to group then entire discussion.
 * If the body section is very large, the author should consider using a TOC or some other means to organize the text. This will also make it easier to reference specific items by a number or tag.
 
 ### Example:
