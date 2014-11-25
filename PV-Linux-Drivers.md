@@ -1,6 +1,6 @@
 The Linux PV drivers for OpenXT are a DKMS package that is built/rebuilt on in the Linux guest.
 
-### Installation
+### Driver Installation
 
 This section comes from the OpenXT documentation but it presented here for convenience.
 
