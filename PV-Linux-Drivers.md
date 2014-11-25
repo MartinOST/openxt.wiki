@@ -11,23 +11,23 @@ Note that for this procedure:
 * the script must be executed as root
 * the script will download 100 MB of kernel source files in order to build a new Linux graphics driver
 
-# At a command line shell on the VM, change users to become the superuser:
+1 At a command line shell on the VM, change users to become the superuser:
 
 `sudo su`
 
-# Display the available drives with the command and Observe the name of the optical drive with the OpenXT Tools; it will be something like /media/Optical-tools-\<version number\>.
+2 Display the available drives with the command and Observe the name of the optical drive with the OpenXT Tools; it will be something like /media/Optical-tools-\<version number\>.
 
 `df -k`
 
-# Change to the linux directory on the optical drive with the OpenXT Tools package:
+3 Change to the linux directory on the optical drive with the OpenXT Tools package:
 
 `cd /media/OpenXT-tools-<version number>/linux`
 
-# Run the install.sh script:
+4 Run the install.sh script:
 
 `./install.sh`
 
-# Reboot the VM.
+5 Reboot the VM.
 
 **Note**
 The UIVM for OpenXT will show the tools as installed, but a reboot is required to properly complete
