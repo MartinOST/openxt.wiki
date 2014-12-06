@@ -39,5 +39,6 @@ This team collects the repos associated with the mandatory access control (MAC) 
 This team collects the repos associated the OpenXT Windows drivers and in-guest tools. Members of this team are granted 'admin' privileges over the associated repos.
 
 ## Collaborators
+This team is summed up quite eloquently by the associated team description: "edit the wiki, file bugs, go go go!". This is less relevant now that we've closed the Github issue tracking in favor of using the OpenXT JIRA instance. Still it's a team that allows 'read' access to the openxt.git repo which allows members to edit the wiki.
 
 ## !! END DRAFT !!
