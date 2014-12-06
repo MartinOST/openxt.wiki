@@ -18,7 +18,25 @@ Any modifications to the OpenXT Github org that requires the privileges of the '
 This is a default Github team but we hardly use it. It grants members 'admin' permissions to members but currently we only have one repo assigned to it. Thus it's mostly a non-team currently. We should consider removing it or repurposing it to be a team with administrative access to all repos. This would be used for a group of admins to expedite merging fixes for repos where we only have one or fewer maintainers.
 
 ## Subsystem Maintainers
-See [maintainers](https://github.com/OpenXT/openxt/wiki/Maintainers)
+The following is a description of the existing teams we have defined for subsystems. The expectations the community has for for members of these teams are are described in the [maintainers](https://github.com/OpenXT/openxt/wiki/Maintainers) wiki page. Currently we don't have a consistent naming convention for these teams so we should sort that out as well.
+
+### Build
+This team is tasked with maintaining the repos necessary to build OpenXT. Currently this includes only those repos associated with building the OpenXT platform (build scripts and OE build metadata) but does not include the repose associated with building the Windows tools. We should consider expanding this team to cover the Windows tools build or specifically define this team to be relevant to only the platform build.
+
+### bvt-devs
+This team is a relatively new one. Members of this team have access to the bvt repo. Members of this team are granted 'admin' privileges over the associated repos.
+
+### Core
+The 'core' team is intended to cover the lower level plumbing in OpenXT. This includes things like the linux patch queue, the xen patch queue, the ioemu (qemu) and its associated patchqueue. Members of this team are granted 'admin' privileges over the associated repos.
+
+### DocsAndWeb
+This is a relatively new team and was created when we added a website managed by the Github pages mechanism. It is limited in scope currently to the website repo but is intended to include all documentation as well. It could be that all of our docs are just managed as part of the website source but this is something that will be determined when we actually have docs beyond the wiki. Members of this team are granted 'admin' privileges over the associated repos.
+
+### MAC
+This team collects the repos associated with the mandatory access control (MAC) components in OpenXT. It was given this generic name to cover SELinux and XSM, both of which are an instance of MAC policy. Members of this team are granted 'admin' privileges over the associated repos.
+
+### Windows Tools
+This team collects the repos associated the OpenXT Windows drivers and in-guest tools. Members of this team are granted 'admin' privileges over the associated repos.
 
 ## Collaborators
 
