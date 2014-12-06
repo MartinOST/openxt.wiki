@@ -14,6 +14,9 @@ Since OpenXT doesn't use any of the Github paid features the billing component o
 
 Any modifications to the OpenXT Github org that requires the privileges of the 'owner' role must be announced and discussed on the OpenXT Google group.
 
+### Admins
+This is a default Github team but we hardly use it. It grants members 'admin' permissions to members but currently we only have one repo assigned to it. Thus it's mostly a non-team currently. We should consider removing it or repurposing it to be a team with administrative access to all repos. This would be used for a group of admins to expedite merging fixes for repos where we only have one or fewer maintainers.
+
 ### Subsystem Maintainers
 See [maintainers](https://github.com/OpenXT/openxt/wiki/Maintainers)
 
