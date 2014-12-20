@@ -22,7 +22,33 @@ There are a number of ways you can contribute to OpenXT. In the future we hope t
 
 To do this the first thing you need to do is build the existing code. This isn't particularly difficult but there is a learning curve. Start with the instructions here: [How to build OpenXT](https://github.com/OpenXT/openxt/wiki/How-to-build-OpenXT)
 
-At a high level our preferred workflow is simply: fork, change, submit a clean pull request. What follows is a description of one example of this workflow. This is not the only way to do this and if you like to do things a bit differently please do. The high level process is simply fork, change, pull request. If you have a particular git workflow that works for you we don't intend to dictate every step. If you're not sure you're doing it right or have questions, get in touch with the community and ask questions.
+At a high level our preferred development workflow is simply: fork, change, submit a clean pull request. What follows is a description of one example of this workflow. This is not the only way to do this and if you like to do things a bit differently please do. The high level process is simply fork, change, pull request. If you have a particular git workflow that works for you we don't intend to dictate every step. If you're not sure you're doing it right or have questions, get in touch with the community and ask questions.
+
+### JIRA ticket and GitHub development life-cycle
+
+JIRA has the following status:
+
+* _Open_: This ticket is likely awaiting for someone to take ownership and start working on it.  If the ticket is assigned to someone, it is expected that it is in their queue and they should begin progress at some point in the future.  Interested parties may offer to take over the ticket and begin working it.
+
+* _In Progress_: The assignee is actively investigating and/or in development.
+
+* _Review_: The assignee has completed development and has issued pull request(s) in which they are confident that they are ready for merging.  The pull requests are open for review, and may be declined if further changes are required.
+
+* _Done_: The pull request(s) have been merged, the assignee is satisfied that the ticket is complete.
+
+**Life-cycle example:**
+
+* Ticket is created, the status by default is "Open" and unassigned.
+
+* Individual taking on ticket should assign ticket to themselves.
+
+* When beginning work on the ticket, ticket owner should mark it "In Progress".
+
+* Once work is complete, pull request(s) may then be issued that indicate completion of ticket.  The ticket owner should then assign to "Review" status, signaling to other developers that the pull requests are ready for review, and may be merged if acceptable.
+
+* If changes are required, the pull request should be closed and the ticket should be reverted to "In Progress".  This would indicate that are working on the next version.  Feel free to leave additional review feedback.
+
+* Once the ticket is merged, the ticket should be closed.  The assignee is responsible for closing the ticket by clicking "Done" on the ticket, once they validate the changes were merged satisfactorily.
 
 ### Fork
 Once you've got a functional build the first thing you need to do is fork the relevant repo from the OpenXT organization. GitHub already has great docs for the using the fork and merge request features so be sure to read up on those first:
