@@ -50,6 +50,8 @@ JIRA has the following status:
 
 * Once the ticket is merged, the ticket should be closed.  The assignee is responsible for closing the ticket by clicking "Done" on the ticket, once they validate the changes were merged satisfactorily.
 
+If someone determines that the merged fixes did not fully correct the problem, the ticket may then be re-opened by the reporter. The reporter should document their steps used to reproduce the issue in the ticket or provide other justification.
+
 ### Fork
 Once you've got a functional build the first thing you need to do is fork the relevant repo from the OpenXT organization. GitHub already has great docs for the using the fork and merge request features so be sure to read up on those first:
 
