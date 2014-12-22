@@ -26,31 +26,29 @@ At a high level our preferred development workflow is simply: fork, change, subm
 
 ### JIRA ticket and GitHub development life-cycle
 
-JIRA has the following status:
+**_Creating a ticket_**:
+
+* Anyone may create new tickets.  If generating bug reports, please be specific on environment (build, hardware, etc.) and document steps used to reproduce. Once a ticket is created, the status by default is "Open" and unassigned.
+
+**_Ticket status_**:
 
 * _Open_: This ticket is likely awaiting for someone to take ownership and start working on it.  If the ticket is assigned to someone, it is expected that it is in their queue and they should begin progress at some point in the future.  Interested parties may offer to take over the ticket and begin working it.
 
-* _In Progress_: The assignee is actively investigating and/or in development.
+* _In Progress_: The assignee sets this to indicate that they are actively investigating this ticket and/or in development.
 
-* _Review_: The assignee has completed development and has issued pull request(s) in which they are confident that they are ready for merging.  The pull requests are open for review, and may be declined if further changes are required.
+ * Once work is complete, pull request(s) may then be issued that indicate completion of ticket.  The ticket owner should then assign to "Review" status, signaling to other developers that the pull requests are ready for review, and may be merged if acceptable.
 
-* _Done_: The pull request(s) have been merged, the assignee is satisfied that the ticket is complete.
+* _Review_: The assignee has completed development and has issued pull request(s) for review. The pull requests are open for review, and may be declined if further changes are required.
 
-**Life-cycle example:**
+ * If the developer does not think the pull request is ready for merge and is for review/feedback purposes, please clearly indicate that by titling the pull request with with [RFC].
 
-* Ticket is created, the status by default is "Open" and unassigned.
+ * If changes to a pull request are required, the pull request should be updated that work has begun on a new version and the JIRA ticket should be reverted to "In Progress".  This would indicate that are working on the next version.  Once the new version is ready, clearly document the changes made between the versions and set ticket back to "Review".
 
-* Individual taking on ticket should assign ticket to themselves.
+* _Done_: The pull request(s) have been merged, the assignee has validated the changes were merged satisfactorily.
 
-* When beginning work on the ticket, ticket owner should mark it "In Progress".
+**_Re-opening a ticket_**:
 
-* Once work is complete, pull request(s) may then be issued that indicate completion of ticket.  The ticket owner should then assign to "Review" status, signaling to other developers that the pull requests are ready for review, and may be merged if acceptable.
-
-* If changes are required, the pull request should be closed and the ticket should be reverted to "In Progress".  This would indicate that are working on the next version.  Feel free to leave additional review feedback.
-
-* Once the ticket is merged, the ticket should be closed.  The assignee is responsible for closing the ticket by clicking "Done" on the ticket, once they validate the changes were merged satisfactorily.
-
-If someone determines that the merged fixes did not fully correct the problem, the ticket may then be re-opened by the reporter. The reporter should document their steps used to reproduce the issue in the ticket or provide other justification.
+* If a ticket is determined to be incomplete, anyone may re-open the existing ticket.  Please update ticket with justification for doing so.  Please be specific on environment (build, hardware, etc.) and document steps used to reproduce issues. Ensure that the ticket is assigned to the original developer.
 
 ### Fork
 Once you've got a functional build the first thing you need to do is fork the relevant repo from the OpenXT organization. GitHub already has great docs for the using the fork and merge request features so be sure to read up on those first:
