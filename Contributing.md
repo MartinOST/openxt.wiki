@@ -40,7 +40,7 @@ At a high level our preferred development workflow is simply: fork, change, subm
 
 * _Review_: The assignee has completed development and has issued pull request(s) for review. The pull requests are open for review, and may be declined if further changes are required.
 
- * If the developer does not think the pull request is ready for merge and is for review/feedback purposes, please clearly indicate that by titling the pull request with with [RFC].
+ * If the developer does not think the pull request is ready for merge and is for review/feedback purposes, please clearly indicate that by titling the pull request with [RFC].
 
  * If changes to a pull request are required, the pull request should be updated that work has begun on a new version and the JIRA ticket should be reverted to "In Progress".  This would indicate that are working on the next version.  Once the new version is ready, clearly document the changes made between the versions and set ticket back to "Review".
 
