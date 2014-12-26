@@ -14,7 +14,7 @@ and install a lot of toolchain materials (e.g. specific compiler versions).
 
 On Squeeze, install these additional packages:
  
-    ghc guilt iasl quilt bin86 bcc libsdl1.2-dev liburi-perl genisoimage policycoreutils unzip texi2html subversion gawk chrpath
+    ghc guilt iasl quilt bin86 bcc libsdl1.2-dev liburi-perl genisoimage policycoreutils unzip
 
 On Wheezy, follow the additional instructions here: [Debian Wheezy packages](https://github.com/OpenXT/openxt/wiki/Debian-Wheezy-Build-Machine).
 
