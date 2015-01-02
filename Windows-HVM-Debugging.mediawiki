@@ -60,6 +60,13 @@ bcdedit /copy {current} /d win7debug
 Then run msconfig from the same command windows. Select the Boot tab and locate your new win7debug boot entry. Select it and Advanced options. Check the Debug checkbox and in the Global debug settings section set the Debug port to COM1 and the Baud reate to 115200. Note that the Debugging Tools For Windows help has information on setting up both the host and target machines.
 </li>
 
+<li>SELinux should also be disabled - it will interfere with debugging. From a terminal in dom0:<br>
+<pre>
+nr
+setenabled 0
+</pre>
+</li>
+
 <li>Shut the VM down and edit the xenvm config file for the VM. Add a virtual serial port to it that connect to the host machine as follows. The values can be set in a VM's config file using the folloiwing command in dom0 (note the nodelay option turns of naggling which can disrupt debugger operation):<br>
 <pre>
 db-write /vm/<uuid>/config/extra-xenvm/0 "serial=tcp:<ip>:<port>,nodelay"
