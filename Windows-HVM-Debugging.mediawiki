@@ -72,7 +72,7 @@ The examples above have qemu connecting out to a listening sockpipe. You can als
 <pre>
 xec-vm -n <vmname> set extra-xenvm "serial=tcp::<port>,server,nodelay,nowait"
 </pre>
-
+</li>
 
 </li>
 <li>Restart the HVM and select the debug boot entry. Early in the VM boot process the debugging session will connect.
