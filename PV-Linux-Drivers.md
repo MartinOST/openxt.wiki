@@ -28,7 +28,7 @@ And run:
 
 If you want to remove your package at a later point (e.g. to re-install it), you can use this and then rerun the `postinst` script after your changes are done:
 
-`$ sudo dkms remove -m xenclient-pv-drivers-dkms -v 1.0 -k <kernel-ver>`
+`$ sudo dkms remove -m xenclient-pv-drivers-dkms -v 1.0 -k `uname -r``
 
 Most of your built modules will end up here (if you want to manually replace them as you go):
 
