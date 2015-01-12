@@ -55,9 +55,15 @@ Add your user account:
 
 > adduser yourusername
 
-Fixup default shell to bash (hit 'n' when prompted):
+Fixup default shell to bash (arrow over to 'No' and press enter when prompted):
 
 > dpkg-reconfigure dash
+
+Verify above command set /bin/sh link correctly:
+
+> $ ls -l /bin/sh
+
+> lrwxrwxrwx 1 root root 4 Jul 23 11:13 /bin/sh -> bash
 
 Fake uname output for packages using it (cough) xen-tools (cough):
 
