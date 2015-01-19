@@ -39,6 +39,7 @@ The modules `xc-xen xc-blkfront xc-netfront` end up in the initramfs too so you 
 If the VM in question does not have a actual tools package installed and you want XT to think they are (which is needed in some cases), you can update the VM config to say it has tool. Log in to dom0 and use the `nr` command to elevate permissions. Then do something like:
 
 `$ xec-vm -n Debian7x64Dbg  set pv-addons true`
+
 `$ xec-vm -n Debian7x64Dbg  set pv-addons-version "14.0.0.1"`
 
 ### Driver Installation
