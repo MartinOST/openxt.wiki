@@ -36,6 +36,11 @@ Most of your built modules will end up here (if you want to manually replace the
 
 The modules `xc-xen xc-blkfront xc-netfront` end up in the initramfs too so you would have to deal with that by manual initramfs frobbing or doing a remove and re-install of the package.
 
+If the VM in question does not have a actual tools package installed and you want XT to think they are (which is needed in some cases), you can update the VM config to say it has tool. Log in to dom0 and use the `nr` command to elevate permissions. Then do something like:
+
+`$ xec-vm -n Debian7x64Dbg  set pv-addons true`
+`$ xec-vm -n Debian7x64Dbg  set pv-addons-version "14.0.0.1"`
+
 ### Driver Installation
 
 This section comes from the OpenXT documentation but it presented here for convenience.
