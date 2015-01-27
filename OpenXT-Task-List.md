@@ -71,6 +71,13 @@ https://github.com/xenserver
 * Make OpenXT additional drivers work with the XenServer drivers (esp. xenbus).
 * Modification to the SDK Windows bits to use the new XenServer drivers.
 
+**OpenXT PV Linux Drivers**
+
+For historic reasons, XT has its own set of PV Linux drivers for use in HVM guests. These include XT only drivers like xc-v4v, xc-audo and xc-vusb. It also includes duplicate xenbus, xc-blkfront and xc-netfront. Since this later set has fully functioning counterparts in modern PVOPS kernels, they are not needed.
+
+* Get rid of the duplicate drivers.
+* Re-base the remaining drives on PVOPS xenbus.
+
 **UEFI Support**
 
 There may come a time when we see vendors begin to not support CSMs in their UEFI firmware any longer. OpenXT needs to be prepared for that. This mainly means supporting UEFI booting through GRUB2 using multiboot2 structures. For OpenXT this means TBOOT, Xen and Dom0 must have these new multiboot2 capabilities. It also means supporting GPT partitioning.
