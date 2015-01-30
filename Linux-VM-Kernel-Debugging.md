@@ -7,5 +7,5 @@ Here are some things to setup up first and to keep in mind while going through t
 * This is based on using Debian Wheezy. That means apt package manager and .deb package files.
 *
 * Throughout this guide:
-** **target** is the VM that is being kernel debugged
-** **host** is the debugger, the VM where GDB is remotely connecting to the **target**.
+ * **target** is the VM that is being kernel debugged
+ * **host** is the debugger, the VM where GDB is remotely connecting to the **target**.
