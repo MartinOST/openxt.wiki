@@ -4,8 +4,10 @@
 
 Here are some things to setup up first and to keep in mind while going through this:
 
-* This is based on using Debian Wheezy. That means apt package manager and .deb package files.
-*
+* This is based on using Debian Wheezy HVMs. That means apt package manager and .deb package files.
 * Throughout this guide:
  * **target** is the VM that is being kernel debugged
  * **host** is the debugger, the VM where GDB is remotely connecting to the **target**.
+* For simplicity, it is assumed both the host and target are the same OS or distro. The paths and users on both are the same. Also password-less SSH login and sudo setup are assumed.
+
+So to get started, install OpenXT and create 2 Debian Wheezy HVMs. For debugging to work, SELinux and stubdoms need to be turned off. Stubdoms are disabled in the Advanced tabs for the VMs. To disable SELinux, run a terminal, use ```nr``` to log into the admin role then run ```rw``` to make the rootfs read-write. Next edit ```/etc/selinux/config``` and set ```SELINUX=permissive``` and save.
