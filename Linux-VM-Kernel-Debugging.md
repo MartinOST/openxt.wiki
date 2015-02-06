@@ -17,3 +17,21 @@ So to get started, install OpenXT and create 2 Debian Wheezy HVMs. For debugging
 The KGDB debugger components need to be enabled in the target kernel. This requires building a custom kernel. On the target, get the kernel source package - in this case for Wheezy:
 
     $ sudo apt-get install linux-source-3.2
+
+This drops off a tarball ```/usr/srclinux-source-3.2.tar.bz2```. Make a directory called ```~/kernel``` and extract the tarball there. Change to the dir with the kernel sources.
+
+Next the kernel sources need a configuration file. The simplest thing is to start with the one for the current installed Wheezy kernel. Copy ```/boot/config-3.2.0-4-amd64``` as ```.config``` in the current sources dir. Note the current config file might have a different name. These are the setting that should be enabled/disabled in the ```.config````:
+
+    # CONFIG_DEBUG_RODATA is not set
+    CONFIG_DEBUG_INFO=y
+    CONFIG_FRAME_POINTER=y
+    CONFIG_KGDB=y
+    CONFIG_KGDB_SERIAL_CONSOLE=y
+
+Briefly, these are the base set of kernel debug features that need to be modified. CONFIG_DEBUG_RODATA marks the .text section RO and prevent KGDB from emitting break-point instruction in the code. CONFIG_DEBUG_INFO enabled debug information/symbolic data in the kernel image. CONFIG_FRAME_POINTER preserves stack frame pointers make stack back-tracing and changing frames much easier. The last two enable the KGDB debugger extensions using a serial console.
+
+Though you can edit ```.config```, it is usually done using one of the editing interfaces. Using ```make menuconfig```, the setting are here:
+ **Kernel hacking**
+  **Compile the kernel with debug info**
+  **Compile the kernel with frame pointers**
+  
