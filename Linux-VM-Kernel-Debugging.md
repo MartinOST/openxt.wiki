@@ -10,6 +10,10 @@ Here are some things to setup up first and to keep in mind while going through t
  * **host** is the debugger, the VM where GDB is remotely connecting to the **target**.
 * For simplicity, it is assumed both the host and target are the same OS or distro. The paths and users on both are the same. Also password-less SSH login and sudo setup are assumed.
 
-So to get started, install OpenXT and create 2 Debian Wheezy HVMs. For debugging to work, SELinux and stubdoms need to be turned off. Stubdoms are disabled in the Advanced tabs for the VMs. To disable SELinux, run a terminal, use ```nr``` to log into the admin role then run ```rw``` to make the rootfs read-write. Next edit ```/etc/selinux/config``` and set ```SELINUX=permissive``` and save.
+So to get started, install OpenXT and create 2 Debian Wheezy HVMs. For debugging to work, SELinux and stubdoms need to be turned off. Stubdoms are disabled in the Advanced tabs for the VMs. To disable SELinux, run a terminal, use ```nr``` to log into the admin role then run ```rw``` to make the rootfs read-write. Next edit ```/etc/selinux/config``` and set ```SELINUX=permissive``` and save. Reboot.
 
-...WIP...
+## Building a Kernel
+
+The KGDB debugger components need to be enabled in the target kernel. This requires building a custom kernel. On the target, get the kernel source package - in this case for Wheezy:
+
+ $ sudo apt-get install linux-source-3.2
