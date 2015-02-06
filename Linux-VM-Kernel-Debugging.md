@@ -58,4 +58,4 @@ This is straight forward, simply install the .deb packages:
     $ sudo dpkg -i linux-image-3.2.65-kgdb_3.2.65-kgdb-1_amd64.deb
     $ sudo dpkg -i linux-headers-3.2.65-kgdb_3.2.65-kgdb-1_amd64.deb
 
-This will create a several files in ```/boot``` that can be identified by the local version suffix used (the kernel image, copy of the config, initramfs and system map) and install the modules to ```/lib/modules``` as expected. The grub boot loader config will also be updates.  The headers will end up under ```/usr/src```.
+This will create a several files in ```/boot``` that can be identified by the local version suffix used (the kernel image, copy of the config, initramfs and system map) and install the modules to ```/lib/modules``` as expected. The grub boot loader config will also be updated.  The headers will end up under ```/usr/src```.
