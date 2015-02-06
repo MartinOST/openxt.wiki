@@ -23,13 +23,13 @@ This drops off a tarball ```/usr/srclinux-source-3.2.tar.bz2```. Make a director
 
 Next the kernel sources need a configuration file. The simplest thing is to start with the one for the currently installed Wheezy kernel. Copy ```/boot/config-3.2.0-4-amd64``` as ```.config``` in the current sources dir (note the current config file might have a different name). These are the setting that should be enabled/disabled in the ```.config```:
 
+    # CONFIG_DEBUG_RODATA is not set
     CONFIG_DEBUG_INFO=y
     CONFIG_FRAME_POINTER=y
     CONFIG_KGDB=y
     CONFIG_KGDB_SERIAL_CONSOLE=y
-    # CONFIG_DEBUG_RODATA is not set
 
-Briefly, these are the base set of kernel debug features that need to be modified. CONFIG_DEBUG_RODATA marks the .text section RO and prevent KGDB from emitting break-point instruction in the code. CONFIG_DEBUG_INFO enabled debug information/symbolic data in the kernel image. CONFIG_FRAME_POINTER preserves stack frame pointers make stack back-tracing and changing frames much easier. The last two enable the KGDB debugger extensions using a serial console.
+Briefly, these are the base set of kernel debug features that need to be modified. CONFIG_DEBUG_RODATA marks the .text section RO and prevent KGDB from emitting break-point instruction in the code. CONFIG_DEBUG_INFO enables debug information/symbolic data in the kernel image. CONFIG_FRAME_POINTER preserves stack frame pointers makes stack back-tracing and changing frames easier. The last two enable the KGDB debugger extensions using a serial console.
 
 Though you can edit ```.config```, it is usually done using one of the editing interfaces. Using ```make menuconfig```, the setting are here:
 * "Kernel hacking"
