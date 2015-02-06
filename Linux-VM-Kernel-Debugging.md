@@ -19,7 +19,7 @@ The KGDB debugger components need to be enabled in the target kernel. This requi
 
     $ sudo apt-get install linux-source-3.2
 
-This drops off a tarball ```/usr/srclinux-source-3.2.tar.bz2```. Make a directory called ```~/kernel``` and extract the tarball there. Change to the dir with the kernel sources.
+This drops off a tarball ```/usr/srclinux-source-3.2.tar.bz2```. Make a directory called ```~/kernel``` and extract the tarball there. Change to ```~/kernel/linux-source-3.2``` that has the kernel sources.
 
 Next the kernel sources need a configuration file. The simplest thing is to start with the one for the current installed Wheezy kernel. Copy ```/boot/config-3.2.0-4-amd64``` as ```.config``` in the current sources dir. Note the current config file might have a different name. These are the setting that should be enabled/disabled in the ```.config````:
 
@@ -32,10 +32,22 @@ Next the kernel sources need a configuration file. The simplest thing is to star
 Briefly, these are the base set of kernel debug features that need to be modified. CONFIG_DEBUG_RODATA marks the .text section RO and prevent KGDB from emitting break-point instruction in the code. CONFIG_DEBUG_INFO enabled debug information/symbolic data in the kernel image. CONFIG_FRAME_POINTER preserves stack frame pointers make stack back-tracing and changing frames much easier. The last two enable the KGDB debugger extensions using a serial console.
 
 Though you can edit ```.config```, it is usually done using one of the editing interfaces. Using ```make menuconfig```, the setting are here:
- * Kernel hacking
-  * Compile the kernel with debug info
-  * Compile the kernel with frame pointers
-  * KGDB: kernel debugger  --->
+* Kernel hacking
+ * Compile the kernel with debug info
+ * Compile the kernel with frame pointers
+ * KGDB: kernel debugger  --->
   * KGDB: use kgdb over the serial console
-  * Write protect kernel read-only data structures
+ * Write protect kernel read-only data structures
+
+Other debugging features may be enabled/disabled at this point too. Once all this is done, save the configuration and:
+
+    $ make deb-pkg
+
+This will produce 3 packages in the ```~/kernel``` dir:
+
+* linux-image-3.2.65-kgdb_3.2.65-kgdb-1_amd64.deb
+* linux-headers-3.2.65-kgdb_3.2.65-kgdb-1_amd64.deb
+* linux-libc-dev_3.2.65-kgdb-1_amd64.deb
+
+The first two are needed (the kernel and the headers needed to develop with this kernel).
   
