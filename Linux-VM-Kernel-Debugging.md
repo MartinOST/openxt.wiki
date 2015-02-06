@@ -35,6 +35,6 @@ Though you can edit ```.config```, it is usually done using one of the editing i
   * Compile the kernel with debug info
   * Compile the kernel with frame pointers
   * KGDB: kernel debugger  --->
-   * KGDB: use kgdb over the serial console
+  * KGDB: use kgdb over the serial console
   * Write protect kernel read-only data structures
   
