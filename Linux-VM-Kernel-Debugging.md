@@ -13,7 +13,7 @@ Here are some things to setup up first and to keep in mind while going through t
 
 So to get started, install OpenXT and create 2 Debian Wheezy HVMs. For debugging to work, SELinux and stubdoms need to be turned off. Stubdoms are disabled in the Advanced tabs for the VMs. To disable SELinux, run a terminal, use ```nr``` to log into the admin role then run ```rw``` to make the rootfs read-write. Next edit ```/etc/selinux/config``` and set ```SELINUX=permissive``` and save. Reboot.
 
-## Building a Kernel
+## Building the Kernel
 
 The KGDB debugger components need to be enabled in the target kernel. This requires building a custom kernel. On the target, get the kernel source package - in this case for Wheezy:
 
@@ -32,14 +32,14 @@ Next the kernel sources need a configuration file. The simplest thing is to star
 Briefly, these are the base set of kernel debug features that need to be modified. CONFIG_DEBUG_RODATA marks the .text section RO and prevent KGDB from emitting break-point instruction in the code. CONFIG_DEBUG_INFO enabled debug information/symbolic data in the kernel image. CONFIG_FRAME_POINTER preserves stack frame pointers make stack back-tracing and changing frames much easier. The last two enable the KGDB debugger extensions using a serial console.
 
 Though you can edit ```.config```, it is usually done using one of the editing interfaces. Using ```make menuconfig```, the setting are here:
-* Kernel hacking
- * Compile the kernel with debug info
- * Compile the kernel with frame pointers
- * KGDB: kernel debugger  --->
-  * KGDB: use kgdb over the serial console
- * Write protect kernel read-only data structures
+* "Kernel hacking"
+ * "Compile the kernel with debug info"
+ * "Compile the kernel with frame pointers"
+ * "KGDB: kernel debugger  --->"
+  * "KGDB: use kgdb over the serial console"
+ * "Write protect kernel read-only data structures"
 
-Other debugging features may be enabled/disabled at this point too. Once all this is done, save the configuration and:
+Other debugging features may be enabled/disabled at this point too. It is also recommended that a local version suffix is used for the kernel name to help identify the build. Under "General setup" enter a suffix in "Local version" (.e.g. "-mykgdb"). Once all this is done, save the configuration and:
 
     $ make deb-pkg
 
@@ -50,4 +50,12 @@ This will produce 3 packages in the ```~/kernel``` dir:
 * linux-libc-dev_3.2.65-kgdb-1_amd64.deb
 
 The first two are needed (the kernel and the headers needed to develop with this kernel).
-  
+
+## Installing the Kernel
+
+This is straight forward, simply install the .deb packages:
+
+    $ sudo dpkg -i linux-image-3.2.65-kgdb_3.2.65-kgdb-1_amd64.deb
+    $ sudo dpkg -i linux-headers-3.2.65-kgdb_3.2.65-kgdb-1_amd64.deb
+
+This will create a several files in ```/boot``` that can be identified by the local version suffix used (the kernel image, copy of the config, initramfs and system map) and install the modules to ```/lib/modules``` as expected. The grub boot loader config will also be updates.  The headers will end up under ```/usr/src```.
