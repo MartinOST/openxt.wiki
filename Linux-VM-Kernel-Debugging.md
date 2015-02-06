@@ -31,7 +31,8 @@ Next the kernel sources need a configuration file. The simplest thing is to star
 Briefly, these are the base set of kernel debug features that need to be modified. CONFIG_DEBUG_RODATA marks the .text section RO and prevent KGDB from emitting break-point instruction in the code. CONFIG_DEBUG_INFO enabled debug information/symbolic data in the kernel image. CONFIG_FRAME_POINTER preserves stack frame pointers make stack back-tracing and changing frames much easier. The last two enable the KGDB debugger extensions using a serial console.
 
 Though you can edit ```.config```, it is usually done using one of the editing interfaces. Using ```make menuconfig```, the setting are here:
- **Kernel hacking**
-  **Compile the kernel with debug info**
-  **Compile the kernel with frame pointers**
+ * Kernel hacking
+  * Compile the kernel with debug info
+  * Compile the kernel with frame pointers
+  * Write protect kernel read-only data structures
   
