@@ -16,4 +16,4 @@ So to get started, install OpenXT and create 2 Debian Wheezy HVMs. For debugging
 
 The KGDB debugger components need to be enabled in the target kernel. This requires building a custom kernel. On the target, get the kernel source package - in this case for Wheezy:
 
- $ sudo apt-get install linux-source-3.2
+    $ sudo apt-get install linux-source-3.2
