@@ -74,4 +74,10 @@ The host is now ready to do some debugging stuffs. The last step is to connect t
 
 The emulated serial ports in QEMU can be setup to pipe their communications over TCP/IP - this is how the two VMs will be connected. This could be done either way but in this example the emulated serial port for the host VM will be the listening end and the target will connect. The next steps need to be done in a terminal in dom0 as root. Run this to setup the host VM:
 
-    $ 
+    $ xec-vm -n <host-vm-name> set extra-xenvm "serial=tcp::4545,server,nowait"
+
+And this to setup the target:
+
+    $ xec-vm -n <target-vm-name> set extra-xenvm "serial=tcp:0.0.0.0:4545"
+
+The port is arbitrary but 4545 works just fine. No, since the host is the listening side, it needs to be started first, then the target. It could be reversed if need be. Start them both up.
