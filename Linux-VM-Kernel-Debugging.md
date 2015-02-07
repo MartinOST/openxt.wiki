@@ -100,3 +100,11 @@ This will load the kernel image and symbols. At the gdb command prompt, connect 
 Unless something is wrong, gdb should now be connected and in control of the remote kernel. Run a command like ```bt``` to see a stack back-trace of where the kernel is waiting for gdb. Refer to the gdb documentation for further commands. To let the kernel resume in the target, type ```c```. The ```sysrq-trigger``` can then be used to break to the debugger again.
 
 Modifications can be made to the kernel image on the target, the changes can be rsync'ed to the host. Then the systems can be rebooted and kernel debugging can be resumed.
+
+## Modules and a Practical Example
+
+The instructions above are for debugging the kernel image itself. This would be the core guts of the the kernel and any built-in modules. While this is useful, being able to debug external modules is quite useful too. A practical example of building one of the OpenXT PV Linux drivers will be used to show how to debug a module. For the purposes of this example, the xc-v4v.ko module will be the module in question.
+
+All of the information above is still applicable but to debug modules, a bit more is needed. The following wiki contains instructions for building the OpenXT PV Linux drivers - this should be read first as background information:
+
+<a href="https://github.com/OpenXT/openxt/wiki/PV-Linux-Drivers">PV Linux Drivers</a>
