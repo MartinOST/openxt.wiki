@@ -66,7 +66,7 @@ The new kernel will need a couple of kernel command line parameters to tell KGDB
 
 In the host VM, first install the debugger with ```apt-get install gdb```. Next the host needs to have the built kernel sources from the target for gdb to work on. The best way to get this (and to synchronize further changes) is to just rsync it. Create a ```~/kernel``` dir and sync up the sources and build output:
 
-    $ rsync user@target:~/kernel/linux-source-3.2 ~/kernel
+    $ rsync myuser@mytarget:~/kernel/linux-source-3.2 ~/kernel
 
 The host is now ready to do some debugging stuffs. The last step is to connect the emulated serial ports from the two VMs.
 
@@ -80,4 +80,23 @@ And this to setup the target:
 
     $ xec-vm -n <target-vm-name> set extra-xenvm "serial=tcp:0.0.0.0:4545"
 
-The port is arbitrary but 4545 works just fine. No, since the host is the listening side, it needs to be started first, then the target. It could be reversed if need be. Start them both up.
+The port is arbitrary but 4545 works just fine. Now, since the host is the listening side, it needs to be started first, then the target. It could be reversed if need be. Start them both up.
+
+## Remote Kernel Debugging
+
+Everything is in place to do some actual debugging. To ready the target, the kernel execution must be halted and ready to receive a connection from the debugger this is done two ways. One is to add the ```kgdbwait``` parameter to the kernel command line in addition to the parameter that were added earlier. More on that parameter can be found in the KGDB documentation. The second which will be used here is to use the magix of sysrq. In the target VM, open a terminal as root and:
+
+    $ echo g > /proc/sysrq-trigger
+
+The VM will freeze and the kernel is now waiting for a debugger connection. Over in the host VM, open a terminal as root and cd to the location of the kernel sources (e.g. ```/home/myuser/kernel/linux-source-3.2```). Start the debugger:
+
+    $ gdb ./vmlinux
+
+This will load the kernel image and symbols. At the gdb command prompt, connect to the remote target VM:
+
+    (gdb) set remotebaud 115200
+    (gdb) target remote /dev/ttyS0
+
+Unless something is wrong, gdb should now be connected and in control of the remote kernel. Run a command like ```bt``` to see a stack back-trace of where the kernel is waiting for gdb. Refer to the gdb documentation for further commands. To let the kernel resume in the target, type ```c```. The ```sysrq-trigger``` can then be used to break to the debugger again.
+
+Modifications can be made to the kernel image on the target, the changes can be rsync'ed to the host. Then the systems can be rebooted and kernel debugging can be resumed.
