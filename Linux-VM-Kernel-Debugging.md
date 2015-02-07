@@ -49,8 +49,6 @@ This will produce 3 packages in the ```~/kernel``` dir:
 * linux-headers-3.2.65-kgdb_3.2.65-kgdb-1_amd64.deb
 * linux-libc-dev_3.2.65-kgdb-1_amd64.deb
 
-The first two are needed (the kernel and the headers needed to develop with this kernel).
-
 ## Installing the Kernel
 
 This is straight forward, simply install the .deb packages:
