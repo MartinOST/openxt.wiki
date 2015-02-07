@@ -69,3 +69,9 @@ In the host VM, first install the debugger with ```apt-get install gdb```. Next 
     $ rsync user@target:~/kernel/linux-source-3.2 ~/kernel
 
 The host is now ready to do some debugging stuffs. The last step is to connect the emulated serial ports from the two VMs.
+
+## Connecting Serial Ports
+
+The emulated serial ports in QEMU can be setup to pipe their communications over TCP/IP - this is how the two VMs will be connected. This could be done either way but in this example the emulated serial port for the host VM will be the listening end and the target will connect. The next steps need to be done in a terminal in dom0 as root. Run this to setup the host VM:
+
+    $ 
