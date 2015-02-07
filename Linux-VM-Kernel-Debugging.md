@@ -61,3 +61,11 @@ This will create a several files in ```/boot``` that can be identified by the lo
 The new kernel will need a couple of kernel command line parameters to tell KGDB how to connect over serial. Edit ```/etc/default/grub``` and set ```GRUB_CMDLINE_LINUX="kgdboc=ttyS0,115200 kgdbcon"```. Note if there were already values set, the KGDB ones can be appended. Then update grub and reboot:
 
     $ sudo update-grub; reboot
+
+## Setup the Debugger
+
+In the host VM, first install the debugger with ```apt-get install gdb```. Next the host needs to have the built kernel sources from the target for gdb to work on. The best way to get this (and to synchronize further changes) is to just rsync it. Create a ```~/kernel``` dir and sync up the sources and build output:
+
+    $ rsync user@target:~/kernel/linux-source-3.2 ~/kernel
+
+The host is now ready to do some debugging stuffs. The last step is to connect the emulated serial ports from the two VMs.
