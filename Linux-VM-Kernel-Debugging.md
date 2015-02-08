@@ -151,3 +151,12 @@ Note the section names tend to start with a '.' so they get treated as hidden. T
 -r--r--r-- 1 root root 4096 Feb  8 15:59 .text
 -r--r--r-- 1 root root 4096 Feb  8 15:59 .text.unlikely
 </pre>
+
+This is the list of all the sections from the ELF binary module that were loaded. The debugger needs to know where ```.text``` is. Optionally other sections can be specified too. For the example, ```.data``` and ```.bss``` are also going to be specified. The sysfs files for the sections report their base address in kernel space:
+
+    $ cat /sys/module/xc_v4v/sections/.text
+    0xffffffffa0395000
+    $ cat /sys/module/xc_v4v/sections/.data
+    0xffffffffa039a000
+    $ cat /sys/module/xc_v4v/sections/.bss
+    0xffffffffa039a3e0
