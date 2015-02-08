@@ -123,7 +123,7 @@ Finally load the module:
 
     $ sudo modprobe xc_v4v
 
-If all goes well the changes did not bring down the target VM, ```sudo lsmod``` should show xc_v4v loaded.
+If all goes well and the changes did not bring down the target VM, ```sudo lsmod``` should show xc_v4v loaded.
 
 ## Debugging Modules
 
