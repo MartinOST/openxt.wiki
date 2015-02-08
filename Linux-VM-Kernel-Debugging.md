@@ -124,3 +124,30 @@ Finally load the module:
     $ sudo modprobe xc_v4v
 
 If all goes well the changes did not bring down the target VM, ```sudo lsmod``` should show xc_v4v loaded.
+
+## Debugging Modules
+
+The trick with debugging modules is telling gdb where exactly the module got loaded in kernel space. More specifically it is telling gdb where specific sections of the module are loaded. The first step is determining that. In a terminal on the target with the xc-v4v.ko module loaded do:
+
+    $ ls -al /sys/module/xc_v4v/sections
+
+Note the section names tend to start with a '.' so they get treated as hidden. The output should look like this:
+
+<pre>
+-r--r--r-- 1 root root 4096 Feb  8 15:59 .bss
+-r--r--r-- 1 root root 4096 Feb  8 15:58 __bug_table
+-r--r--r-- 1 root root 4096 Feb  8 15:59 .data
+-r--r--r-- 1 root root 4096 Feb  8 15:59 .devexit.text
+-r--r--r-- 1 root root 4096 Feb  8 15:59 .devinit.text
+-r--r--r-- 1 root root 4096 Feb  8 15:59 .exit.text
+-r--r--r-- 1 root root 4096 Feb  8 15:59 .gnu.linkonce.this_module
+-r--r--r-- 1 root root 4096 Feb  8 15:59 .init.text
+-r--r--r-- 1 root root 4096 Feb  8 15:59 .note.gnu.build-id
+-r--r--r-- 1 root root 4096 Feb  8 15:59 .rodata
+-r--r--r-- 1 root root 4096 Feb  8 15:59 .rodata.str1.1
+-r--r--r-- 1 root root 4096 Feb  8 15:59 .smp_locks
+-r--r--r-- 1 root root 4096 Feb  8 15:59 .strtab
+-r--r--r-- 1 root root 4096 Feb  8 15:59 .symtab
+-r--r--r-- 1 root root 4096 Feb  8 15:59 .text
+-r--r--r-- 1 root root 4096 Feb  8 15:59 .text.unlikely
+</pre>
