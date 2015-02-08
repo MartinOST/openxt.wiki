@@ -64,7 +64,7 @@ The new kernel will need a couple of kernel command line parameters to tell KGDB
 
 ## Setup the Debugger
 
-In the host VM, first install the debugger with ```apt-get install gdb```. Next the host needs to have the built kernel sources from the target for gdb to work on. The best way to get this (and to synchronize further changes) is to just rsync it. Create a ```~/kernel``` dir and sync up the sources and build output:
+In the host VM, first install the debugger with ```apt-get install gdb```. Next the host needs to have the built kernel sources from the target for GDB to work on. The best way to get this (and to synchronize further changes) is to just rsync it. Create a ```~/kernel``` dir and sync up the sources and build output:
 
     $ rsync myuser@mytarget:~/kernel/linux-source-3.2 ~/kernel
 
@@ -92,12 +92,12 @@ The VM will freeze and the kernel is now waiting for a debugger connection. Over
 
     $ gdb ./vmlinux
 
-This will load the kernel image and symbols. At the gdb command prompt, connect to the remote target VM:
+This will load the kernel image and symbols. At the GDB command prompt, connect to the remote target VM:
 
     (gdb) set remotebaud 115200
     (gdb) target remote /dev/ttyS0
 
-Unless something is wrong, gdb should now be connected and in control of the remote kernel. Run a command like ```bt``` to see a stack back-trace of where the kernel is waiting for gdb. Refer to the gdb documentation for further commands. To let the kernel resume in the target, type ```c```. The ```sysrq-trigger``` can then be used to break to the debugger again.
+Unless something is wrong, GDB should now be connected and in control of the remote kernel. Run a command like ```bt``` to see a stack back-trace of where the kernel is waiting for GDB. Refer to the GDB documentation for further commands. To let the kernel resume in the target, type ```c```. The ```sysrq-trigger``` can then be used to break to the debugger again.
 
 Modifications can be made to the kernel image on the target, the changes can be rsync'ed to the host. Then the systems can be rebooted and kernel debugging can be resumed.
 
@@ -115,7 +115,7 @@ Assume for the example as with above, the same user has the drivers checked out 
 
     $ sudo cp ~/pv-linux-drivers.git/xc-v4v/xc-v4v.ko /lib/modules/3.2.65-kgdb/updates/dkms
 
-Note that kgdb in the path is simply the example local version from above. Now the new driver is in place, the code for the drivers including the local changes on the host need to be sync'ed with the host VM so it has access to the binaries, symbols and source. Do this with rsync again:
+Note that "kgdb" in the path is simply the example local version from above. Now the new driver is in place, the code for the drivers including the local changes on the host need to be sync'ed with the host VM so it has access to the binaries, symbols and source. Do this with rsync again:
 
     $ rsync myuser@mytarget:~/pv-linux-drivers.git ~/
 
@@ -127,7 +127,7 @@ If all goes well the changes did not bring down the target VM, ```sudo lsmod``` 
 
 ## Debugging Modules
 
-The trick with debugging modules is telling gdb where exactly the module got loaded in kernel space. More specifically it is telling gdb where specific sections of the module are loaded. The first step is determining that. In a terminal on the target with the xc-v4v.ko module loaded do:
+The trick with debugging modules is telling GDB where exactly the module got loaded in kernel space. More specifically it is telling GDB where specific sections of the module are loaded. The first step is determining that. In a terminal on the target with the xc-v4v.ko module loaded do:
 
     $ ls -al /sys/module/xc_v4v/sections
 
@@ -161,10 +161,10 @@ This is the list of all the sections from the ELF binary module that were loaded
     $ cat /sys/module/xc_v4v/sections/.bss
     0xffffffffa039a3e0
 
-Those addresses are needed on the host for gdb. Follow the steps above to get gdb connected to the target. Now within gdb, the symbols for xc-v4v.ko can be added to the base set of symbols the debugger knows about for the ```vmlinux``` image. To add the symbols:
+Those addresses are needed on the host for GDB. Follow the steps above to get GDB connected to the target. Now within GDB, the symbols for xc-v4v.ko can be added to the base set of symbols the debugger knows about for the ```vmlinux``` image. To add the symbols:
 
     (gdb) add-symbol-file /home/myuser/pv-linux-drivers.git/xc-vusb/xc-vusb.ko 0xffffffffa0395000 -s .data 0xffffffffa039a000 -s .bss 0xffffffffa039a3e0
 
-A friendly message should say the symbols were loaded. The debugger now knows what is where in xc-v4v.ko. Again the gdb docs should be consulted on actually using the debugger.
+A friendly message should say the symbols were loaded. The debugger now knows what is where in xc-v4v.ko. Again the GDB docs should be consulted on actually using the debugger.
 
 One final note. To ensure the symbolic information is present in the kernel image and the modules, make sure that these are built using the ```-g``` gcc flag. In addition, turning optimization down or off often makes debugging easier. Turning them off can be done by setting the gcc flag ```-O0```. Another handy flag makes the stack easier to work with is ```-fno-omit-frame-pointer``` making function calls save the stack frames and pointers. Good luck debugging...
