@@ -99,7 +99,7 @@ This will load the kernel image and symbols. At the GDB command prompt, connect 
 
 Unless something is wrong, GDB should now be connected and in control of the remote kernel. Run a command like ```bt``` to see a stack back-trace of where the kernel is waiting for GDB. Refer to the GDB documentation for further commands. To let the kernel resume in the target, type ```c```. The ```sysrq-trigger``` can then be used to break to the debugger again.
 
-Modifications can be made to the kernel image on the target, the changes can be rsync'ed to the host. Then the systems can be rebooted and kernel debugging can be resumed.
+Modifications can be made to the kernel image on the target, the changes can be rsync'ed to the host. Then the target can be rebooted and kernel debugging can be resumed.
 
 ## Modules and a Practical Example
 
