@@ -160,3 +160,9 @@ This is the list of all the sections from the ELF binary module that were loaded
     0xffffffffa039a000
     $ cat /sys/module/xc_v4v/sections/.bss
     0xffffffffa039a3e0
+
+Those addresses are needed on the host for gdb. Follow the steps above to get gdb connected to the target. Now within gdb, the symbols for xc-v4v.ko can be added to the base set of symbols the debugger knows about for the ```vmlinux``` image. To add the symbols:
+
+    (gdb) add-symbol-file /home/myuser/pv-linux-drivers.git/xc-vusb/xc-vusb.ko 0xffffffffa0395000 -s .data 0xffffffffa039a000 -s .bss 0xffffffffa039a3e0
+
+A friendly message should say the symbols were loaded. The debugger now knows what is where in xc-v4v.ko. Again the gdb docs should be consulted on actually using the debugger. Good luck.
