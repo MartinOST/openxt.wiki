@@ -109,8 +109,18 @@ All of the information above is still applicable but to debug modules, a bit mor
 
 <a href="https://github.com/OpenXT/openxt/wiki/PV-Linux-Drivers">PV Linux Drivers</a>
 
-After following those directions and rebooting, the OpenXT PV Linux drivers will be ready including several that will be loaded at boot time. Running ```sudo lsmod``` shows the xenbus driver xc-xen, the block and the net front drivers loaded. Others like xc-v4v.ko need to be manually loaded.
+On the target, after following those directions and rebooting, the OpenXT PV Linux drivers will be ready including several that will be loaded at boot time. Running ```sudo lsmod``` shows the xenbus driver xc-xen, the block and the net front drivers loaded. Others like xc-v4v.ko need to be manually loaded.
 
 Assume for the example as with above, the same user has the drivers checked out in ```~/pv-linux-drivers.git```. Some fixes have been made to xc-v4v.ko and it was rebuilt in place using make. The built kernel module can be copied to the dkms modules location:
 
-`$ sudo cp ~/pv-linux-drivers.git/xc-v4v/xc-v4v.ko /lib/modules/3.2.65-kgdb/updates/dkms`
+    $ sudo cp ~/pv-linux-drivers.git/xc-v4v/xc-v4v.ko /lib/modules/3.2.65-kgdb/updates/dkms
+
+Note that kgdb in the path is simply the example local version from above. Now the new driver is in place, the code for the drivers including the local changes on the host need to be sync'ed with the host VM so it has access to the binaries, symbols and source. Do this with rsync again:
+
+    $ rsync myuser@mytarget:~/pv-linux-drivers.git ~/
+
+Finally load the module:
+
+    $ sudo modprobe xc_v4v
+
+If all goes well the changes did not bring down the target VM, ```sudo lsmod``` should show xc_v4v loaded.
