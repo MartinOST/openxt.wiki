@@ -115,7 +115,7 @@ Assume for the example as with above, the same user has the drivers checked out 
 
     $ sudo cp ~/pv-linux-drivers.git/xc-v4v/xc-v4v.ko /lib/modules/3.2.65-kgdb/updates/dkms
 
-Note that "kgdb" in the path is simply the example local version from above. Now the new driver is in place, the code for the drivers including the local changes on the host need to be sync'ed with the host VM so it has access to the binaries, symbols and source. Do this with rsync again:
+Note that "kgdb" in the path is simply the example local version from above. Now the new driver is in place, the code for the drivers including the local changes on the target need to be sync'ed with the host VM so it has access to the binaries, symbols and source. Do this with rsync again:
 
     $ rsync myuser@mytarget:~/pv-linux-drivers.git ~/
 
