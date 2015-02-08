@@ -39,7 +39,7 @@ Though you can edit ```.config```, it is usually done using one of the editing i
   * "KGDB: use kgdb over the serial console"
  * "Write protect kernel read-only data structures"
 
-Other debugging features may be enabled/disabled at this point too. It is also recommended that a local version suffix is used for the kernel name to help identify the build. Under "General setup" enter a suffix in "Local version" (.e.g. "-mykgdb"). Once all this is done, save the configuration and:
+Other debugging features may be enabled/disabled at this point too. It is also recommended that a local version suffix is used for the kernel name to help identify the build. Under "General setup" enter a suffix in "Local version" (.e.g. "-kgdb"). Once all this is done, save the configuration and:
 
     $ make deb-pkg
 
@@ -103,8 +103,14 @@ Modifications can be made to the kernel image on the target, the changes can be 
 
 ## Modules and a Practical Example
 
-The instructions above are for debugging the kernel image itself. This would be the core guts of the the kernel and any built-in modules. While this is useful, being able to debug external modules is quite useful too. A practical example of building one of the OpenXT PV Linux drivers will be used to show how to debug a module. For the purposes of this example, the xc-v4v.ko module will be the module in question.
+The instructions above are for debugging the kernel image itself. This would be the core guts of the the kernel and any built-in modules. While this is good, being able to debug external modules is quite useful too. A practical example of building one of the OpenXT PV Linux (in this case xc-v4v.ko) drivers will be used to show how to debug a module.
 
 All of the information above is still applicable but to debug modules, a bit more is needed. The following wiki contains instructions for building the OpenXT PV Linux drivers - this should be read first as background information:
 
 <a href="https://github.com/OpenXT/openxt/wiki/PV-Linux-Drivers">PV Linux Drivers</a>
+
+After following those directions and rebooting, the OpenXT PV Linux drivers will be ready including several that will be loaded at boot time. Running ```sudo lsmod``` shows the xenbus driver xc-xen, the block and the net front drivers loaded. Others like xc-v4v.ko need to be manually loaded.
+
+Assume for the example as with above, the same user has the drivers checked out in ```~/pv-linux-drivers.git```. Some fixes have been made to xc-v4v.ko and it was rebuilt in place using make. The built kernel module can be copied to the dkms modules location:
+
+`$ sudo cp ~/pv-linux-drivers.git/xc-v4v/xc-v4v.ko /lib/modules/3.2.65-kgdb/updates/dkms`
