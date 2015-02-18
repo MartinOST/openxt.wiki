@@ -47,8 +47,9 @@ Moving to a new OE and using layers. _TODO leaving mostly for others to fill in.
 * Remove/eliminate redundant recipes that conflict/overlap with upstream
 * Upstream recipes that aren't openxt-specific package but might find a good home in another upstream layer.
 * Uprev bitbake & upstream/eliminate bitbake patches/classes where possible.
-* simplify do_build.sh, finding what solutions the OE community use to the work done in it and adopting or innovating in OE where possible.
-* look at moving back to the standard OE approach of referencing the openxt repositories by commit ID and secure content hash rather by branch. As well as making OpenXT less unusual this would make versioning simpler since you'd need to consider versions in many fewer repositories which makes consistent updates to OpenXT easier (get your work merged into central repositories and then later get the updates made to openxt's OE recipes to move standard builds over to it). We'd still need good workflows for developers to test their changes to OpenXT specific components. 
+* Simplify do_build.sh, finding what solutions the OE community use to the work done in it and adopting or innovating in OE where possible.
+* Look at moving back to the standard OE approach of referencing the openxt repositories by commit ID and secure content hash rather by branch. As well as making OpenXT less unusual this would make versioning simpler since you'd need to consider versions in many fewer repositories which makes consistent updates to OpenXT easier (get your work merged into central repositories and then later get the updates made to openxt's OE recipes to move standard builds over to it). We'd still need good workflows for developers to test their changes to OpenXT specific components.
+* Create a layer repo for each of the major patch queues (undo the big move of all the pq repos into xenclient-oe).
 
 **PV USB**
 
@@ -188,3 +189,4 @@ OpenXT needs a plan for documentation. Currently there are just a bunch of PDFs 
 
 * What tools etc do we use to edit and maintain documentation.
 * Mechanisms for ensuring documentation is kept up to date and ready for eventual OpenXT release cycles.
+* Proper READMEs in the repos to explain what is in them.
