@@ -60,6 +60,7 @@ This is a blanket item to cover all the PV USB work. Some of the specifics...
 * Upstream the drivers into Linux and the XenServer Windows PV drivers.
 * Upstream usbback into Xen.
 * USB 3
+* Rewrite the vusb dom0 deamon(s)
 
 Dependencies: XenServer PV Windows Drivers
 
