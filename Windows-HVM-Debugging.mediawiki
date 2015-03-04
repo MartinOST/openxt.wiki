@@ -85,6 +85,32 @@ xec-vm -n <vmname> set extra-xenvm "serial=tcp::<port>,server,nodelay,nowait"
 </li>
 </ul>
 
+==Debugging with Stubdoms Enabled==
+
+It is also possible to do the above Windows HVM debugging with stubdoms enabled but the stubdom initramfs must be modified to enable networking in qemu (note all of the stubdom is in an initramfs). Once this is done stubdom and SELinux can be left enabled during debugging which is closer to the real OpenXT environment. Note you will need to be able to assign a static IP address to the stubdom to make this work. There is no DHCP client in the stubdoms.<br>
+
+First locate the stubdom initramfs to a working location somewhere. It can be found here: <pre>/usr/lib/xen/boot/stubdomain-initramfs</pre>. Make a copy and rename it with a <pre>.gz</pre> extension Next it needs to be extracted:<br>
+
+<pre>
+~/unpacked$ gunzip stubdomain-initramfs.gz
+~/unpacked$ sudo cpio -i -d -H newc < stubdomain-initramfs 
+</pre>
+
+Next edit <pre>~/unpacked/etc/xen/scripts/qemu-ifup</pre> and change this line, obviously using a static address that makes sense:<br>
+
+<pre>
+ -    ifconfig $bridgename up
+ +    ifconfig $bridgename 10.10.10.10/24 up
+</pre>
+
+Finally re-package the initramfs and replace it on the target:<br>
+
+<pre>
+~/unpacked$ sudo find . | cpio -H newc -o > ../my-modified-initramfs
+~/unpacked$ cd ..
+~$ gzip my-modified-initramfs
+</pre>
+
 ==Firewire Debugging==
 
 It is possible to do firewire debugging in a Windows guest if you allow the PCI device for firewire to be visible in the VM using pass-through. Unfortunately firewire debugging seems to be rather unreliable in most of the platforms on the HCL. Some of the HP laptops are known to work. The following configures a VM to pass-through a firewire device class: <br>
