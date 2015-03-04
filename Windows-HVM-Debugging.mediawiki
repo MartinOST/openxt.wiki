@@ -89,7 +89,7 @@ xec-vm -n <vmname> set extra-xenvm "serial=tcp::<port>,server,nodelay,nowait"
 
 It is also possible to do the above Windows HVM debugging with stubdoms enabled but the stubdom initramfs must be modified to enable networking in qemu (note all of the stubdom is in an initramfs). Once this is done stubdom and SELinux can be left enabled during debugging which is closer to the real OpenXT environment. Note you will need to be able to assign a static IP address to the stubdom to make this work. There is no DHCP client in the stubdoms.<br>
 
-First get the stubdom initramfs, it can be found here: <pre>/usr/lib/xen/boot/stubdomain-initramfs</pre>. Make a copy and rename it with a <pre>.gz</pre> extension. Next it needs to be extracted:<br>
+First get the stubdom initramfs, it can be found here: <code>/usr/lib/xen/boot/stubdomain-initramfs</code>. Make a copy and rename it with a <code>.gz</code> extension. Next it needs to be extracted:<br>
 
 <pre>
 ~/unpacked$ gunzip stubdomain-initramfs.gz
