@@ -96,7 +96,7 @@ First get the stubdom initramfs, it can be found here: <code>/usr/lib/xen/boot/s
 ~/unpacked$ sudo cpio -i -d -H newc < stubdomain-initramfs 
 </pre>
 
-Next edit <pre>~/unpacked/etc/xen/scripts/qemu-ifup</pre> and change this line, obviously using a static address that makes sense:<br>
+Next edit <code>~/unpacked/etc/xen/scripts/qemu-ifup</code> and change this line, obviously using a static address that makes sense:<br>
 
 <pre>
  -    ifconfig $bridgename up
