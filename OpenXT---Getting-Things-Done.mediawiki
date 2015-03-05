@@ -30,14 +30,6 @@ This page is a bunch of salvaged notes from a former XenClient engineer. There a
 *dialogs 950
 *content area 0
 
-==UML Models==
-
-[[XUI Dojo Control Inheritance (Brian)]]
-
-[[XUI Dojo UI Inheritance (Brian)]]
-
-[[XUI Dojo UI Inheritance (Broadside)]]
-
 ==Synchronizer XT==
 
 You can test this by logging on to root@autotest-1
