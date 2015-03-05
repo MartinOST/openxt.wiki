@@ -66,7 +66,7 @@ The new kernel will need a couple of kernel command line parameters to tell KGDB
 
 In the host VM, first install the debugger with ```apt-get install gdb```. Next the host needs to have the built kernel sources from the target for GDB to work on. The best way to get this (and to synchronize further changes) is to just rsync it. Create a ```~/kernel``` dir and sync up the sources and build output:
 
-    $ rsync myuser@mytarget:~/kernel/linux-source-3.2 ~/kernel
+    $ rsync -avzh myuser@mytarget:~/kernel/linux-source-3.2 ~/kernel
 
 The host is now ready to do some debugging stuffs. The last step is to connect the emulated serial ports from the two VMs.
 
@@ -117,7 +117,7 @@ Assume for the example as with above, the same user has the drivers checked out 
 
 Note that "kgdb" in the path is simply the example local version from above. Now the new driver is in place, the code for the drivers including the local changes on the target need to be sync'ed with the host VM so it has access to the binaries, symbols and source. Do this with rsync again:
 
-    $ rsync myuser@mytarget:~/pv-linux-drivers.git ~/
+    $ rsync -avzh myuser@mytarget:~/pv-linux-drivers.git ~/
 
 Finally load the module:
 
