@@ -177,7 +177,7 @@ lspci -vvv to find the PCI bus address of the device and then lspci -vvvn to see
  touch /config/deferred_eula
  touch /config/deferred_language
 
-===[[xenmgr|XenMgr]] Ops===
+===xenmgr Ops===
 
  tail -f /var/log/xenmgr.log
 ====Using xec====
