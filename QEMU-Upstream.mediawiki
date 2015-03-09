@@ -6,6 +6,32 @@ Here are the patches for QEMU 1.4. The aim is to port the patches from IOEMU (th
 
 Even if there are already good progress, there is still one very missing patch : surfman.
 
+= Building =
+For those of you who just want to get a build rolling, or maybe kick one off while you peruse this fine document, do the following:
+
+First clone the build scripts from openxt.git and add a line to the setup_build script to clone the meta-qemu-1.4 layer from Brendan's Github page. This line should be placed around other invocations of the 'getgit' function. In this example we add it after [https://github.com/OpenXT/openxt/blob/master/setup_build#L115 line 115 where the meta-selinux layer is cloned]:
+
+<pre>
+...
+getgit $REPOS/meta-selinux $META_SELINUX_REPO $META_SELINUX_TAG
+getgit $REPOS/meta-qemu-1.4 git://github.com/brendank310/meta-qemu-1.4-oxt.git master
+ 
+ if [ ! -z "$EXTRA_DIR" ]; then
+...
+</pre>
+
+Second, enable this layer by adding it to the BBLAYERS variable in the [https://github.com/OpenXT/openxt/blob/master/build/conf/bblayers.conf#L14 bblayers.conf file around line 114]:
+
+<pre>
+...
+${TOPDIR}/repos/meta-selinux \
+${TOPDIR}/repos/meta-qemu-1.4 \
+"
+...
+</pre>
+
+See the original instructions that went to the mailing list [https://groups.google.com/d/msg/openxt/YFygyz6lz0c/npaGlVR544kJ here].
+
 = What's new in QEMU1.4 =
 
 * Inter-hda emulation
@@ -18,10 +44,6 @@ Even if there are already good progress, there is still one very missing patch :
 = Dependances =
 
 '''This section might be obsolete'''
-
-== Build Script ==
-
-* in .config file use BRANCH="qemu-1.4" instead of master.
 
 == Packages ==
 
