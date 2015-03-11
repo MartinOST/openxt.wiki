@@ -30,7 +30,7 @@ Now if you close DbgView and then re-open it, these settings should still be the
 
 # Getting Started
 
-To get started, go to:
+Note that everything is done using Windows Power Shell (using admin rights). It can be found here:
 Start Menu->All Programs->Accessories->Windows Power Shell->Windows Power Shell
 
 Having set up a build machine, everything is ready for you to perform a build. Within the git repository "openxt.git" is everything you need to compile all of the Windows components and package them. To get this process started check out openxt.git to any location on the build machine and navigate into the "windows" folder:
