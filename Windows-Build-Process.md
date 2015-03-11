@@ -16,7 +16,7 @@ Once you have downloaded the latest version of Git for Windows, start the instal
 - "Adjusting your PATH environment" == "Use Git from the Windows Command Prompt". 
 - "Configuring the line ending conversions" == "Checkout Windows-style, commit Unix-style line endings"
 
-# DbgView
+## DbgView
 https://technet.microsoft.com/en-us/library/bb896647.aspx
 
 Download and unzip onto your desktop. Once on your desktop, right click the icon, and select "properties". Then select the "compatibility" tab, and then check "run this program as an administrator" and select "ok". Admin rights are needed to see debug statements from the kernel. 
