@@ -7,7 +7,7 @@ You should now have a barebones, Windows environment. You will need to install t
 - Git
 - DbgView (optional)
 
-Note that once you have this installed, you will run a set of scripts that will download and install a whole bunch of software for you automatically, so the above is all you need to do manually. Also note that this setup scrip takes a while, so make sure you give yourself enough time. 
+Note that once you have this installed, you will run a set of scripts that will download and install a whole bunch of software for you automatically, so the above is all you need to do manually. Also note that this setup script takes a while, so make sure you give yourself enough time. 
 
 ## Git
 http://git-scm.com/download/win
