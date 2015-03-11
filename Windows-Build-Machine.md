@@ -47,6 +47,14 @@ If there are errors, deal with them (e.g. reboot) and try again.
 
 <b>NOTE:</b> Currently the automated installation of the Win8 WDK is not working. The mkbuildmachine.ps1 script will terminate with an error and the WDK may or may not install correctly. The workaround is to reboot after this failure and run the wdksetup.exe manually (probably downloaded to somewhere like C:\Users\<user>\AppData\Local\Temp). After it is complete, you can restart mkbuildmachine.ps1.
 
+**NOTE:** Currently the automated installation of WIX will hang the script. The solution is to download and install manually. Once complete, restart the script. 
+
+**NOTE:** Currently the automated installation of 7-zip will fail because the link and hash of the download are incorrect. The solution is to download and install manually. Once complete, restart the script. 
+
+**NOTE:** Currently the automated installation of Cygwin will fail because the hash of the download is incorrect. The solution is to download and install manually. Once complete, restart the script. 
+
+**NOTE:** Because of the above issues, it's possible that your setup might be incorrect once complete
+
 ## Further Setup
 
 Now all the software required by the build system is installed, there is however still yet more to do. For example:
