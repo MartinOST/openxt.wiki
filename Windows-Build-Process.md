@@ -1,4 +1,4 @@
-This page describes how the Windows build process operates and to run a build you must do so on a Windows Build machine. If you have not yet set one of these up, see [Windows Build Machine](Windows Build Machine) for details.
+This page describes how the Windows build process operates and to run a build you must do so on a Windows Build machine. If you have not yet set one of these up, following the Setup Build Environment instructions, otherwise you can skip to Getting Started.
 
 # Setup Build Environment
 Install Windows on whatever machine / VM you plan to work in. I think that most people end up using Window 7 32bit or 64bit. Once you have Windows installed, make sure that everything is up-to-date (control panel->system and security->check for updates). 
