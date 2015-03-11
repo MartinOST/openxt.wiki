@@ -28,6 +28,14 @@ Next, open DbgView. From the "capture" menu, check the following:
 
 Now if you close DbgView and then re-open it, these settings should still be there, ready and waiting. 
 
+## mkbuildmachine
+
+The rest of the build machine can be installed using a power shell script that is located in the OpenXT git repo. 
+
+    git clone https://github.com/OpenXT/openxt.git
+
+Use the following page for instructions for how to setup Windows, and eventually run this script to get everything else up and running: [create your build machine]
+
 # Getting Started
 
 Note that everything is done using Windows Power Shell (using admin rights). It can be found here:
