@@ -34,7 +34,7 @@ The rest of the build machine can be installed using a power shell script that i
 
     git clone https://github.com/OpenXT/openxt.git
 
-Use the following page for instructions for how to setup Windows, and eventually run this script to get everything else up and running: [create your build machine]
+Use the [following page](Windows Build Machine) for instructions for how to setup Windows, and eventually run this script to get everything else up and running.
 
 # Getting Started
 
