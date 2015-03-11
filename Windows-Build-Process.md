@@ -60,21 +60,6 @@ Within this directory is everything that is required to drive the windows build:
 And additional bits:
 * mkbuildmachine directory - The scripts you used to [create your build machine](Windows Build Machine)
 
-## Running a build
-
-To run a complete build, the script winbuild-prepare.ps1 must be used first to generate the config.xml file, followed by the winbuild-all.ps1 script. For example:
-
-    c:
-    cd \Somewhere\openxt\windows
-    powershell .\winbuild-prepare.ps1 config=sample-config.xml build=123456 branch=master certname=developer developer=true
-    powershell .\winbuild-all.ps1
-
-Where developer is the name of the signing certificate.
-
-## Verification of your build 
-
-In Windows Explorer right click and select properties on C:\Somewhere\openxt\windows\msi-installer\iso\windows\setup.exe. There should be a tab called Digital Signatures and you should see the name of your certificate ("developer" in our example).
-
 ## Installing your development certificates
 
 When using developement signing certificates and keys as outlined on the [Windows Build Machine](Windows Build Machine) page, the certificates need to be imported to the certificate store on the target system. For 23b systems this is optional but it is required on 64b ones. On the target machine do the following:
@@ -89,6 +74,21 @@ Get a copy of your test signing certificate file. This will be found in the loca
     certutil -addstore -f "TrustedPublisher" developer.cer
 
 Not you can install the test signed tools package.
+
+## Running a build
+
+To run a complete build, the script winbuild-prepare.ps1 must be used first to generate the config.xml file, followed by the winbuild-all.ps1 script. For example:
+
+    c:
+    cd \Somewhere\openxt\windows
+    powershell .\winbuild-prepare.ps1 config=sample-config.xml build=123456 branch=master certname=developer developer=true
+    powershell .\winbuild-all.ps1
+
+Where developer is the name of the signing certificate.
+
+## Verification of your build 
+
+In Windows Explorer right click and select properties on C:\Somewhere\openxt\windows\msi-installer\iso\windows\setup.exe. There should be a tab called Digital Signatures and you should see the name of your certificate ("developer" in our example).
 
 ## Installing your tools on an OpenXT VM
 
