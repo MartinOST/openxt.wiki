@@ -1,5 +1,7 @@
 # The Making of a Build Machine
 
+**NOTE: The mkbuildmachine script is broken at the moment. Use at your own risk!!!**
+
 This page describes how to create a build machine to build the windows components of OpenXT. Multiple gigabytes of software need to be installed on a Windows build machine for it to work. Sometimes things can go wrong during the install. We have provided a script to help.
 
 ## Install Windows
