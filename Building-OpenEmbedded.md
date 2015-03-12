@@ -68,9 +68,11 @@ Then edit your .config file and find the variable initializations for keys, and 
 ## Optionally change the branch to build
 
 By default, the .config is setup to build the master branch. You can change this by first checking out the branch in the openxt.git repository where you are working, doing something like this:
+
     git checkout -b branch-to-build --track origin/branch-to-build
 
 Then switch the target branch in the .config file:
+
     # Branch to build.
     BRANCH="branch-to-build"
 
