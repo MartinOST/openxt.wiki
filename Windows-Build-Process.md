@@ -13,7 +13,7 @@ Note that once you have this installed, you will run a set of scripts that will 
 http://git-scm.com/download/win
 
 Once you have downloaded the latest version of Git for Windows, start the install process. Use all of the defaults except the following:
-- "Adjusting your PATH environment" == "Use Git from the Windows Command Prompt". 
+- "Adjusting your PATH environment" == "Use Git and optional Unix tools from the Windows Command Prompt". 
 - "Configuring the line ending conversions" == "Checkout Windows-style, commit Unix-style line endings"
 
 ## DbgView
