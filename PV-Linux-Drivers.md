@@ -46,7 +46,10 @@ If the VM in question does not have a actual tools package installed and you wan
 
 ### Driver Installation
 
-This section comes from the OpenXT documentation but it presented here for convenience.
+This section comes from the OpenXT documentation but it presented here for convenience. A couple of things to note (and that need to be added to future docs):
+
+1. Make sure you do an `apt-get update` before you start the install.
+2. Make sure the xctools cd is not mounted with noexecute.
 
 **Note**
 Do not install the OpenXT Tools on Linux using dpkg directly, nor by double-clicking on the package
