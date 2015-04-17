@@ -52,7 +52,7 @@ To run in build-scripts/build/oe using ./bb -c [rule] [Package name]
 
 Rule | Description
 -----|------------
-<pre>makeclean</pre> | Run a cross-compile version of "make clean" inside the build folder
+<pre>makeclean</pre> | Run a proper "make clean" inside the build folder. IMPORTANT: rebuilding without cleaning could not do what you expect, like with Xen recipes.
 <pre>force_rebuild</pre> | Brings the state of the package back (usually from "done building") to "needs compiling"
 <pre>cleansstate</pre> | Cleans the package and removes its state (which means "initial state" to OE)
 
