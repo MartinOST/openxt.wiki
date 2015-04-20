@@ -87,8 +87,15 @@ xec-vm -n <vmname> set extra-xenvm "serial=tcp::<port>,server,nodelay,nowait"
 </pre>
 </li>
 
+<li>Before restarting the VM, make sure that the sockpipe listening app is running - QEMU will try to make a TCP connection to it. Also make sure there are not firewalls or other network issues that could prevent the connection. If QEMU cannot connect, it will spit out a message that looks like this:<br>
+<pre>
+Unknown internal error. Error code: 199. Message: Dm.Ioemu_failed("Device model 0 on dm-agent 8 died (status = unknown)")
+</pre>
+</li>
+
 <li>Restart the HVM and select the debug boot entry. Early in the VM boot process the debugging session will connect.
 </li>
+
 </ul>
 
 ==Debugging with Stubdoms Enabled==
