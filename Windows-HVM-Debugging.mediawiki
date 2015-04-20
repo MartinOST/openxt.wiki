@@ -62,8 +62,14 @@ Then run msconfig from the same command windows. Select the Boot tab and locate 
 
 <li>Shut the VM down and first disable SELinux - it will interfere with debugging. From a terminal in dom0:<br>
 <pre>
+# disable for until reboot
 nr
 setenabled 0
+
+# or disable forever, first you need to make the fs writeable
+rw
+# edit /etc/selinux/config and set to permissive
+ro
 </pre>
 </li>
 
