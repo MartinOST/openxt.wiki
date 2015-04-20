@@ -183,8 +183,8 @@ You will also need to do "path=%path%;c:\program files\microsoft winqual submiss
 <li>Reboot</li>
 <li>Install the test certificates.  For this you need to get certmgr.exe and a mytest.cer signing cert that you made.
      <ol type="a">
-     <li>Run "certmgr.exe /add mytest.cer /s /r localmachine root"</li>
-     <li>Run "certmgr.exe /add mytest.cer /s /r localmachine trustedpublisher"</li>
+     <li>Run "certutil -addstore -f "Root" mytest.cer"</li>
+     <li>Run "certutil -addstore -f "TrustedPublisher" mytest.cer"</li>
      </ol>
 </li>
 <li>Install the test signed pv-drivers.</li>
