@@ -172,7 +172,7 @@ You will also need to do "path=%path%;c:\program files\microsoft winqual submiss
 
 <ol>
 <li>build 32-bit and 64-bit drivers</li>
-<li>Run "sign\signtest.cmd" from the root of the xs-windows enlistment to test sign the drivers</li>
+<li>Run "sign\signtest.cmd" from the root of the xc-windows enlistment to test sign the drivers</li>
 <li>Run "makensis.exe xensetup.nsi" in the install directory to create the xensetup.exe package.</li>
 </ol>
 
@@ -189,6 +189,9 @@ You will also need to do "path=%path%;c:\program files\microsoft winqual submiss
 </li>
 <li>Install the test signed pv-drivers.</li>
 </ol>
+
+This page contains information on creating certificates:<br>
+https://github.com/OpenXT/openxt/wiki/Windows-Build-Machine
 
 ==Crash Dump Analysis==
 
