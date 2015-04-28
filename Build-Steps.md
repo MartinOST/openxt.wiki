@@ -53,6 +53,50 @@ The rest of this page documents the steps that <code>do_build.sh</code> can exec
   <dd>Builds a bunch of extra OpenEmbedded packages, that will be installable separately.</dd>
   <dt>packages_tree</dt>
   <dd>Adds the built packages to an OpenEmbedded repository pool, that uses hardlinks to save disk space.</dd>
+  <dt>sync_cache_back</dt>
+  <dd>TODO<dd>
+  <dt>sync_cache</dt>
+  <dd>TODO<dd>
+  <dt>dom0cp</dt>
+  <dd>TODO<dd>
+  <dt>sysrootcp</dt>
+  <dd>UNKNOWN<dd>
+  <dt>installercp</dt>
+  <dd>UNKNOWN<dd>
+  <dt>installer2cp</dt>
+  <dd>UNKNOWN<dd>
+  <dt>nilfvm</dt>
+  <dd>UNKNOWN<dd>
+  <dt>vpnvm</dt>
+  <dd>UNKNOWN<dd>
+  <dt>syncui</dt>
+  <dd>UNKNOWN<dd>
+  <dt>uivmcp</dt>
+  <dd>UNKNOWN<dd>
+  <dt>ndvmcp</dt>
+  <dd>UNKNOWN<dd>
+  <dt>vpnvmcp</dt>
+  <dd>UNKNOWN<dd>
+  <dt>syncvmcp</dt>
+  <dd>UNKNOWN<dd>
+  <dt>syncuicp</dt>
+  <dd>UNKNOWN<dd>
+  <dt>oldxctools</dt>
+  <dd>UNKNOWN<dd>
+  <dt>debian_repo_xctools</dt>
+  <dd>UNKNOWN<dd>
+  <dt>debian_repo_xctools_copy</dt>
+  <dd>UNKNOWN<dd>
+  <dt>sourcecp</dt>
+  <dd>UNKNOWN<dd>
+  <dt>sim</dt>
+  <dd>UNKNOWN<dd>
+  <dt>cleanup</dt>
+  <dd>UNKNOWN<dd>
+  <dt>rmoutput</dt>
+  <dd>UNKNOWN<dd>
+  <dt>wait</dt>
+  <dd>UNKNOWN<dd>
 </dl>
 
 <h2>Minimum Required Steps</h2>
