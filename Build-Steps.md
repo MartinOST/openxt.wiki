@@ -60,43 +60,43 @@ The rest of this page documents the steps that <code>do_build.sh</code> can exec
   <dt>dom0cp</dt>
   <dd>TODO<dd>
   <dt>sysrootcp</dt>
-  <dd>UNKNOWN<dd>
+  <dd>TODO<dd>
   <dt>installercp</dt>
-  <dd>UNKNOWN<dd>
+  <dd>TODO<dd>
   <dt>installer2cp</dt>
-  <dd>UNKNOWN<dd>
+  <dd>TODO<dd>
   <dt>nilfvm</dt>
-  <dd>UNKNOWN<dd>
+  <dd>TODO<dd>
   <dt>vpnvm</dt>
-  <dd>UNKNOWN<dd>
+  <dd>TODO<dd>
   <dt>syncui</dt>
-  <dd>UNKNOWN<dd>
+  <dd>TODO<dd>
   <dt>uivmcp</dt>
-  <dd>UNKNOWN<dd>
+  <dd>TODO<dd>
   <dt>ndvmcp</dt>
-  <dd>UNKNOWN<dd>
+  <dd>TODO<dd>
   <dt>vpnvmcp</dt>
-  <dd>UNKNOWN<dd>
+  <dd>TODO<dd>
   <dt>syncvmcp</dt>
-  <dd>UNKNOWN<dd>
+  <dd>TODO<dd>
   <dt>syncuicp</dt>
-  <dd>UNKNOWN<dd>
+  <dd>TODO<dd>
   <dt>oldxctools</dt>
-  <dd>UNKNOWN<dd>
+  <dd>TODO<dd>
   <dt>debian_repo_xctools</dt>
-  <dd>UNKNOWN<dd>
+  <dd>TODO<dd>
   <dt>debian_repo_xctools_copy</dt>
-  <dd>UNKNOWN<dd>
+  <dd>TODO<dd>
   <dt>sourcecp</dt>
-  <dd>UNKNOWN<dd>
+  <dd>TODO<dd>
   <dt>sim</dt>
-  <dd>UNKNOWN<dd>
+  <dd>TODO<dd>
   <dt>cleanup</dt>
-  <dd>UNKNOWN<dd>
+  <dd>TODO<dd>
   <dt>rmoutput</dt>
-  <dd>UNKNOWN<dd>
+  <dd>TODO<dd>
   <dt>wait</dt>
-  <dd>UNKNOWN<dd>
+  <dd>TODO<dd>
 </dl>
 
 <h2>Minimum Required Steps</h2>
