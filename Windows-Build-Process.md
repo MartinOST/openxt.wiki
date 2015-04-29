@@ -62,7 +62,7 @@ And additional bits:
 
 ## Installing your development certificates
 
-When using developement signing certificates and keys as outlined on the [Windows Build Machine](Windows Build Machine) page, the certificates need to be imported to the certificate store on the target system. For 23b systems this is optional but it is required on 64b ones. On the target machine do the following:
+When using developement signing certificates and keys as outlined on the [Windows Build Machine](Windows Build Machine) page, the certificates need to be imported to the certificate store on the target system. For 32b systems this is optional but it is required on 64b ones. On the target machine do the following:
 
 Open a command prompt with right click and "Run as Administrator". Run the following and reboot:
 
