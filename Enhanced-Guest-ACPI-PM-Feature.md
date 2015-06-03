@@ -54,8 +54,7 @@ The actions a guest OS takes on certain conditions are OS policy specific. These
 This ACPI PM feature does not apply to the UIVM. It uses a separate mechanism to obtain the battery information.
 
 **NOTE:** the UIVM reporting is currently not working correctly or getting the battery information from the same source as this feature. The values displayed by the UIVM may not match the guests. See:
-https://openxt.atlassian.net/browse/OXT-295
-https://openxt.atlassian.net/browse/OXT-15
+https://openxt.atlassian.net/browse/OXT-295 and https://openxt.atlassian.net/browse/OXT-15
 
 ### AC Power (portable systems only)
 
