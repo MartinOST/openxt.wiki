@@ -4,7 +4,7 @@ OpenXT provides enhanced guest ACPI power management support primarily for porta
 
 There are a number of components that make the ACPI PM feature work. This includes additional guest virtual ACPI firmware, ACPI device model support in QEMU and platform monitoring/reporting in xcpmd (the power/platform management daemon). These will be covered in this order in a “top down” manner.
 
-# Guest Virtual Firmware
+### Guest Virtual Firmware
 
 The feature provides a new power management ACPI SSDT table. An SSDT contains auxiliary ACPI code to be loaded by the kernel in the guest. This SSDT surfaces a number of new devices related to power management including:
 
@@ -25,13 +25,13 @@ All of the above devices receive asynchronous notifications using the standard A
 * Lid opened or closed.
 * Sleep or power button presses.
 
-# QEMU ACPI PM Device Model
+### QEMU ACPI PM Device Model
 
 This is the code that provides the device model emulation for the guest firmware discussed above. The virtual firmware communicates with QEMU through a set of IO ports. QEMU fetches data from Xenstore to furnish the virtual firmware with the information the devices need to report to the guest OS via those ports.
 
 The model also registers Xenstore watches are raises the required interrupts in the guest to drive the ACPI event mechanism. E.g. when the AC adapter is unplugged, a node is written to Xenstore. The model responds to this in its watch handler and raises the appropriate events in the guest.
 
-# Power/Platform Management Daemon
+### Power/Platform Management Daemon
 
 This daemon, called xcpmd, is responsible for gathering information from the platform and reporting it. One of the sets of information is about the batteries present on the system. Up to two batteries can be managed. The current information and status about the battery/batteries is written to Xenstore under the ```/pm``` node where the QEMU model above reads it.
 
@@ -57,12 +57,12 @@ This ACPI PM feature does not apply to the UIVM. It uses a separate mechanism to
 https://openxt.atlassian.net/browse/OXT-295
 https://openxt.atlassian.net/browse/OXT-15
 
-# AC Power (portable systems only)
+### AC Power (portable systems only)
 
 1. When the AC power adapter is plugged in, the guest should indicate this state, as well as when it is unplugged.
 2. The guest should update its AC adapter state as the adapter is plugged and unplugged.
 
-# Battery Present (portable systems only)
+### Battery Present (portable systems only)
 
 1. If a system has 1 battery, the guest should show 1 present battery and possibly (e.g. Windows) one empty slot.
 2. If a system has 2 batteries the guest should show both batteries.
@@ -70,7 +70,7 @@ https://openxt.atlassian.net/browse/OXT-15
 4. If a system has battery slots but all batteries are removed, the guest will show no batteries (e.g. Linux) or empty slots (e.g. Windows).
 5. If either battery is hot-pluggable, removing or adding the battery will update the guest accordingly.
 
-# Battery Status (portable systems only)
+### Battery Status (portable systems only)
 
 1. Fully charged batteries should report as such in guests.
 2. When AC power is removed, one or both batteries should start discharging (the behavior is dependent on system firmware).
@@ -78,19 +78,19 @@ https://openxt.atlassian.net/browse/OXT-15
 4. The guest OS may try to average the remaining capacity when 2 batteries are present when reporting the % remaining.
 5. When the batteries reach diminished capacity level, the guest OS may take certain actions depending on its policy. This is OS specific.
 
-# Lid State (portable systems only)
+### Lid State (portable systems only)
 
 1. When the lid is closed, the guest OS should take certain actions based on its policy.
 2. When the lid is opened, the guest OS should take certain actions based on its policy.
 
-# Sleep/Power Buttons
+### Sleep/Power Buttons
 
 1. When the sleep button is pressed, the guest OS should take certain actions based on its policy.
 2. When the power button is pressed, the guest OS should take certain actions based on its policy.
 
 **NOTE**: the power and sleep buttons are currently not available on non-portable systems. There is a ticket to fix this: https://openxt.atlassian.net/browse/OXT-304
 
-# Advanced Testing (portable systems only)
+### Advanced Testing (portable systems only)
 
 Information about the real battery hardware can be obtained in a shell in ```dom0```. It can be found in these locations:
 
