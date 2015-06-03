@@ -13,7 +13,7 @@ The feature provides a new power management ACPI SSDT table. An SSDT contains au
 * Lid device.
 * Sleep and Power button devices.
 
-The battery devices may indicates the status of the battery – present or missing. When present they report the ACPI standard battery information and the current battery status. The battery status will indicated whether the batteries are charging/discharching and remaining capacity. The AC adapter device reports whether the system (and guest) are on AC power. The lid device reports whether the lid is open or closed. These devices are present on portable computers.
+The battery devices indicate the status of the battery – present or missing. When present they report the ACPI standard battery information and the current battery status. The battery status will indicated whether the batteries are charging/discharching and remaining capacity. The AC adapter device reports whether the system (and guest) are on AC power. The lid device reports whether the lid is open or closed. These devices are present on portable computers.
 
 The SSDT also supplies power and sleep buttons. These simulate what occurs when power and sleep buttons are pressed on a system. These are present in all portable and non-portable systems.
 
