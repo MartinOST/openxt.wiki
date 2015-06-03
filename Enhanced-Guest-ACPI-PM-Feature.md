@@ -53,7 +53,7 @@ The actions a guest OS takes on certain conditions are OS policy specific. These
 
 This ACPI PM feature does not apply to the UIVM. It uses a separate mechanism to obtain the battery information.
 
-**NOTE** the UIVM reporting is currently not working correctly or getting the battery information from the same source as this feature. The values displayed by the UIVM may not match the guests. See:
+**NOTE:** the UIVM reporting is currently not working correctly or getting the battery information from the same source as this feature. The values displayed by the UIVM may not match the guests. See:
 https://openxt.atlassian.net/browse/OXT-295
 https://openxt.atlassian.net/browse/OXT-15
 
@@ -88,7 +88,7 @@ https://openxt.atlassian.net/browse/OXT-15
 1. When the sleep button is pressed, the guest OS should take certain actions based on its policy.
 2. When the power button is pressed, the guest OS should take certain actions based on its policy.
 
-**NOTE**: the power and sleep buttons are currently not available on non-portable systems. There is a ticket to fix this: https://openxt.atlassian.net/browse/OXT-304
+**NOTE:** the power and sleep buttons are currently not available on non-portable systems. There is a ticket to fix this: https://openxt.atlassian.net/browse/OXT-304
 
 ### Advanced Testing (portable systems only)
 
