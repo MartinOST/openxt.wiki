@@ -87,8 +87,6 @@ https://openxt.atlassian.net/browse/OXT-295 and https://openxt.atlassian.net/bro
 1. When the sleep button is pressed, the guest OS should take certain actions based on its policy.
 2. When the power button is pressed, the guest OS should take certain actions based on its policy.
 
-**NOTE:** the power and sleep buttons are currently not available on non-portable systems. There is a ticket to fix this: https://openxt.atlassian.net/browse/OXT-304
-
 ### Advanced Testing (portable systems only)
 
 Information about the real battery hardware can be obtained in a shell in ```dom0```. It can be found in these locations:
