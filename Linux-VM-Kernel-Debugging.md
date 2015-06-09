@@ -172,3 +172,23 @@ One final note. To ensure the symbolic information is present in the kernel comp
     make -C $(KDIR) FROM_DKMS=n NOSTDINC_FLAGS="$(ENOSTDINC_FLAGS)" M=$(CURDIR) modules EXTRA_CFLAGS="-g -O0 -fno-omit-frame-pointer"
 
 Good luck debugging...
+
+## Serial Console Tracing
+
+Or you may not want to do any of that complicated mess above and you just want to have serial from the guest trace to a console. This does not involve building kernels or any of that.
+
+First the kernel will need a command line parameters to configure the serial port. Edit ```/etc/default/grub``` and set ```GRUB_CMDLINE_LINUX="console=ttyS0,115200n8"```. Note if there were already values set, the KGDB ones can be appended. Then update grub and reboot:
+
+    $ sudo update-grub; reboot
+
+Next the emulated QEMU serial port is setup to redirect the kernel trace to another host:
+
+    $ xec-vm -n <target-vm-name> set extra-xenvm "serial=tcp:<ip-of-host-to-trace-to>:3535"
+
+Finally on the host where the trace is being send, run netcat in a terminal:
+
+    $ nc -l -p 3535
+
+When the guest starts, the kernel will trace in this terminal. This assumes stubdoms are turned off. To do this with stubdoms enabled, follow the instructions here:
+
+https://github.com/OpenXT/openxt/wiki/Windows-HVM-Debugging#debugging-with-stubdoms-enabled
