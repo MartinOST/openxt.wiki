@@ -1,4 +1,4 @@
-## Table of Content
+## Table of Contents
 
 * <a href="#introduction">Introduction</a>
 * <a href="#beforehand">Beforehand</a>
