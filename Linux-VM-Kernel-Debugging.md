@@ -7,7 +7,7 @@
 * <a href="#setup-the-debugger">Setup the Debugger</a>
 * <a href="#connecting-serial-ports">Connecting Serial Ports</a>
 * <a href="#remote-kernel-debugging">Remote Kernel Debugging</a>
-* <a href="#modules-and-a-practical Example">Modules and a Practical Example</a>
+* <a href="#modules-and-a-practical-example">Modules and a Practical Example</a>
 * <a href="#debugging-modules">Debugging Modules</a>
 * <a href="#serial-console-tracing">Serial Console Tracing</a>
 
