@@ -177,7 +177,7 @@ Good luck debugging...
 
 Or you may not want to do any of that complicated mess above and you just want to have serial from the guest trace to a console. This does not involve building kernels or any of that.
 
-First the kernel will need a command line parameters to configure the serial port. Edit ```/etc/default/grub``` and set ```GRUB_CMDLINE_LINUX="console=ttyS0,115200n8"```. Note if there were already values set, the KGDB ones can be appended. Then update grub and reboot:
+First the kernel will need a command line parameter to configure the serial port. Edit ```/etc/default/grub``` and set ```GRUB_CMDLINE_LINUX="console=ttyS0,115200n8"```. Note if there were already values set, the serial one can be appended. Then update grub and reboot:
 
     $ sudo update-grub; reboot
 
@@ -185,7 +185,7 @@ Next the emulated QEMU serial port is setup to redirect the kernel trace to anot
 
     $ xec-vm -n <target-vm-name> set extra-xenvm "serial=tcp:<ip-of-host-to-trace-to>:3535"
 
-Finally on the host where the trace is being send, run netcat in a terminal:
+Finally on the host where the trace is being sent, run netcat in a terminal:
 
     $ nc -l -p 3535
 
