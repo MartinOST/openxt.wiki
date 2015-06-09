@@ -91,22 +91,22 @@ This is an event that comes from Display Manager and needs to be communicated  b
 ANSWER: Correct.
 
 
-_If the user changes the resolution of a display, and the display overlaps with other displays... _
+**If the user changes the resolution of a display, and the display overlaps with other displays...**
 
 What is the mechanism for triggering this event?  Typically display resolution changes come from Windows, and Windows tells the driver.  Is this "change-resolution" command coming from the Display Manager?
 ANSWER: IT comes from the Display Manager. We have to force Windows to change. 
 
-_[Dumb Buffer Renderer] Renders any overlays that are drawn on the desktop _
+**[Dumb Buffer Renderer] Renders any overlays that are drawn on the desktop**
 
 Do we intend to implement overlays in the Windows driver at this time?
 ANSWER: No.
 
-_If the guest has more displays than the host,_ 
+**If the guest has more displays than the host,**
 
 How would this situation come about?
 ANSWER: user unplugs a monitor. Display Handler notifies the driver, but the driver can't respond.
 
-_If the guest has only one monitor, and the host has many, the guest will be cloned to the other host monitors_ 
+**If the guest has only one monitor, and the host has many, the guest will be cloned to the other host monitors**
 
 This happens outside of the VM display driver, right?  Nothing to do in the driver, right?
 ANSWER: Correct.
@@ -114,95 +114,99 @@ ANSWER: Correct.
 
 ***
 
-Design Considerations
+**Design Considerations**
 
 **Init**
-"Device" detection. Discover the existance of the Display Handler
-Detection failure? What do we do if the new Display Handler can't be contacted?
-Assume fail to load. Windows should fall back to the VGA driver.
-Create communications channel
-Allocate shared memory
-Set up Control Channel
-Share Control with display-dll
-Create communications event
-thread to monitor messages from display handler
-PsCreateSystemThread()
-Mechanism to signal Windows when we need its attention
-Generate some kind of SW Interrupt and catch it in HwInterrupt()?
-Discover number of  displays from Display Handler, report to Windows.
-dh_display_list_packet
-VideoPortCreateSecondaryDisplay for additional displays
-IOCTL_VIDEO_MAP_VIDEO_MEMORY
-IOCTL_VIDEO_SET_CURRENT_MODE 
-IOCTL_VIDEO_RESET_DEVICE 
-IOCTL_VIDEO_SHARE_VIDEO_MEMORY 
-IOCTL_VIDEO_VALIDATE_CHILD_STATE_CONFIGURATION 
-IOCTL_VIDEO_GET_CHILD_STATE 
-IOCTL_VIDEO_SWITCH_DUALVIEW 
-Triggered by ChangeDisplaySettings ()
-This has to come from user-mode? Options:
-Catch it in the minport, signal the display driver, which signals a user-mode app, which forces a ChangeDisplaySettings() call
-Set it up in the miniport, but catch it in the display driver (since technically it is running in kernel space), pass that up to a user-mode app, which forces a ChangeDisplaySettings() call.
+* "Device" detection. Discover the existance of the Display Handler
+   * Detection failure? What do we do if the new Display Handler can't be contacted?
+      * Assume fail to load. Windows should fall back to the VGA driver.
+* Create communications channel
+* Allocate shared memory
+* Set up Control Channel
+* Share Control with display-dll
+* Create communications event
+* Create thread to monitor messages from display handler
+   * PsCreateSystemThread()
+* Mechanism to signal Windows when we need its attention
+   * Generate some kind of SW Interrupt and catch it in HwInterrupt()?
+* Discover number of  displays from Display Handler, report to Windows.
+   * dh_display_list_packet
+   * VideoPortCreateSecondaryDisplay for additional displays
+   * IOCTL_VIDEO_MAP_VIDEO_MEMORY
+   * IOCTL_VIDEO_SET_CURRENT_MODE 
+   * IOCTL_VIDEO_RESET_DEVICE 
+   * IOCTL_VIDEO_SHARE_VIDEO_MEMORY 
+   * IOCTL_VIDEO_VALIDATE_CHILD_STATE_CONFIGURATION 
+   * IOCTL_VIDEO_GET_CHILD_STATE 
+   * IOCTL_VIDEO_SWITCH_DUALVIEW 
+      * Triggered by ChangeDisplaySettings ()
+         * This has to come from user-mode? Options:
+         * Catch it in the minport, signal the display driver, which signals a user-mode app, which forces a ChangeDisplaySettings() call
+         * Set it up in the miniport, but catch it in the display driver (since technically it is running in kernel space), pass that up to a user-mode app, which forces a ChangeDisplaySettings() call.
 Use the miniport to set up a shared-memory area that the user mode app can read directly. When it sees the flag, it forces a ChangeDisplaySettings() call.
-Is there any way to do this WITHOUT a user-mode helper app?
-Investigate solutions from other sources.
-dh_add_display_packet
-dh_set_display_packet
-Per-Display init
-Framebuffer Channel
-HW Cursor Channel
-Dirty Rectangle Channel
-Event Channel Channel
-Create communications mechanism between miniport and display driver for the above channels
-dh_display_advertised_list_packet
-local address-to-physical address conversion in the display driver
+         * Is there any way to do this WITHOUT a user-mode helper app?
+         * Investigate solutions from other sources.
+   * dh_add_display_packet
+   * dh_set_display_packet
+   * Per-Display init
+      * Framebuffer Channel
+      * HW Cursor Channel
+      * Dirty Rectangle Channel
+      * Event Channel Channel
+   * Create communications mechanism between miniport and display driver for the above channels
+   * dh_display_advertised_list_packet
+   * local address-to-physical address conversion in the display driver
 	
-Modeset
-Request modes from Display Handler.
-Present to Windows.
-Allow Windows to pick which in wants to use
-Instruct Display Handler to set this mode
-dh_set_display_packet
-Guest display removal
-dh_display_no_longer_available
-Hot-unplug
-dh_remove_display_packet
+**Modeset**
+* Request modes from Display Handler.
+* Present to Windows.
+* Allow Windows to pick which in wants to use
+* Instruct Display Handler to set this mode
+   * dh_set_display_packet
+* Guest display removal
+   * dh_display_no_longer_available
+* Hot-unplug
+   * dh_remove_display_packet
 
-Display Handler Re-init
-Catch this in the miniport
-dh_remove_display_packet  OR complete disconnection from Display Handler
-Poll Display Handler until it comes alive again?
-Re-init miniport.
-Send message to our system tray app to re-paint or re-modeset
-
-
-Surface Creation
-Surfaces must be engine managed, to force Windows to notify the driver for every change to the frame buffer.
-Surface formats must be in standard windows bitmap format, so drawing operations can be punted back to Windows.
-Current XenVesa driver needs this impleneted. It would be better to us a starting driver based on the IGX mirror driver, similar to what was delivered to IGX a couple years ago.
-Do we need to do any coordinate-transformation between our surfaces, and the surfaces seen by Display Manager?
-Acceleration
-No acceleration planned at this time.
-Overlay is relatively easy to support.
-Full direct-draw support will be difficult with respect to dirty rectangles
-Surface locking allows applications to draw directly to video memory 
-Could notify Display Manager when surface is locked and unlocked, allowing it to do scraping during the locked phase.
-Dirty Rectangles
-Mostly written in other drivers.
-Insert dirty rectangle information in Ring/Message buffer and signal Display Manager.
-HW Cursor
-Mostly written in other drivers.
-Create Cursor
-PACKET_TYPE_EVENT_UPDATE_CURSOR
-Move Cursor
-PACKET_TYPE_EVENT_MOVE_CURSOR
-Asynchronous Events
-Monitor hotplug/unplug
-Resolution change
-Pass up to a user mode app (system tray app), which forces a display resolution change.
-Investigate other solutions that avoid the system tray app.
+**Display Handler Re-init**
+* Catch this in the miniport
+* dh_remove_display_packet  OR complete disconnection from Display Handler
+    * Poll Display Handler until it comes alive again?
+* Re-init miniport.
+* Send message to our system tray app to re-paint or re-modeset
 
 
-General
-XenVesa is not a good base.
-Starting driver might better be something based on the IGX virtual driver, which already has surface management, HW Cursor, and dirty rectangle support built in.
+**Surface Creation**
+* Surfaces must be engine managed, to force Windows to notify the driver for every change to the frame buffer.
+* Surface formats must be in standard windows bitmap format, so drawing operations can be punted back to Windows.
+* Current XenVesa driver needs this implemented. It would be better to use a different starting driver, which may already have device managed surfaces, HW cursor, and dirty rectangles already implemented.
+* Do we need to do any coordinate-transformation between our surfaces, and the surfaces seen by Display Manager?
+
+**Acceleration**
+* No acceleration planned at this time.
+* Overlay is relatively easy to support.
+* Full direct-draw support will be difficult with respect to dirty rectangles
+   * Surface locking allows applications to draw directly to video memory 
+   * Could notify Display Manager when surface is locked and unlocked, allowing it to do scraping during the locked phase.
+
+**Dirty Rectangles**
+* Mostly written in other drivers.
+* Insert dirty rectangle information in Ring/Message buffer and signal Display Manager.
+
+**HW Cursor**
+* Mostly written in other drivers.
+* Create Cursor
+   * PACKET_TYPE_EVENT_UPDATE_CURSOR
+* Move Cursor
+   * PACKET_TYPE_EVENT_MOVE_CURSOR
+
+**Asynchronous Events**
+* Monitor hotplug/unplug
+* Resolution change
+* Pass up to a user mode app (system tray app), which forces a display resolution change.
+   * Investigate other solutions that avoid the system tray app.
+
+
+**General**
+* XenVesa is not a good base.
+* Starting driver might better be something based on the IGX virtual driver, which already has surface management, HW Cursor, and dirty rectangle support built in.
