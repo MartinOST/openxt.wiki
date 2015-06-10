@@ -36,8 +36,6 @@ Most of the built modules will end up here (if you want to manually replace them
 
 Note that doing a ```make``` in the pv-linux-drivers.git repo will make a local copy of the binaries in that location. The ```postinst``` script is driving DKMS under the covers. During the (re-)install, DKMS makes a copy of the sources under ```/var/lib/dkms/xenclient-pv-drivers-dkms``` and this is where the modules that end up in ```/lib/modules/...``` are actually built and pulled from.
 
-The modules `xc-xen xc-blkfront xc-netfront` end up in the initramfs too so you would have to deal with that by manual initramfs frobbing or doing a remove and re-install of the package.
-
 If the VM in question does not have a actual tools package installed and you want XT to think they are (which is needed in some cases), you can update the VM config to say it has tools. Log in to dom0 and use the `nr` command to elevate permissions. Then do something like:
 
 `$ xec-vm -n <my-vm-name>  set pv-addons true`
