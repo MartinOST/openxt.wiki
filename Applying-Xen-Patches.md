@@ -1,3 +1,5 @@
+**TODO** This is out of date and incorrect. Fix it.
+
 Xen patches are applied using the [xen-common-pq](https://github.com/OpenXT/xen-common-pq) repository
 
 Patch files are stored in the "master" directory. Additionally, the filename for patches to be applied are added to the file "master/[series](https://github.com/OpenXT/xen-common-pq/blob/master/master/series)" in an appropriate location.
