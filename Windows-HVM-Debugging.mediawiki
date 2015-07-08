@@ -158,6 +158,8 @@ These crash dumps have the extensions .mdmp and .hdmp and can be opened using Wi
 
 ==Test Signed Drivers==
 
+<b>TODO:</b>This is all wrong now. The Powershell script do_sign.ps does the signing. This needs to be updated to indicate how to use this script.
+
 This provides the steps that must be taken to install pv-drivers on x64 Windows version of Vista and later. These versions of Windows will not allow unsigned drivers to load and since xevtchn.sys is a boot start driver, this will prevent you from booting.<br>
 
 You can install unsigned drivers on your VM and for each boot choose F8 -> Disable driver signature enforcement. But you must do this every boot.<br>
