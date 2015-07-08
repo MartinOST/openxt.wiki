@@ -26,17 +26,15 @@ And run:
 
 `$ sudo ./postinst`
 
-To just rebuild the kernel module, go to the sources directory itself and run ```make```. The module can then be directly copied to ```/lib/modules/<kernel-ver>/update/dkms``` and loaded with ```modprobe```.
+To just rebuild the kernel module, go to the sources directory itself and run ```make```. The module can then be directly copied directly to this location (and loaded with ```modprobe```):
+
+`/lib/modules/<kernel-ver>/update/dkms`
 
 If you want to remove your package at a later point (e.g. to re-install it), you can use this and then rerun the `postinst` script after your changes are done:
 
 `$ sudo dkms remove -m openxt-pv-v4v-dkms -v 1.0 -k <kernel-ver>`
 
-Most of the built modules will end up here (if you want to manually replace them as you go):
-
-`/lib/modules/<kernel-ver>/updates/dkms`
-
-Note that doing a ```make``` in the pv-linux-drivers.git repo will make a local copy of the binaries in that location. The ```postinst``` script is driving DKMS under the covers. During the (re-)install, DKMS makes a copy of the sources under ```/var/lib/dkms/openxt-pv-v4v-dkms``` and this is where the modules that end up in ```/lib/modules/<kernel-ver>/update/dkms``` are actually built and installed from.
+As noted, doing a ```make``` in the pv-linux-drivers.git sources directories will make a local copy of the binaries in that location. The ```postinst``` script is driving DKMS under the covers. During the (re-)install, DKMS makes a copy of the sources under ```/var/lib/dkms/openxt-pv-v4v-dkms``` for v4v in this case and this is where the modules that end up in ```/lib/modules/<kernel-ver>/update/dkms``` are actually built and installed from.
 
 If the VM in question does not have a actual tools package installed and you want XT to think they are (which is needed in some cases), you can update the VM config to say it has tools. Log in to dom0 and use the `nr` command to elevate permissions. Then do something like:
 
