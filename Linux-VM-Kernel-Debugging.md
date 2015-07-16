@@ -34,7 +34,7 @@ The KGDB debugger components need to be enabled in the target kernel. This requi
 
     $ sudo apt-get install linux-source-3.2
 
-This drops off a tarball ```/usr/srclinux-source-3.2.tar.bz2```. Make a directory called ```~/kernel``` and extract the tarball there. Change to ```~/kernel/linux-source-3.2``` that has the kernel sources.
+This drops off a tarball ```/usr/src/linux-source-3.2.tar.bz2```. Make a directory called ```~/kernel``` and extract the tarball there. Change to ```~/kernel/linux-source-3.2``` that has the kernel sources.
 
 Next the kernel sources need a configuration file. The simplest thing is to start with the one for the currently installed Wheezy kernel. Copy ```/boot/config-3.2.0-4-amd64``` as ```.config``` in the current sources dir (note the current config file might have a different name). These are the setting that should be enabled/disabled in the ```.config```:
 
