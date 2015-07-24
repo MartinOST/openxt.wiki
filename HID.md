@@ -181,8 +181,8 @@ From low bit to high:
 
 # Tools
 
-The DIGImend project include a bunch of awesome USB HID tools, like
-* [usbhid-dump](https://github.com/DIGImend/usbhid-dump) That dumps HID descriptors
+The DIGImend project includes a bunch of awesome HID tools, like
+* [usbhid-dump](https://github.com/DIGImend/usbhid-dump) That dumps USB HID descriptors
 * [hidrd](https://github.com/DIGImend/hidrd) That converts raw HID descriptor to human-readable code
 
 # References
