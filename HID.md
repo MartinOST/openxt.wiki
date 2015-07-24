@@ -127,7 +127,7 @@ But that's the beauty of HID, the device doesn't have to make sense. One HID dev
 * At first, it is easier to read the comments rather than the hex values in the the descriptors. But for more information about the values, read HID Generic Item Format
 * The parsing of HID descriptors has similarities the parsing of assembly code, in the sense that we define "functions" (opcodes in asm), which take a pre-defined number of "arguments" (operands in asm).
 
-## Here's the my meaning of a few "functions":
+## Here's the meaning of a few "functions":
 
 * **COLLECTION(Application)**: Starts the definition of a "sub-device".
 * **USAGE PAGE**: A "global variable" telling about which "set" of USAGEs we're in. In a bible, that would be the chapter, and the USAGE would be the verse.
@@ -178,6 +178,12 @@ From low bit to high:
 * 00001 is the finger ID: 1
 * The next two bytes are the X coordinate of the finger: 0x1234. Now sometimes there's some endian crap to consider here, the value could actually be 0x3412.
 * The last two are the Y coordinate.
+
+# Tools
+
+The DIGImend project include a bunch of awesome USB HID tools, like
+* [usbhid-dump](https://github.com/DIGImend/usbhid-dump) That dumps HID descriptors
+* [hidrd](https://github.com/DIGImend/hidrd) That converts raw HID descriptor to human-readable code
 
 # References
 
