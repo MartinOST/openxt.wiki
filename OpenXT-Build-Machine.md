@@ -45,6 +45,10 @@ Start the container:
 
 Login to the container with root/root
 
+Setup networking
+
+> sudo dhclient eth0
+
 Get the required packages installed:
 
 > apt-get install vim sed wget cvs subversion git-core coreutils unzip texi2html texinfo docbook-utils gawk python-pysqlite2 diffstat help2man make gcc build-essential g++ desktop-file-utils chrpath cpio sudo rpm curl 
@@ -119,7 +123,7 @@ Setup OE:
 
 Make sure OE builds for x32 (running kernel uname shows x86_64):
 
-> echo 'BUILD_ARCH="i686"' >> ~/openxt/build/oe/xenclient/conf/local.conf
+> echo 'BUILD_ARCH="i686"' >> ~/openxt/build/conf/local.conf
 
 Kick off build:
 
