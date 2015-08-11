@@ -6,7 +6,8 @@ http://sourceforge.net/projects/tboot/
 
 TBOOT will trace to serial output if the target system has a serial port. The default is to use the legacy COM1 port. The ```serial``` option is used on the TBOOT boot-loader command line. E.g. this is what the default for COM1 would look like:
 
-  serial=115200,8n1,0x3f8
-
+```
+serial=115200,8n1,0x3f8
+```
 
   
