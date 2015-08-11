@@ -20,7 +20,7 @@ $ lspci -s 03:00.0 -vvv
 	Status: Cap+ 66MHz- UDF- FastB2B- ParErr- DEVSEL=fast >TAbort- <TAbort- <MAbort- >SERR- <PERR- INTx+
 	Latency: 0, Cache Line Size: 64 bytes
 	Interrupt: pin A routed to IRQ 18
-	Region 0: I/O ports at e000 [size=8]
+	Region 0: I/O ports at e000 [size=8]   <--- RIGHT THERE
 	Capabilities: [40] Power Management version 3
 		Flags: PMEClk- DSI- D1+ D2+ AuxCurrent=55mA PME(D0-,D1+,D2+,D3hot+,D3cold+)
 		Status: D0 NoSoftRst+ PME-Enable- DSel=0 DScale=0 PME-
