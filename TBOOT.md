@@ -10,4 +10,10 @@ TBOOT will trace to serial output if the target system has a serial port. The de
 serial=115200,8n1,0x3f8
 ```
 
-  
+PCI serial cards can also be used. In this case use lspci to find the I/O port resource for the device you want to use and set up the command line accordingly. The general form of the ```serial``` parameter is this:
+
+```
+serial=<baud>[/<clock_hz>][,<DPS>[,<io-base>[,<irq>[,<serial-bdf>[,<bridge-bdf>]]]]]
+```
+
+In most cases just baud,DPS,io-base are enough.
