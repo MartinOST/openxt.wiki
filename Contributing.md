@@ -2,8 +2,6 @@ Contributing to OpenXT will be a bit awkward while we're establishing our proces
 
 Other pages related to contributing:
 
-[RFC Submission](RFC Submission)
-
 [Commit Message Guidelines](Commit Message Guidelines)
 
 ## Collaboration Tools
