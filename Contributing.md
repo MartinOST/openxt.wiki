@@ -6,6 +6,8 @@ Other pages related to contributing:
 
 [RFC Submission](RFC Submission)
 
+[Code Formatting](Code Formatting)
+
 ## Collaboration Tools
 We're using the available free tools as much as possible. You're reading this on GitHub so you already know that we're using GitHub to host our repositories. This wiki feature is nice as well so we're migrating / building up our documentation here. We also have a "Google Group" set up for general discussion:
 
