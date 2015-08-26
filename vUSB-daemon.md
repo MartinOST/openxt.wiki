@@ -8,9 +8,7 @@ Then, according to the database-stored policy, it uses the vusb dom0 kernel modu
 ## Client
 
 vusb-daemon runs a udev monitor to get notified of device activity.  
-It also uses udev to get more information about new devices.
-
-For some reason, 
+It also uses udev to get more information about new devices. 
 
 # DBus
 ## Client
