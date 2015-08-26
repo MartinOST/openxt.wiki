@@ -21,7 +21,7 @@ vusb-daemon talks to:
 ## Server
 
 vusb-daemon exposes device information and methods on dbus, to interact with the UI and the toolstack.  
-It is possible to test it using `xec -s com.citrix.xenclient.usbdaemon`
+It is possible to test it using `xec -s com.citrix.xenclient.usbdaemon`. NOTE: This call is blocked by SELinux policy, to call this run `setenforce 0` to enter SELinux permissive mode.
 
 # Policy
 ## Storage
