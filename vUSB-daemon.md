@@ -51,6 +51,8 @@ A **device** is a list of sub-nodes, chosen from:
 - "game_controller" = "1"/"0"
 - "mass_storage" = "1"/"0" (includes optical drives)
 - "optical" = "1"/"0" (cd / dvd / blu ray drive)
+- "vendor_id" (Vendor ID, as parseable to a '[strtol](http://linux.die.net/man/3/strtol)')
+- "device_id" (Device ID, as parseable to a '[strtol](http://linux.die.net/man/3/strtol)')
 - "sysattr" (set of key-value pairs to match against /sys nodes)
 - "property" (set of key-value pairs to match against udev properties)
 
