@@ -45,7 +45,11 @@ See below for sub-nodes
 - a "vm"  
 For now, the only valid sub-node is "uuid", to specify the UUID of the VM
 
+***
+
 A **device** is a list of sub-nodes, chosen from:
+
+**Shortcuts**
 - "keyboard" = "1"/"0" (the device has to be / not be a keyboard)
 - "mouse" = "1"/"0" (for mice and trackpads)
 - "game_controller" = "1"/"0"
@@ -53,8 +57,42 @@ A **device** is a list of sub-nodes, chosen from:
 - "optical" = "1"/"0" (cd / dvd / blu ray drive)
 - "vendor_id" (Vendor ID, as parseable to a '[strtol](http://linux.die.net/man/3/strtol)')
 - "device_id" (Device ID, as parseable to a '[strtol](http://linux.die.net/man/3/strtol)')
-- "sysattr" (set of key-value pairs to match against /sys nodes)
-- "property" (set of key-value pairs to match against udev properties)
+
+**sysfs Nodes**
+- "sysattr" (Parent node for the set of key-value pairs to match against /sys attribute nodes)
+
+Example: To deny all USB 3.0 devices:
+
+    "usb-rules": {
+      "1001": {
+        "description": "Deny USB 3.0 to all VMs",
+        "command": "deny",
+        "device": {
+          "sysattr": {
+            "version" = "3.00"
+          }
+        }
+      }
+      ...
+    }
+
+**udev Properties**
+- "property" (Parent node for the set of key-value pairs to match against udev properties)
+
+Example: To allow all Toshiba devicesby manufacturer name (as opposed to vendor ID):
+
+    "usb-rules": {
+      "1001": {
+        "description": "Allow Toshiba to all VMs",
+        "command": "deny",
+        "device": {
+          "property": {
+            "ID_VENDOR" = "Toshiba"
+          }
+        }
+      }
+      ...
+    }
 
 ## Behavior
 
