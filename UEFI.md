@@ -7,10 +7,10 @@
     - [Installer](#Installer)
 1. [GPT](#GPT)
     - [The upgrade case](#The-upgrade-case)  
-        - [Head-shrink trick](#Head-shrink trick)  
-        - [Tail-shrink trick](#Tail-shrink trick)
-1. Grub
-1. References
+        - [Head-shrink trick](#Head-shrink-trick)  
+        - [Tail-shrink trick](#Tail-shrink-trick)
+1. [Grub](#Grub)
+1. [References](#References)
 
 # Status
 
