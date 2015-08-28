@@ -1,3 +1,17 @@
+# Contents
+
+1. [Status](#Status)
+1. [UEFI](#UEFI)
+    - [tboot](#tboot)
+    - [Xen](#Xen)
+    - [Installer](#Installer)
+1. [GPT](#GPT)
+    - [The upgrade case](#The-upgrade-case)  
+        - [Head-shrink trick](#Head-shrink trick)  
+        - [Tail-shrink trick](#Tail-shrink trick)
+1. Grub
+1. References
+
 # Status
 
 I managed to switch the OpenXT disk to GPT and re-install grub to get OpenXT to boot.  
@@ -38,7 +52,7 @@ The practical case is more complicated...
 GPT uses the beginning and the end of the disk to store metadata. It can vary depending on the original OpenXT install, but gdisk usually finds enough room for itself at the beginning of the disk. However, usually, the OpenXT LVM and partition are configured to span to the very end of the disk, leaving no room for the secondary GPT table.
 We need tricks to make room.
 
-## Head-shrink trick
+### Head-shrink trick
 
 Luckily, even when the OpenXT partition starts at the very beginning of the disk, the LVM PV starts 2MB after.  
 The should move the partition 1MB forward, keeping the LVM PV at the same place on the disk, 1MB after the beginning of the partition:
@@ -55,7 +69,7 @@ The should move the partition 1MB forward, keeping the LVM PV at the same place 
 - `pvcreate --restorefile /tmp/lv --uuid <uuid> /dev/sda`
 - `vgcfgrestore --file /tmp/lv xenclient`
 
-## Tail-shrink trick
+### Tail-shrink trick
 
 Luckily again, the installer leaves around 1GB at the end of the LVM PV. We can reduce that and use the space for the GPT and the GPT "BIOS boot partition".
 - `pvdisplay` remember the PV size minus 200MB
