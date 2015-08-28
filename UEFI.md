@@ -1,16 +1,16 @@
 # Contents
 
-1. [Status](#Status)
-1. [UEFI](#UEFI)
+1. [Status](#status)
+1. [UEFI](#uefi)
     - [tboot](#tboot)
-    - [Xen](#Xen)
-    - [Installer](#Installer)
-1. [GPT](#GPT)
-    - [The upgrade case](#The-upgrade-case)  
-        - [Head-shrink trick](#Head-shrink-trick)  
-        - [Tail-shrink trick](#Tail-shrink-trick)
-1. [Grub](#Grub)
-1. [References](#References)
+    - [Xen](#xen)
+    - [Installer](#installer)
+1. [GPT](#gpt)
+    - [The upgrade case](#the-upgrade-case)  
+        - [Head-shrink trick](#head-shrink-trick)  
+        - [Tail-shrink trick](#tail-shrink-trick)
+1. [Grub](#grub)
+1. [References](#references)
 
 # Status
 
