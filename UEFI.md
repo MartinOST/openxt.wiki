@@ -75,6 +75,7 @@ Luckily again, the installer leaves around 1GB at the end of the LVM PV. We can 
 - `pvdisplay` remember the PV size minus 200MB
 - `pvresize --setphysicalvolumesize <new size> /dev/sda1`
 - `parted /dev/sda` (This can also probably be done with fdisk, by removing and re-creating a slightly smaller partition, but that seems dangerous.)  
+`u MB`  
 `resizepart 1`  
 `<new size + 50MB (for safety)>`
 
