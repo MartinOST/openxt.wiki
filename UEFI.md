@@ -90,6 +90,9 @@ Luckily again, the installer leaves around 1GB at the end of the LVM PV. We can 
 
 # Grub
 
+This section is about installing grub on a GPT (+ LVM) disk.  
+The only relevant subsection is the UEFI one, but as I found a way to boot in GPT + Legacy BIOS mode, I'm writing about it here.
+
 ## Legacy BIOS
 
 We currently install grub in a terrible way (see `/usr/share/xenclient/install-bootloader`).  
