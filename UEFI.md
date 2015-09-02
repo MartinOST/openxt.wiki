@@ -88,6 +88,8 @@ Luckily again, the installer leaves around 1GB at the end of the LVM PV. We can 
 
 # Grub
 
+## Legacy BIOS
+
 We currently install grub in a terrible way (see `/usr/share/xenclient/install-bootloader`).  
 We want to install grub the normal way, using grub-install.  
 Grub can be installed on a GPT. Grub can be installed on an LVM. But grub can't be installed on an GPT LVM. Therefore, we need to create a separate /boot partition, additionally to the BIOS system boot partition (EF02) when booting in legacy BIOS mode.  
@@ -96,6 +98,10 @@ Once the disk is switched to GPT and the extra partition is created, just run in
 If the legacy BIOS refuses to boot to the disk at this point, try this:  
 `parted /dev/sdX`  
 `disk_toggle pmbr_boot`
+
+## UEFI
+
+Grub doesn't need to be "installed" when using UEFI. The only thing to do is to create an EFI system partition (EF00) on the disk, format it in fat32 (vfat), and copy grub-efi there, in the standard path: `/EFI/BOOT/BOOTX64.EFI`.
 
 # References
 
