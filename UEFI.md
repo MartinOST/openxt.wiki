@@ -10,6 +10,8 @@
         - [Head-shrink trick](#head-shrink-trick)  
         - [Tail-shrink trick](#tail-shrink-trick)
 1. [Grub](#grub)
+    - [Legacy BIOS](#legacy-bios)
+    - [UEFI](#uefi-1)
 1. [References](#references)
 
 # Status
