@@ -102,7 +102,7 @@ Once the disk is switched to GPT and the extra partition is created, just run in
 `grub-install --root-directory=<path-to-mounted-boot-partition> /dev/sda`  
 If the legacy BIOS refuses to boot to the disk at this point, try this:  
 `parted /dev/sdX`  
-`disk_toggle pmbr_boot`
+`disk_toggle pmbr_boot` (Warning: That will break UEFI booting!)
 
 ## UEFI
 
