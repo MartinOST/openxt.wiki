@@ -1,3 +1,33 @@
+# Pre-Introduction
+
+## Current state
+
+In its current state (proof-of-concept), SuperHID extends the Linux HID gadget with multitouch stuff.  
+Using the gadget subsystem implies having to simulate and drive a ton of hardware:  
+- A USB host controller (HCD)
+- A USB device controller (UCD), along with its endpoints and the glue to the HCD
+- A USB device that links to a UCD
+
+The resulting fake device is then passed to a guest using the PV USB backend/frontend.
+
+In the proof-of-concept, the dummy_hcd kernel module is used as an HCD+UCD, with the critical limitation that it supports only 1 USB device, with no easy way to extend to multiple devices.
+
+In general, the gadget subsystem is not meant to be used like that. Gadgets are for "slave" USB devices, not hosts...
+
+## New ideas
+
+In the current scheme, we spend a lot of effort and resource to simulate a "real" device, when in the end it gets "virtualized"...
+
+The main idea for making it simpler would be to stop using the gadget subsystem, and just plug SuperHID somewhere in the PV USB mechanism. The frontends just bring up "fake" devices anyway!
+
+I see two ways of doing this:  
+- usbback could be modified to be able to use a special kernel module in place of real USB devices. That way, the frontend would need no modification, but that implies understanding and modifying the huge mess that is usbback...
+- A separate USB backend could be written, using some of the guts of usbback as a starting point. That new backend would talk to SuperHID instead of real devices. That means not having to mess with usbback, but the frontends may have to be modified to be able to deal with multiple PV USB backends...
+
+The second approach seems to make the most sense to me, so that's what I'm looking at.
+
+# Introduction
+
 Some HID background could be useful to understand the core of SuperHID.
 
 When using SuperHID, the input follows that path:
