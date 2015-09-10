@@ -1,4 +1,4 @@
-# Pre-Introduction
+# Rethink
 
 ## Current state
 
@@ -6,7 +6,7 @@ In its current state (proof-of-concept), SuperHID extends the Linux HID gadget w
 Using the gadget subsystem, originally designed for real hardware, implies having to simulate and drive a ton of hardware:  
 - A USB host controller (HCD)
 - A USB device controller (UCD), along with its endpoints and the glue to the HCD
-- A USB device that links to a UCD
+- A USB device that "plugs" to a UCD
 
 The resulting fake device is then passed to a guest using the PV USB backend/frontend.
 
