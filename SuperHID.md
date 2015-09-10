@@ -1,3 +1,15 @@
+# Contents
+
+1. [Rethink](#rethink)
+    - [Current state](#current-state)
+    - [New ideas](#new-ideas)
+1. [Introduction](#introduction)
+1. [Highlights](#highlights)
+1. [Downsides](#downsides)
+1. [To do](#to-do)
+1. [The USB controller](#the-usb-controller)
+1. [How to build and use SuperHID](#how-to-build-and-use-superhid)
+
 # Rethink
 
 ## Current state
