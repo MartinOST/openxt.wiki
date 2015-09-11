@@ -351,3 +351,17 @@ Add this:
 to:
 
  /etc/rc.local
+
+==GRUB Shell==
+
+By default the grub shell is disabled in XT. If you want it back you need to add this to your grub.cfg:
+
+ set edit_and_shell=1
+
+Also the grub menu timeout is disabled with:
+
+ set timeout=-1
+
+You can fix that up by commenting out that if/fi block and just set a timeout (in seconds):
+
+ set timeout=5
