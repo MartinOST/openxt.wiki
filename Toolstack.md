@@ -345,9 +345,9 @@ Xenmgr supports some configuration of power related operations
 
 This configures how the toolstack handles requests to put a VM to S3. Note that this doesn't affect requests made from within guest, but just requests originating from the UI / closing the laptopt lid etc. It can be one of the following:
 
-* * ignore - request to put VM to S3 will be ignored, toolstack will proceed to the next VM on the list
-* * PV - toolstack will ask the PV driver within the guest to put it to S3 via xenstore. This is the default for most VMs
-* * restart - toolstack will shutdown the VM and start it again after S3 resume. This is useful for NDVM.
+1. ignore - request to put VM to S3 will be ignored, toolstack will proceed to the next VM on the list
+2. PV - toolstack will ask the PV driver within the guest to put it to S3 via xenstore. This is the default for most VMs
+3. restart - toolstack will shutdown the VM and start it again after S3 resume. This is useful for NDVM.
 
 * vm property "s4-mode"
 
