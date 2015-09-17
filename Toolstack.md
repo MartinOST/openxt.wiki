@@ -14,24 +14,24 @@ The dbd reads config files (which are in json format) at startup and creates an 
 
 ###  API presented by dbd
 
-`+  read                         ( path:s, OUT value:s )`
+* `+  read                         ( path:s, OUT value:s )`
 reads a string value at given path
-`+  read-binary                  ( path:s, OUT value:ay )`
+* `+  read-binary                  ( path:s, OUT value:ay )`
 reads byte array value at given path
-`+  write                        ( path:s, value:s )`
+* `+  write                        ( path:s, value:s )`
 writes string value to given path
-`     +  dump                         ( path:s, OUT value:s )`
+* `     +  dump                         ( path:s, OUT value:s )`
 dumps whole json subtree at given path
-`     +  inject                       ( path:s, value:s )`
+*`     +  inject                       ( path:s, value:s )`
 writes whole json subtree to given path
-`     +  list                         ( path:s, OUT value:as )`
+* `     +  list                         ( path:s, OUT value:as )`
 lists child nodes at given path
-`     +  rm                           ( path:s )`
+* `     +  rm                           ( path:s )`
 removes subtree at given path
-`     +  exists                       ( path:s, OUT ex:b )`
+* `     +  exists                       ( path:s, OUT ex:b )`
 checks if a subtree/value at given path exists
 
-## = RPC proxy =
+## RPC proxy ##
 
 RPC proxy is a haskell application which supports proxying and filtering of RPC traffic used in OpenXT. The proxied traffic consists of either binary dbus (for most use cases) or json/websocket based dbus (for conversations with a web browser in the UIVM) and is transported using UNIX domain sockets or v4v sockets.
 
