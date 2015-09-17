@@ -14,11 +14,11 @@ The dbd reads config files (which are in json format) at startup and creates an 
 
 ###  API presented by dbd
 
-     `+  read                         ( path:s, OUT value:s )`
+`+  read                         ( path:s, OUT value:s )`
 reads a string value at given path
-`     +  read-binary                  ( path:s, OUT value:ay )`
+`+  read-binary                  ( path:s, OUT value:ay )`
 reads byte array value at given path
-`     +  write                        ( path:s, value:s )`
+`+  write                        ( path:s, value:s )`
 writes string value to given path
 `     +  dump                         ( path:s, OUT value:s )`
 dumps whole json subtree at given path
