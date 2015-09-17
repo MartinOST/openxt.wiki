@@ -194,11 +194,11 @@ Most of dbus boilerplate code, such as the hooks to implement exported functions
 
 In case of xenmgr the boilerplate is generated from its BB recipe, in the configure step:
 
-    # generate rpc stubs
-    mkdir -p Rpc/Autogen
-    # Server objects
-    xc-rpcgen --haskell -s -o Rpc/Autogen --module-prefix=Rpc.Autogen ${STAGING_DATADIR}/idl/xenmgr.xml
-    xc-rpcgen --haskell -s -o Rpc/Autogen --module-prefix=Rpc.Autogen ${STAGING_DATADIR}/idl/xenmgr_vm.xml
+    `# generate rpc stubs`
+    `mkdir -p Rpc/Autogen`
+    `# Server objects`
+    `xc-rpcgen --haskell -s -o Rpc/Autogen --module-prefix=Rpc.Autogen ${STAGING_DATADIR}/idl/xenmgr.xml`
+    `xc-rpcgen --haskell -s -o Rpc/Autogen --module-prefix=Rpc.Autogen ${STAGING_DATADIR}/idl/xenmgr_vm.xml`
 
 Hence usually modification of IDL consists of following steps:
 
@@ -207,7 +207,7 @@ Hence usually modification of IDL consists of following steps:
 * regenerate boilerplate (./bb -cconfigure xenmgr)
 * compile xenmgr (./bb -ccompile xenmgr), fix errors, add implementation for new methods etc
 
-== VM templates ==
+### VM templates ###
 
 There's a bunch of json templates in the "templates" subfolder; on the device they are installed in /usr/share/xenmgr-1.0/templates. There are basically two types of templates:
 
@@ -217,20 +217,20 @@ There's a bunch of json templates in the "templates" subfolder; on the device th
 
 It's sometimes handy to turn off the automatic overwrite of service VM templates each xenmgr start, so that the service VM can be reconfigured via manual xec-vm invocations. This can be achieved via
 
- db-write /overwrite-<vmtype>-settings false
+` db-write /overwrite-<vmtype>-settings false`
 
 for example for NDVM:
 db-write /overwrite-ndvm-settings false
 
-== VM configuration ==
+### VM configuration ###
 
 JSON vm configuration files are stored in /config/vms/ though xenmgr doesn't access them directly but rather through dbd's dbus API. Low level configuration files consumed by xenvm (which are output by xenmgr) reside in /tmp/xenmgr-xenvm-$VM_UUID files.
 
-=== VM properties ===
+### VM properties ###
 
 VM properties are declared in idl.git, in interfaces/xenmgr_vm.xml. Most of them are documented. Any additional documentation should go to IDL files since that's also the place from which sdk docs are generated.
 
-=== Dodgy VM properties ===
+### Dodgy VM properties ###
 
 There are some VM properties which have non trivial repercussions and warrant additional clarification:
 
@@ -240,7 +240,7 @@ Setting it to true changes CPUID signature reported by Xen to be xenclient speci
 
 * flask-label
 
-This specifies the selinux security context under which VM runs, if mismatched it can prevent the VM from being able to issue hypercalls required for its normal function.
+This specifies the SELinux security context under which VM runs, if mismatched it can prevent the VM from being able to issue hypercalls required for its normal function.
 
 * provides-network-backend
 
@@ -252,7 +252,7 @@ This activates the behavior of greedily seizing devices which are configured for
 
 Audio driver is a good example; if the audio card is not seized by pciback driver at boot, alsa drivers in Dom0 will take it over which might prevent pass-through from working correctly later when the PCI passthrough VM is started.
 
-=== VM hooks ===
+### VM hooks ###
 xenmgr supports offloading some of its functionality to either a script, or another dbus daemon (possibly running in different VM). This is done via  the following VM hooks (implemented as regular VM properties):
 
 * run-post-create
@@ -263,14 +263,14 @@ xenmgr supports offloading some of its functionality to either a script, or anot
 * run-on-acpi-state-change
 
 Each hook can be either a script name, for example:
- xec-vm -n foo set run-insteadof-start /bin/customstart
+` xec-vm -n foo set run-insteadof-start /bin/customstart`
 
 or a string specifying the dbus rpc call to make, example:
- xec-vm -n foo set run-insteadof-start rpc:vm=$SOME_UUID,destination=com.citrix.some.service,interface=com.citrix.iface,member=com.citrix.some.method
+` xec-vm -n foo set run-insteadof-start rpc:vm=$SOME_UUID,destination=com.citrix.some.service,interface=com.citrix.iface,member=com.citrix.some.method`
 
 both the script and rpc call gets passed to the affected VM uuid as its sole argument.
 
-=== PCI passthrough rules ===
+### PCI passthrough rules ###
 
 VM passthrough rules are specified by a set of matchers, which are evaluated when VM starts to find actual PCI devices which need to be PT-ed.
 
@@ -280,28 +280,28 @@ VM PCI passthrough rules are managed by the following dbus methods:
 Adds a new passthrough rules. each of the <pciclass> <pcivendor> <pcidevice> matchers can take either an ID or word "any" which means match on all devices.
 example:
 
- xec -n somevm add-pt-rule 0x680 any any
+ `xec -n somevm add-pt-rule 0x680 any any`
 
 * add_pt_rule_bdf <bdf>
 Adds a new passthrough rule using BDF notation, example:
 
- xec -n somevm add-pt-rule-bdf 0000:00:16.0
+ `xec -n somevm add-pt-rule-bdf 0000:00:16.0`
 
 * delete_pt_rule, delete_pt_rule_bdf - removal of passthrough rules
 * list_pt_rules - lists current passthrough rules
 * list_pt_pci_devices - evaluates all vm passthrough rules and outputs lists of matching pci devices on host
  
-=== V4V firewall rules ===
+### V4V firewall rules###
 
 V4V firewall rules are managed by dbus api similarily to PCI passthrough rules and evaluated when the VM starts. They usually result in a series of calls to "viptables" command-line program to erect the firewall. On VM shutdowns, the entries added during VM start are torn down.
 
 V4V firewall rules can be modified via add_v4v_firewall_rule / delete_v4v_firewall_rule methods. These take a string argument with a rule definition. The format of rule string is as follows:
 
- <source> -> <destination>
+` <source> -> <destination>`
 
 the format of each of the source/destination endpoints is
 
- ( * | my-stubdom | myself | dom-type=<domaintype> | dom-name=<domainname> ) : <v4v port>
+` ( * | my-stubdom | myself | dom-type=<domaintype> | dom-name=<domainname> ) : <v4v port>`
 
 examples:
 
@@ -309,13 +309,13 @@ examples:
 * open connection from the VM to all domains of type "ndvm" port 5555: myself -> dom-type=ndvm:5555
 * open connection from VM's stubdom to domain 0 port 333: my-stubdom -> 0:333
 
-== VM measurement ==
+## VM measurement ##
 
 If the "measured" property in the VM config tree is set, the first disk (ID 0) will is evaluated for checksum consistency and its hash is stored in the VM config tree. This is done by mounting the filesystem and computing a sha256 hash of the filesystem (as opposed to doing it on VHD file; because even readonly VHD files are modified due some bookkeeping information such as access timestamp).
 
 If a hash inconsistency is detected, a measurement failure action will be invoked. It defaults to shutting down the system. It can be overridden via
 
- db-write /xenmgr/measure-fail-action <powermanagementaction>
+` db-write /xenmgr/measure-fail-action <powermanagementaction>`
 
 <powermanagementaction> can be one of the following
 * sleep
@@ -327,17 +327,17 @@ If a hash inconsistency is detected, a measurement failure action will be invoke
 
 and, as mentioned before, defaults to forced shutdown if not specified
 
-== VM dependencies ==
+## VM dependencies ##
 
 xenmgr supports a simple form of dependency tracking between VMs. If a VM is configured such that its network backend is not in Dom0, xenmgr will internally track that dependency. It's possible to list all the VMs dependencies by
 
- xec-vm -n somevm list-dependencies
+` xec-vm -n somevm list-dependencies`
 
 By default when a VM is started, xenmgr will ensure all its dependencies are started first. This can be toggled off via setting "track-dependencies" VM property to false.
 
 There's no automatic shutdown of dependent VMs.
 
-== Power Management ==
+## Power Management ##
 
 Xenmgr supports some configuration of power related operations
 
@@ -368,11 +368,11 @@ Configure the power action performed when laptop lid closes, either on battery o
 * nothing
 
 
-== Code layout ==
+## Code layout ##
 
 Xenmgr is split into a small library (xenmgr-core) and main daemon (xenmgr). xenmgr-core atm contains very little, primarily just a bit of v4v firewall rule parsing code. The intent was to move code useful for other projects (such as the OVF import tool) out of xenmgr daemon and into the library.
 
-=== Custom Libraries Used ===
+### Custom Libraries Used ###
 
 There's a bunch of small haskell libraries we wrote which are in use by toolstack components. They reside in xclibs.git.
 
@@ -383,17 +383,17 @@ There's a bunch of small haskell libraries we wrote which are in use by toolstac
 * xchutils - various random useful utility code
 * xchwebsocket - websocket library used by rpc-proxy
 
-=== xenmgr-core ===
+### xenmgr-core ###
 * Vm/Uuid.hs - few functions related to handling UUIDs
 * Vm/ProductProperty.hs - handling OVF product properties (not used much atm besides theoretically for VMs defined by OVF xml)
 * Vm/V4VFirewall.hs - parsing of v4v firewall rules
 
-=== xenmgr ===
+### xenmgr ###
 
 * Rpc/Autogen - folder containing all rpc access stubs generated by rpcgen (invoked from bb recipe)
 * Tools/* - various utility code
 
-==== Vm subtree ====
+#### Vm subtree ####
 * Vm/Types.hs - definition of important types, such as definition of vm config and vm states
 * Vm/Monad.hs - definition of "Vm" monad which is a simple reader-based monad that implicitly holds context for single vm
 * Vm/Config.hs - definition of database location for all vm config properties and code to create lower-level xenvm config files
@@ -410,7 +410,7 @@ There's a bunch of small haskell libraries we wrote which are in use by toolstac
 * Vm/Queries.hs - many passive functions to query about vm states/config. Of particular interest would be "getVmConfig" functions which creates in-memory config representation based on database
 * Vm/Actions.hs - active functions for changing vm config as well as doing some runtime state manipulation (such as relocating network backend to different ndvm), starting/stopping vms etc
 
-==== XenMgr subtree ====
+#### XenMgr subtree ####
 * XenMgr/Connect/* - wrappers to access other daemons in the system
 * XenMgr/Expose/* - entry points for all xenmgr's dbus server rpcs
 * XenMgr/CdLock.hs - relatively new code for handling the AFRL request cd drive lock model
@@ -425,7 +425,7 @@ There's a bunch of small haskell libraries we wrote which are in use by toolstac
 * XenMgr/Rpc.hs - definition of Rpc monad used in xenmgr for dbus access
 * XenMgr/XM.hs - definition of XM monad based on reader monad containing context for _all_ vms. Useful for doing some cross vm interactions which require locking / synchronization
 
-== Interactions with other daemons ==
+## Interactions with other daemons ##
 
 xenmgr interacts with the following daemons on system:
 
@@ -435,5 +435,5 @@ xenmgr interacts with the following daemons on system:
 * network daemon to notify it about state for vms marked with "provides-network-backend" property. Via DBUS (over v4v into network domain)
 * surfman to query it for list of passthrough GPU devices if using PVMs ("get_vgpu_mode" surfman RPC). Via DBUS.
 
-= apptool =
+### apptool ###
 Apptool is an OVF (open virtualization format) import tool. More info at http://wiki.cam.xci-test.com/index.php/Ovf
